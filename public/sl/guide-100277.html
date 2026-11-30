@@ -1,0 +1,189 @@
+<!doctype html><html lang="sl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><link rel="canonical" href="https://ailoot-engineering-ja.onrender.com/sl/guide-100277.html"><link rel="alternate" hreflang="ar" href="https://ailoot-engineering-ja.onrender.com/ar/guide-100277.html"><link rel="alternate" hreflang="cs" href="https://ailoot-engineering-ja.onrender.com/cs/guide-100277.html"><link rel="alternate" hreflang="da" href="https://ailoot-engineering-ja.onrender.com/da/guide-100277.html"><link rel="alternate" hreflang="de" href="https://ailoot-engineering-ja.onrender.com/de/guide-100277.html"><link rel="alternate" hreflang="el" href="https://ailoot-engineering-ja.onrender.com/el/guide-100277.html"><link rel="alternate" hreflang="en" href="https://ailoot-engineering-ja.onrender.com/en/guide-100277.html"><link rel="alternate" hreflang="es" href="https://ailoot-engineering-ja.onrender.com/es/guide-100277.html"><link rel="alternate" hreflang="fi" href="https://ailoot-engineering-ja.onrender.com/fi/guide-100277.html"><link rel="alternate" hreflang="fr" href="https://ailoot-engineering-ja.onrender.com/fr/guide-100277.html"><link rel="alternate" hreflang="he" href="https://ailoot-engineering-ja.onrender.com/he/guide-100277.html"><link rel="alternate" hreflang="hu" href="https://ailoot-engineering-ja.onrender.com/hu/guide-100277.html"><link rel="alternate" hreflang="id" href="https://ailoot-engineering-ja.onrender.com/id/guide-100277.html"><link rel="alternate" hreflang="it" href="https://ailoot-engineering-ja.onrender.com/it/guide-100277.html"><link rel="alternate" hreflang="ja" href="https://ailoot-engineering-ja.onrender.com/ja/guide-100277.html"><link rel="alternate" hreflang="kk" href="https://ailoot-engineering-ja.onrender.com/kk/guide-100277.html"><link rel="alternate" hreflang="ko" href="https://ailoot-engineering-ja.onrender.com/ko/guide-100277.html"><link rel="alternate" hreflang="lt" href="https://ailoot-engineering-ja.onrender.com/lt/guide-100277.html"><link rel="alternate" hreflang="ms" href="https://ailoot-engineering-ja.onrender.com/ms/guide-100277.html"><link rel="alternate" hreflang="nb" href="https://ailoot-engineering-ja.onrender.com/nb/guide-100277.html"><link rel="alternate" hreflang="nl" href="https://ailoot-engineering-ja.onrender.com/nl/guide-100277.html"><link rel="alternate" hreflang="pl" href="https://ailoot-engineering-ja.onrender.com/pl/guide-100277.html"><link rel="alternate" hreflang="pt-pt" href="https://ailoot-engineering-ja.onrender.com/pt-pt/guide-100277.html"><link rel="alternate" hreflang="ru" href="https://ailoot-engineering-ja.onrender.com/ru/guide-100277.html"><link rel="alternate" hreflang="sk" href="https://ailoot-engineering-ja.onrender.com/sk/guide-100277.html"><link rel="alternate" hreflang="sl" href="https://ailoot-engineering-ja.onrender.com/sl/guide-100277.html"><link rel="alternate" hreflang="sv" href="https://ailoot-engineering-ja.onrender.com/sv/guide-100277.html"><link rel="alternate" hreflang="th" href="https://ailoot-engineering-ja.onrender.com/th/guide-100277.html"><link rel="alternate" hreflang="uz" href="https://ailoot-engineering-ja.onrender.com/uz/guide-100277.html"><link rel="alternate" hreflang="vi" href="https://ailoot-engineering-ja.onrender.com/vi/guide-100277.html"><link rel="alternate" hreflang="zh-hant-tw" href="https://ailoot-engineering-ja.onrender.com/zh-hant-tw/guide-100277.html"><link rel="alternate" type="application/rss+xml" href="https://ailoot-engineering-ja.onrender.com/sl/rss.xml"><title>ChatGPT API: kako jo nastaviti, cene in primeri kode (2026)</title><style>body{font:17px/1.8 system-ui,sans-serif;max-width:76ch;margin:2rem auto;padding:0 1rem}pre{overflow:auto}code{font-size:.93em}img{max-width:100%;height:auto}table{display:block;overflow:auto}nav{margin-bottom:2rem}</style></head><body><nav><a href="/sl/">Ailoot Engineering</a> · <a href="/sl/rss.xml">RSS</a></nav><main><article><h1>ChatGPT API: kako jo nastaviti, cene in primeri kode (2026)</h1><p>API ChatGPT razvijalcem omogoča programski dostop do modelov OpenAI. Ta vodnik obravnava nastavitev ključa API, izbiro modela, cene, primere kode ter prakse za izdelavo aplikacij in upravljanje stroškov.</p><h2>Kaj je API ChatGPT?</h2><p>API ChatGPT razvijalcem omogoča vključevanje zmogljivosti umetne inteligence v aplikacije prek zahtev HTTP. Aplikacije pošiljajo strukturirane zahteve OpenAI in prejmejo odgovore JSON, ki vsebujejo izhod modela.</p><h3>Kako deluje API ChatGPT</h3><p>Postopek poteka v štirih korakih:</p><p><strong>Pošljete zahtevo.</strong> Vaša aplikacija OpenAI pošlje zahtevo POST s koristnim tovorom JSON, ki vsebuje ime modela, sporočila in parametre, kot sta temperatura in omejitev števila žetonov.</p><p><strong>OpenAI obdela zahtevo.</strong> Model ustvari odgovor in ga vrne v objektu JSON. Ko je omogočeno pretakanje, žetoni prihajajo postopoma.</p><p><strong>Vaša aplikacija prejme odgovor.</strong> Odgovor vključuje ustvarjeno vsebino, porabo žetonov, podatke o modelu in ID zahteve.</p><p><strong>Izvede se obračun.</strong> Stroški so odvisni od obdelanih žetonov. Vhodni in izhodni žetoni imajo lahko različne tarife.</p><p>Dolžina poziva, izbira modela in predpomnjenje vplivajo na zmogljivost in stroške.</p><h2>Modeli in cene API-ja ChatGPT (2026)</h2><p>Razpoložljivost modelov, funkcije in cene se lahko spreminjajo. Za aktualne podrobnosti preverite <a href="https://openai.com/api/pricing/">cene API-ja</a> in <a href="https://developers.openai.com/api/docs">dokumentacijo za razvijalce</a> OpenAI. Cene na splošno temeljijo na vhodnih in izhodnih žetonih, ki imajo lahko različne tarife.</p><h3>Modeli in zmogljivosti</h3><p>Vir navaja GPT-5.4, GPT-5.4 mini, GPT-5.4 nano, GPT-5.4 pro, GPT-5.2, GPT-5 mini, GPT-5 nano, GPT-4.1, GPT-4.1 mini, GPT-4.1 nano, o3, o4-mini in o3-mini. Njegove konkretne navedbe o datumih izdaj, cenah, kontekstnih oknih, razpoložljivosti modelov in zmogljivostih so časovno občutljive, zato jih pred uporabo preverite v aktualni uradni dokumentaciji.</p><h3>Kako izbrati model</h3><p>Model izberite glede na svojo nalogo, zahteve glede kakovosti, zakasnitve in proračuna. Preizkusite kandidate na reprezentativnih obremenitvah ter primerjajte kakovost izhoda in stroške.</p><ul><li>Podpora strankam, vprašanja in odgovori ter ustvarjanje vsebine: primerjajte modele na reprezentativnih zahtevah.</li><li>Ustvarjanje kode, analiza in delovni tokovi agentov: kakovost ocenite na svojih nalogah.</li><li>Razumevanje slik in večmodalne aplikacije: preverite, katere vhode model podpira.</li><li>Matematika in večstopenjsko sklepanje: modele za sklepanje preizkusite glede na svoje zahteve.</li><li>Razvrščanje in pridobivanje podatkov: poleg natančnosti upoštevajte prepustnost in stroške.</li></ul><h2>Kako nastaviti API ChatGPT</h2><p>Za preverjanje pristnosti zahtev potrebujete ključ API. Obravnavajte ga kot skrivnost in ga varno shranite.</p><h3>Kako pridobiti ključ API OpenAI</h3><p><strong>1. korak: Odprite platformo OpenAI</strong></p><ul><li>Obiščite <a href="https://platform.openai.com/api-keys">platform.openai.com/api-keys</a> in se prijavite ali ustvarite račun.</li></ul><p><strong>2. korak: Ustvarite ključ API</strong></p><ul><li>Na nadzorni plošči odprite <strong>API Keys</strong>.</li><li>Izberite <strong>Create new secret key</strong> in mu po želji določite ime za posamezen projekt.</li><li>Ko se ključ prikaže, ga kopirajte; morda ne bo prikazan znova.</li></ul><p><strong>3. korak: Varno ga shranite</strong></p><ul><li>Ključ shranite v upravitelju gesel ali spremenljivki okolja.</li><li>Ključev API nikoli ne oddajte v sistem za nadzor različic in jih ne razkrijte v kodi na strani odjemalca.</li><li>Če uporabljate datoteko <code>.env</code>, jo dodajte v <code>.gitignore</code> in je ne vključite v sistem za nadzor različic.</li></ul><p><strong>Varnostne opombe:</strong></p><ul><li>Ključ lahko omogoča dostop, povezan z vašim računom in obračunavanjem.</li><li>Če ključ izgubite, ustvarite nadomestnega.</li><li>Prekličite ključe, ki so morda bili ogroženi.</li><li>Kadar je to mogoče, za različne projekte uporabljajte ločene ključe z ustrezno omejenimi dovoljenji.</li></ul><h2>Nastavitev razvojnega okolja</h2><p>API lahko uporabljate s katerim koli programskim jezikom, ki omogoča pošiljanje zahtev HTTP. Pogoste izbire so Python, JavaScript in Java.</p><h3>1. Python: preprostost in bogat ekosistem</h3><p>Zaradi sintakse in ekosistema knjižnic je Python pogosta izbira. Paket Python OpenAI lahko poenostavi preverjanje pristnosti, oblikovanje zahtev in obravnavo napak. Paketi, kot je <code>python-dotenv</code>, lahko pomagajo pri upravljanju spremenljivk okolja.</p><p>Python se uporablja tudi na področjih strojnega učenja, podatkovne znanosti, spletnega razvoja in avtomatizacije, zato je uporaben za projekte, ki klice API-ja združujejo z obdelavo podatkov.</p><h3>2. JavaScript: prilagodljivost za spletne aplikacije</h3><p>JavaScript je primeren za zaledne aplikacije z Node.js in spletne aplikacije, ki uporabljajo ogrodja, kot so React, Vue ali Next.js. Njegove asinhrone funkcije, vključno z <code>async</code>/<code>await</code> in Promise, omogočajo neblokirajoče zahteve API-ja.</p><h3>3. Java: razširljivost in zmogljivost</h3><p>Java se pogosto uporablja za poslovne aplikacije. Statično tipiziranje lahko nekatere napake odkrije med prevajanjem, njene funkcije sočasnosti pa lahko aplikacijam pomagajo obdelovati več zahtev. Primerna je lahko za programsko opremo, ki se povezuje z obstoječimi sistemi Java.</p><p>Spodnji primeri uporabljajo Python. Če uporabljate JavaScript ali Javo, prilagodite sintakso svojemu jeziku in SDK-ju.</p><h2>Najboljše prakse za uporabo API-ja ChatGPT</h2><h3>1. Pišite jasne in konkretne pozive</h3><p>Jasna in konkretna navodila lahko izboljšajo uporabnost odgovorov.</p><ul><li>Navedite želeno obliko, ton in dolžino.</li><li>Po potrebi navedite primere.</li><li>Z navodili za razvijalce določite vedenje in kontekst.</li><li>Zapletene naloge razdelite na manjše korake.</li></ul><p>Primer:</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()  # Reads OPENAI_API_KEY from the environment.
+
+# Vague instructions leave the topic and format open.
+vague = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Write about marketing.&quot;}],
+)
+print(vague.choices[0].message.content)
+
+# Specify the audience, deliverable, and focus.
+specific = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[
+        {&quot;role&quot;: &quot;developer&quot;, &quot;content&quot;: &quot;Write concise advice for SaaS teams.&quot;},
+        {&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+            &quot;Write three paragraphs on email marketing for a SaaS startup &quot;
+            &quot;selling to small businesses. Cover deliverability, segmentation, &quot;
+            &quot;and automation.&quot;
+        )},
+    ],
+)
+print(specific.choices[0].message.content)
+</code></pre><h3>2. Za zanesljive podatke uporabite strukturirane izhode</h3><p>Za JSON ali druge strukturirane podatke uporabite funkcije API-ja za strukturirani izhod, namesto da razčlenjujete prosto besedilo. V dokumentaciji preverite podprto obliko in omejitve.</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+        &quot;Extract the product name, price in US dollars, and category: &quot;
+        &quot;The iPhone 15 Pro costs $999 and is a smartphone.&quot;
+    )}],
+    response_format={
+        &quot;type&quot;: &quot;json_schema&quot;,
+        &quot;json_schema&quot;: {
+            &quot;name&quot;: &quot;product_extraction&quot;,
+            &quot;strict&quot;: True,
+            &quot;schema&quot;: {
+                &quot;type&quot;: &quot;object&quot;,
+                &quot;properties&quot;: {
+                    &quot;product_name&quot;: {&quot;type&quot;: &quot;string&quot;},
+                    &quot;price&quot;: {&quot;type&quot;: &quot;number&quot;},
+                    &quot;category&quot;: {&quot;type&quot;: &quot;string&quot;},
+                },
+                &quot;required&quot;: [&quot;product_name&quot;, &quot;price&quot;, &quot;category&quot;],
+                &quot;additionalProperties&quot;: False,
+            },
+        },
+    },
+)
+choice = response.choices[0]
+message = choice.message
+if message.refusal:
+    raise RuntimeError(message.refusal)
+if choice.finish_reason != &quot;stop&quot; or not message.content:
+    raise RuntimeError(f&quot;No complete JSON response ({choice.finish_reason}).&quot;)
+product = json.loads(message.content)
+print(product)
+</code></pre><h3>3. Za boljšo uporabniško izkušnjo omogočite pretakanje</h3><p>Pretakanje lahko prikaže vsebino odgovora, ko ta prihaja, namesto da bi čakali na celoten odgovor.</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+with client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain quantum computing simply.&quot;}],
+    stream=True,
+) as stream:
+    for chunk in stream:
+        if chunk.choices:
+            text = chunk.choices[0].delta.content
+            if text:
+                print(text, end=&quot;&quot;, flush=True)
+print()
+</code></pre><h3>4. Upravljajte kontekst in omejitve žetonov</h3><p>Kontekstno okno modela omejuje število žetonov, ki so na voljo za vhod in izhod. Spremljajte porabo, da preprečite krajšanje vsebine in nepričakovane stroške.</p><ul><li>Zgodovino pogovora ohranite jedrnato; starejša sporočila povzemite ali skrajšajte.</li><li>Uporabite ustrezno omejitev izhoda, ki jo podpirata model in API.</li><li>Preverite podatke o porabi v odgovoru.</li><li>Razmislite o razdelitvi ali povzemanju dolgih dokumentov.</li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain an API in two sentences.&quot;}],
+    max_completion_tokens=500,
+)
+print(response.choices[0].message.content)
+if response.usage is not None:
+    print(f&quot;Tokens used: {response.usage.total_tokens}&quot;)
+</code></pre><h3>5. Napake obravnavajte elegantno</h3><p>Zahteve lahko spodletijo zaradi težav z omrežjem, omejitev hitrosti, neveljavnega vhoda ali izpadov storitve. Napake obravnavajte skladno z dokumentacijo SDK-ja in API-ja.</p><p>prompt.py</p><pre><code>from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+import math
+import random
+import time
+
+from openai import APIConnectionError, APIStatusError, OpenAI, RateLimitError
+
+
+def retry_delay(error, attempt):
+    hint = error.response.headers.get(&quot;Retry-After&quot;)
+    if hint:
+        try:
+            seconds = float(hint)
+        except ValueError:
+            try:
+                date = parsedate_to_datetime(hint)
+                seconds = max(0.0, (date - datetime.now(timezone.utc)).total_seconds())
+            except (ValueError, TypeError, OverflowError):
+                seconds = -1
+        if math.isfinite(seconds) and seconds &gt;= 0:
+            return seconds
+    return 2**attempt + random.uniform(0, 0.25)
+
+
+client = OpenAI(max_retries=0, timeout=10.0)
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Suggest one way to improve API reliability.&quot;}]
+max_attempts = 3
+for attempt in range(max_attempts):
+    try:
+        response = client.chat.completions.create(model=&quot;gpt-4.1-mini&quot;, messages=messages)
+        print(response.choices[0].message.content)
+        break
+    except RateLimitError as error:
+        # Retry transient rate limits. Quota and billing errors need action.
+        if error.code != &quot;rate_limit_exceeded&quot; or attempt == max_attempts - 1:
+            raise
+        delay = retry_delay(error, attempt)
+        if delay &gt; 5:
+            raise
+        time.sleep(delay)
+    except APIConnectionError as error:
+        raise SystemExit(&quot;Connection failed. Check connectivity before resending.&quot;) from error
+    except APIStatusError as error:
+        raise SystemExit(f&quot;API returned HTTP {error.status_code}.&quot;) from error
+</code></pre><h3>6. Optimizirajte stroške</h3><ul><li>Izberite model, primeren za nalogo, ter primerjajte kakovost in stroške.</li><li>Nastavite omejitev izhoda, da se izognete nepotrebno dolgim odgovorom.</li><li>Po potrebi predpomnite rezultate ponavljajočih se poizvedb.</li><li>Kadar je to podprto in primerno, združite podobne zahteve v paket.</li><li>Porabo spremljajte na <a href="https://platform.openai.com/usage">nadzorni plošči porabe OpenAI</a>.</li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+prompt = &quot;Summarize in one sentence: The meeting moved from Monday to Tuesday.&quot;
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: prompt}],
+    max_completion_tokens=150,
+    temperature=0.3,
+)
+print(response.choices[0].message.content)
+</code></pre><p>Za aktualne cene modelov si oglejte <a href="https://openai.com/api/pricing/">cenik OpenAI</a>.</p><h3>7. Uvedite omejevanje hitrosti</h3><p>Glede na pogoje računa in storitve lahko za zahteve in žetone v določenem časovnem obdobju veljajo omejitve hitrosti. Odgovor 429 označuje stanje omejitve hitrosti.</p><ul><li>Po potrebi uporabite eksponentno čakanje.</li><li>Spremljajte pogostost zahtev in jih po potrebi omejite.</li><li>Preverite trenutne omejitve svojega računa in pogoje za morebitne spremembe.</li><li>Za ustrezne obremenitve razmislite o paketni obdelavi.</li></ul><h3>8. Za integracijo orodij uporabite klicanje funkcij</h3><p>Klicanje funkcij modelu omogoča, da zahteva, naj vaša aplikacija pokliče funkcijo ali orodje. Aplikacija izvede klic in po potrebi vrne rezultate.</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+
+def celsius_to_fahrenheit(celsius):
+    return celsius * 9 / 5 + 32
+
+
+client = OpenAI()
+tools = [{
+    &quot;type&quot;: &quot;function&quot;,
+    &quot;function&quot;: {
+        &quot;name&quot;: &quot;celsius_to_fahrenheit&quot;,
+        &quot;description&quot;: &quot;Convert a temperature from Celsius to Fahrenheit.&quot;,
+        &quot;strict&quot;: True,
+        &quot;parameters&quot;: {
+            &quot;type&quot;: &quot;object&quot;,
+            &quot;properties&quot;: {&quot;celsius&quot;: {&quot;type&quot;: &quot;number&quot;}},
+            &quot;required&quot;: [&quot;celsius&quot;],
+            &quot;additionalProperties&quot;: False,
+        },
+    },
+}]
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Convert 20 degrees Celsius to Fahrenheit.&quot;}]
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;, messages=messages, tools=tools,
+    tool_choice=&quot;required&quot;, parallel_tool_calls=False,
+)
+assistant = response.choices[0].message
+if not assistant.tool_calls:
+    raise RuntimeError(assistant.refusal or &quot;The model did not request the tool.&quot;)
+messages.append(assistant)
+for call in assistant.tool_calls:
+    if call.function.name != &quot;celsius_to_fahrenheit&quot;:
+        raise ValueError(f&quot;Unexpected tool: {call.function.name}&quot;)
+    arguments = json.loads(call.function.arguments)
+    fahrenheit = celsius_to_fahrenheit(**arguments)
+    messages.append({
+        &quot;role&quot;: &quot;tool&quot;,
+        &quot;tool_call_id&quot;: call.id,
+        &quot;content&quot;: json.dumps({&quot;fahrenheit&quot;: fahrenheit}),
+    })
+
+final = client.chat.completions.create(model=&quot;gpt-4.1&quot;, messages=messages)
+print(final.choices[0].message.content)
+</code></pre><h3>9. Zavarujte ključ API</h3><ul><li>Ključev nikoli ne oddajte v sistem za nadzor različic.</li><li>Ključe hranite v spremenljivkah okolja ali drugi varni shrambi.</li><li>Po potrebi zamenjajte ključe ter prekličite stare ali razkrite ključe.</li><li>Kadar je to mogoče, za vsak projekt uporabite ločene ključe.</li><li>Spremljajte porabo zaradi morebitnih nepričakovanih dejavnosti.</li><li>Kjer je podprto, omejite dovoljenja ključa.</li></ul><h3>10. Preizkusite različne modele</h3><p>Modele primerjajte na reprezentativnih obremenitvah glede kakovosti, zakasnitve in stroškov. Začnite z modelom, ki izpolnjuje vaše zahteve, in ga zamenjajte, če preizkusi pokažejo, da je to potrebno.</p><h2>Omejitve hitrosti in ravni dostopa</h2><p>Omejitve in ravni računov se lahko spreminjajo. Na <a href="https://platform.openai.com/usage">nadzorni plošči porabe OpenAI</a> in v aktualni dokumentaciji preverite omejitve za svoj račun, nadzor porabe in podrobnosti o omejitvah hitrosti. Ko je zahteva omejena, upoštevajte navodila API-ja in uporabite ustrezno strategijo eksponentnega čakanja.</p><h2>Ideje za aplikacije, ki jih lahko izdelate z API-jem ChatGPT</h2><h3>1. Klepetalni roboti za podporo strankam</h3><p>Izdelajte pomočnike, ki odgovarjajo na pogosta vprašanja, spremljajo naročila, odpravljajo težave in nudijo podporo strankam. Klicanje funkcij lahko aplikacijo poveže s sistemi CRM, sistemi za upravljanje zahtevkov ali sistemi za upravljanje naročil.</p><h3>2. Navidezni pomočniki za produktivnost</h3><p>Izdelajte pomočnike, ki upravljajo urnike, osnutke e-poštnih sporočil, organizirajo opravila, povzemajo dokumente in s pomočjo API-jev za produktivnost iz zapiskov sestankov izluščijo naloge.</p><h3>3. Izobraževalna orodja, ki jih poganja umetna inteligenca</h3><p>Ustvarite aplikacije za učenje jezikov, interaktivne tutorje, mentorje za programiranje in učna orodja, ki ustvarjajo vprašanja za vajo ter se prilagajajo potrebam učenca.</p><h3>4. Orodja za ustvarjanje vsebine</h3><p>Izdelajte orodja za pripravo osnutkov objav na blogu, vsebin za družbena omrežja, e-poštnih kampanj, opisov izdelkov in video scenarijev. Pred objavo preverite točnost in primernost ustvarjene vsebine.</p><h3>5. Analiza podatkov in vpogledi</h3><p>Uporabnikom omogočite poizvedovanje po zbirkah podatkov v naravnem jeziku, ustvarjanje poročil, prepoznavanje trendov in pripravo razlag podatkov. Izhode preverite glede na izvorne podatke.</p><h3>6. Ustvarjanje kode in odpravljanje napak</h3><p>Izdelajte orodja za ustvarjanje kode in dokumentacije, iskanje napak, refaktoriranje ali pisanje testov. Ustvarjeno kodo pred uporabo preglejte.</p><h3>7. Zbirke znanja in inteligentno iskanje</h3><p>Ustvarite interne zbirke znanja s pogovornim iskanjem, raziskovalnimi pomočniki in orodji za povzemanje dokumentov. Generiranje z dopolnjevanjem na podlagi pridobljenih podatkov lahko model poveže z gradivom, specifičnim za določeno področje. Zaščitite občutljive informacije in ustvarjene odgovore preverite glede na izvorne dokumente.</p><h2>Pogosta vprašanja</h2><p><strong>Ali ima ChatGPT API?</strong></p><p>Da. OpenAI ponuja API za programski dostop do modelov. Aplikacije lahko pošiljajo zahteve HTTP ali uporabljajo uradne SDK-je; v aktualni dokumentaciji preverite razpoložljive modele in funkcije.</p><p><strong>Koliko stane API ChatGPT?</strong></p><p>Cena je odvisna od modela in porabe. Na <a href="https://openai.com/api/pricing/">ceniku OpenAI</a> preverite aktualne tarife in razpoložljive možnosti upravljanja stroškov.</p><p><strong>Kakšna je razlika med ChatGPT in API-jem ChatGPT?</strong></p><p>ChatGPT je pogovorni izdelek. API razvijalcem omogoča programsko pošiljanje zahtev in vključevanje odgovorov modela v aplikacije, pri čemer nadzor določata API in izbrani model.</p><p><strong>Kateri je najnovejši model, ki je na voljo v API-ju ChatGPT?</strong></p><p>Razpoložljivost modelov se spreminja. Za najnovejše modele in zmogljivosti si oglejte aktualno <a href="https://developers.openai.com/api/docs">dokumentacijo API-ja</a> OpenAI.</p><p><strong>Ali naj uporabim Responses API ali Chat Completions?</strong></p><p>API izberite glede na svojo aplikacijo in funkcije, ki jih potrebuje. Dokumentacija OpenAI opisuje aktualne končne točke in navodila za migracijo. Obstoječe aplikacije naj upoštevajo dokumentirana navodila za podporo in migracijo svoje končne točke.</p><p><strong>Ali lahko API ChatGPT uporabljam brezplačno?</strong></p><p>Stroški in morebitna dobroimetja so odvisni od aktualnih pogojev računa in porabe. Pred načrtovanjem proračuna preverite informacije o cenah OpenAI.</p><h2>Izdelujte z API-jem ChatGPT</h2><p>Začnite z dokazom koncepta, ki se osredotoča na en konkreten problem. Na reprezentativnih vhodnih podatkih ocenite rezultat, stroške in zanesljivost, nato pa po potrebi razširite rešitev.</p><p><strong>Ključni viri:</strong></p><ul><li><a href="https://developers.openai.com/api/docs">Dokumentacija API-ja OpenAI</a></li><li><a href="https://developers.openai.com/api/docs/pricing">Cenik API-ja OpenAI</a></li><li><a href="https://platform.openai.com/api-keys">Ključi API OpenAI</a></li><li><a href="https://platform.openai.com/usage">Nadzorna plošča porabe OpenAI</a></li></ul><p>API ChatGPT: kako jo nastaviti, cene in primeri kode (2026)</p><p>Spoznajte <a href="https://ailoot.ai/">ključ API, ki ga izda Ailoot</a>. Z enim ključem API, ki ga izda Ailoot, dobite dostop do 1 284 modelov in različic v 15 kategorijah. Po številu modelov je Ailoot eden največjih usmerjevalnikov za umetno inteligenco na svetu. Uporabljajte Claude, DeepSeek ali Kimi skupaj s FLUX za slike, Kling za video, Eleven v4 za govor, Lyria za glasbo in Tripo3D za 3D-objekte. Ailoot podpira tudi semantično iskanje in strukturirano odločanje.</p><p>Če za projekt potrebujete <a href="https://ailoot.ai/">ključ API za Chat GPT</a>, ustvarite ključ, ki ga izda Ailoot. Prek njegovega API-ja uporabite GPT-6.2 Astra ali GPT-6.2 Sol. Z istega dobroimetja plačujete tudi za Claude, Gemini in večpredstavnostne modele.</p><p>Ali so za vaše aplikacije potrebni ločeni ključ API za ChatGPT? V Ailootu vsakemu projektu dodelite svoj ključ in omejitve. Od preizkusa »ključi API za ChatGPT« do storitev z drugimi modeli lahko dostope ekipe in porabo podjetja upravljate v enem delovnem prostoru Ailoot.</p><p>Nove vodilne modele lahko od prvega dne uporabljate z istim dobroimetjem v Ailootu. Ena naročnina zajema celoten katalog. Z naročnino in promocijskimi kodami lahko pri uporabi modelov prihranite do 50 % v primerjavi z uradnimi cenami, ki jih ponudniki modelov zaračunavajo za uporabo svojih API-jev. Prijavite se v svoj račun na <a href="https://ailoot.ai/">https://ailoot.ai/</a> ali prosite ekipo Ailoot za promocijsko kodo.</p><p><a href="https://ailoot.ai/blog/sl/chatgpt-api-setup-pricing-code-examples-2026/">Ailoot</a></p></article></main></body></html>

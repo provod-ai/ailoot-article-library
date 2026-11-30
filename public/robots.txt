@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ailoot-engineering-ja.onrender.com/sitemap.xml

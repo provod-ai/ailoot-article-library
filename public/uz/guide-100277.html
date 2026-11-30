@@ -1,0 +1,189 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><link rel="canonical" href="https://ailoot-engineering-ja.onrender.com/uz/guide-100277.html"><link rel="alternate" hreflang="ar" href="https://ailoot-engineering-ja.onrender.com/ar/guide-100277.html"><link rel="alternate" hreflang="cs" href="https://ailoot-engineering-ja.onrender.com/cs/guide-100277.html"><link rel="alternate" hreflang="da" href="https://ailoot-engineering-ja.onrender.com/da/guide-100277.html"><link rel="alternate" hreflang="de" href="https://ailoot-engineering-ja.onrender.com/de/guide-100277.html"><link rel="alternate" hreflang="el" href="https://ailoot-engineering-ja.onrender.com/el/guide-100277.html"><link rel="alternate" hreflang="en" href="https://ailoot-engineering-ja.onrender.com/en/guide-100277.html"><link rel="alternate" hreflang="es" href="https://ailoot-engineering-ja.onrender.com/es/guide-100277.html"><link rel="alternate" hreflang="fi" href="https://ailoot-engineering-ja.onrender.com/fi/guide-100277.html"><link rel="alternate" hreflang="fr" href="https://ailoot-engineering-ja.onrender.com/fr/guide-100277.html"><link rel="alternate" hreflang="he" href="https://ailoot-engineering-ja.onrender.com/he/guide-100277.html"><link rel="alternate" hreflang="hu" href="https://ailoot-engineering-ja.onrender.com/hu/guide-100277.html"><link rel="alternate" hreflang="id" href="https://ailoot-engineering-ja.onrender.com/id/guide-100277.html"><link rel="alternate" hreflang="it" href="https://ailoot-engineering-ja.onrender.com/it/guide-100277.html"><link rel="alternate" hreflang="ja" href="https://ailoot-engineering-ja.onrender.com/ja/guide-100277.html"><link rel="alternate" hreflang="kk" href="https://ailoot-engineering-ja.onrender.com/kk/guide-100277.html"><link rel="alternate" hreflang="ko" href="https://ailoot-engineering-ja.onrender.com/ko/guide-100277.html"><link rel="alternate" hreflang="lt" href="https://ailoot-engineering-ja.onrender.com/lt/guide-100277.html"><link rel="alternate" hreflang="ms" href="https://ailoot-engineering-ja.onrender.com/ms/guide-100277.html"><link rel="alternate" hreflang="nb" href="https://ailoot-engineering-ja.onrender.com/nb/guide-100277.html"><link rel="alternate" hreflang="nl" href="https://ailoot-engineering-ja.onrender.com/nl/guide-100277.html"><link rel="alternate" hreflang="pl" href="https://ailoot-engineering-ja.onrender.com/pl/guide-100277.html"><link rel="alternate" hreflang="pt-pt" href="https://ailoot-engineering-ja.onrender.com/pt-pt/guide-100277.html"><link rel="alternate" hreflang="ru" href="https://ailoot-engineering-ja.onrender.com/ru/guide-100277.html"><link rel="alternate" hreflang="sk" href="https://ailoot-engineering-ja.onrender.com/sk/guide-100277.html"><link rel="alternate" hreflang="sl" href="https://ailoot-engineering-ja.onrender.com/sl/guide-100277.html"><link rel="alternate" hreflang="sv" href="https://ailoot-engineering-ja.onrender.com/sv/guide-100277.html"><link rel="alternate" hreflang="th" href="https://ailoot-engineering-ja.onrender.com/th/guide-100277.html"><link rel="alternate" hreflang="uz" href="https://ailoot-engineering-ja.onrender.com/uz/guide-100277.html"><link rel="alternate" hreflang="vi" href="https://ailoot-engineering-ja.onrender.com/vi/guide-100277.html"><link rel="alternate" hreflang="zh-hant-tw" href="https://ailoot-engineering-ja.onrender.com/zh-hant-tw/guide-100277.html"><link rel="alternate" type="application/rss+xml" href="https://ailoot-engineering-ja.onrender.com/uz/rss.xml"><title>ChatGPT API: sozlash, narxlash va kod namunalari (2026)</title><style>body{font:17px/1.8 system-ui,sans-serif;max-width:76ch;margin:2rem auto;padding:0 1rem}pre{overflow:auto}code{font-size:.93em}img{max-width:100%;height:auto}table{display:block;overflow:auto}nav{margin-bottom:2rem}</style></head><body><nav><a href="/uz/">Ailoot Engineering</a> · <a href="/uz/rss.xml">RSS</a></nav><main><article><h1>ChatGPT API: sozlash, narxlash va kod namunalari (2026)</h1><p>ChatGPT API dasturchilarga OpenAI modellaridan dasturiy ravishda foydalanish imkonini beradi. Ushbu qo‘llanmada API kalitini sozlash, model tanlash, narxlar, kod namunalari, ilovalar yaratish va xarajatlarni boshqarish usullari yoritilgan.</p><h2>ChatGPT API nima?</h2><p>ChatGPT API dasturchilarga HTTP so‘rovlari orqali AI imkoniyatlarini ilovalarga integratsiya qilish imkonini beradi. Ilovalar OpenAI’ga tuzilmali so‘rovlar yuboradi va model natijalarini o‘z ichiga olgan JSON javoblarini oladi.</p><h3>ChatGPT API qanday ishlaydi</h3><p>Jarayon to‘rt bosqichdan iborat:</p><p><strong>Siz so‘rov yuborasiz.</strong> Ilovangiz OpenAI’ga model nomi, xabarlar va temperature hamda token cheklovlari kabi parametrlarni o‘z ichiga olgan JSON foydali yuklamasi bilan POST so‘rovini yuboradi.</p><p><strong>OpenAI so‘rovni qayta ishlaydi.</strong> Model javob yaratadi va uni JSON obyektida qaytaradi. Oqimli uzatish yoqilganda tokenlar bosqichma-bosqich keladi.</p><p><strong>Ilovangiz javobni oladi.</strong> Javob yaratilgan kontent, tokenlardan foydalanish, model haqida ma’lumot va so‘rov identifikatorini o‘z ichiga oladi.</p><p><strong>Hisob-kitob amalga oshiriladi.</strong> To‘lov qayta ishlangan tokenlarga bog‘liq. Kiruvchi va chiquvchi tokenlar uchun tariflar turlicha bo‘lishi mumkin.</p><p>Prompt uzunligi, model tanlovi va keshlash unumdorlik hamda xarajatlarga ta’sir qiladi.</p><h2>ChatGPT API modellari va narxlari (2026)</h2><p>Modellarning mavjudligi, xususiyatlari va narxlari o‘zgarishi mumkin. Joriy ma’lumotlarni OpenAI’ning <a href="https://openai.com/api/pricing/">API narxlari</a> va <a href="https://developers.openai.com/api/docs">dasturchilar hujjatlari</a> sahifalaridan tekshiring. Narxlar odatda kiruvchi va chiquvchi tokenlar asosida belgilanadi; ular uchun tariflar turlicha bo‘lishi mumkin.</p><h3>Modellar va imkoniyatlar</h3><p>Manbada GPT-5.4, GPT-5.4 mini, GPT-5.4 nano, GPT-5.4 pro, GPT-5.2, GPT-5 mini, GPT-5 nano, GPT-4.1, GPT-4.1 mini, GPT-4.1 nano, o3, o4-mini va o3-mini sanab o‘tilgan. Chiqarilish sanalari, narxlar, kontekst oynasi, modellarning mavjudligi va imkoniyatlari haqidagi muayyan da’volar vaqt o‘tishi bilan o‘zgaradi, shuning uchun ulardan foydalanishdan oldin amaldagi rasmiy hujjatlardan tekshirish kerak.</p><h3>Modelni qanday tanlash kerak</h3><p>Modelni vazifangiz, sifat talablari, kechikish va budjetga qarab tanlang. Nomzod modellarni ish yuklamangizga xos vazifalarda sinab ko‘ring va natija sifati bilan xarajatlarni solishtiring.</p><ul><li>Mijozlarni qo‘llab-quvvatlash, savol-javob va kontent yaratish: modellarni odatiy so‘rovlarda solishtiring.</li><li>Kod yaratish, tahlil va agent ish jarayonlari: o‘z vazifalaringizdagi sifatni baholang.</li><li>Tasvirni tushunish va multimodal ilovalar: model kerakli kirish ma’lumotlarini qo‘llab-quvvatlashini tekshiring.</li><li>Matematika va ko‘p bosqichli mulohaza yuritish: mulohaza yurituvchi modellarni talablaringiz asosida sinang.</li><li>Tasniflash va ma’lumot ajratib olish: aniqlik bilan birga o‘tkazish qobiliyati va xarajatlarni ham hisobga oling.</li></ul><h2>ChatGPT API’ni qanday sozlash kerak</h2><p>So‘rovlarni autentifikatsiya qilish uchun API kaliti kerak. Uni maxfiy ma’lumot deb hisoblang va xavfsiz saqlang.</p><h3>OpenAI API kalitini qanday olish kerak</h3><p><strong>1-qadam: OpenAI Platform’ga kiring</strong></p><ul><li><a href="https://platform.openai.com/api-keys">platform.openai.com/api-keys</a> sahifasiga o‘ting va tizimga kiring yoki hisob yarating.</li></ul><p><strong>2-qadam: API kalitingizni yarating</strong></p><ul><li>Boshqaruv panelida <strong>API Keys</strong> bo‘limini oching.</li><li><strong>Create new secret key</strong> bandini tanlang va xohlasangiz, loyihaga xos nom bering.</li><li>Kalit ko‘rsatilganda uni nusxalang; keyin yana ko‘rsatilmasligi mumkin.</li></ul><p><strong>3-qadam: Uni xavfsiz saqlang</strong></p><ul><li>Kalitni parollar boshqaruvchisida yoki muhit o‘zgaruvchisida saqlang.</li><li>API kalitlarini hech qachon versiyalarni boshqarish tizimiga qo‘shmang yoki mijoz tomonidagi kodda oshkor qilmang.</li><li><code>.env</code> faylidan foydalansangiz, uni <code>.gitignore</code> fayliga qo‘shing va versiyalarni boshqarish tizimidan tashqarida saqlang.</li></ul><p><strong>Xavfsizlik bo‘yicha eslatmalar:</strong></p><ul><li>Kalit hisobingiz va to‘lovlaringiz bilan bog‘liq ruxsatlarni berishi mumkin.</li><li>Kalit yo‘qolsa, yangisini yarating.</li><li>Buzib kirilgan bo‘lishi mumkin bo‘lgan kalitlarni bekor qiling.</li><li>Mavjud bo‘lsa, turli loyihalar uchun alohida, tegishli doiradagi kalitlardan foydalaning.</li></ul><h2>Dasturlash muhitini sozlash</h2><p>API’dan HTTP so‘rovlarini yubora oladigan istalgan dasturlash tilida foydalanish mumkin. Python, JavaScript va Java keng tarqalgan tanlovlardir.</p><h3>1. Python: soddalik va boy ekotizim</h3><p>Python sintaksisi va kutubxonalar ekotizimi uni keng tarqalgan tanlovga aylantiradi. OpenAI’ning Python paketi autentifikatsiya, so‘rovlarni formatlash va xatolarni qayta ishlashni soddalashtirishi mumkin. <code>python-dotenv</code> kabi paketlar muhit o‘zgaruvchilarini boshqarishga yordam beradi.</p><p>Python mashinaviy o‘rganish, ma’lumotlar ilmi, veb-dasturlash va avtomatlashtirishda ham qo‘llanadi, shu bois API chaqiruvlarini ma’lumotlarni qayta ishlash bilan birlashtiradigan loyihalar uchun foydalidir.</p><h3>2. JavaScript: veb-ilovalar uchun moslashuvchanlik</h3><p>JavaScript Node.js asosidagi backend ilovalari va React, Vue yoki Next.js kabi freymvorklardan foydalanadigan veb-ilovalar uchun mos keladi. Uning <code>async</code>/<code>await</code> va Promises kabi asinxron imkoniyatlari API so‘rovlarini bloklamasdan bajarishga yordam beradi.</p><h3>3. Java: kengayuvchanlik va unumdorlik</h3><p>Java korporativ ilovalarda keng qo‘llanadi. Statik tiplash ayrim xatolarni kompilyatsiya vaqtida aniqlashi mumkin, bir vaqtda bajarish imkoniyatlari esa ilovalarga bir nechta so‘rovni qayta ishlashga yordam beradi. Java mavjud Java tizimlari bilan integratsiyalashadigan dasturiy ta’minot uchun mos bo‘lishi mumkin.</p><p>Quyidagi namunalarda Python ishlatiladi. JavaScript yoki Java’dan foydalansangiz, sintaksisni tilingiz va SDK’ingizga moslang.</p><h2>ChatGPT API’dan foydalanish bo‘yicha eng yaxshi amaliyotlar</h2><h3>1. Aniq va muayyan promptlar yozing</h3><p>Aniq va muayyan ko‘rsatmalar javoblarning foydaliligini oshirishi mumkin.</p><ul><li>Kerakli format, ohang va uzunlikni belgilang.</li><li>Foydali bo‘lsa, misollar keltiring.</li><li>Xulq-atvor va kontekstni belgilash uchun dasturchi ko‘rsatmalaridan foydalaning.</li><li>Murakkab vazifalarni kichikroq bosqichlarga ajrating.</li></ul><p>Misol:</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()  # Reads OPENAI_API_KEY from the environment.
+
+# Vague instructions leave the topic and format open.
+vague = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Write about marketing.&quot;}],
+)
+print(vague.choices[0].message.content)
+
+# Specify the audience, deliverable, and focus.
+specific = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[
+        {&quot;role&quot;: &quot;developer&quot;, &quot;content&quot;: &quot;Write concise advice for SaaS teams.&quot;},
+        {&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+            &quot;Write three paragraphs on email marketing for a SaaS startup &quot;
+            &quot;selling to small businesses. Cover deliverability, segmentation, &quot;
+            &quot;and automation.&quot;
+        )},
+    ],
+)
+print(specific.choices[0].message.content)
+</code></pre><h3>2. Ishonchli ma’lumotlar uchun tuzilmali natijalardan foydalaning</h3><p>JSON yoki boshqa tuzilmali ma’lumotlar uchun erkin matnni tahlil qilish o‘rniga API’ning tuzilmali natija funksiyalaridan foydalaning. Qo‘llab-quvvatlanadigan format va cheklovlar haqida hujjatlardan bilib oling.</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+        &quot;Extract the product name, price in US dollars, and category: &quot;
+        &quot;The iPhone 15 Pro costs $999 and is a smartphone.&quot;
+    )}],
+    response_format={
+        &quot;type&quot;: &quot;json_schema&quot;,
+        &quot;json_schema&quot;: {
+            &quot;name&quot;: &quot;product_extraction&quot;,
+            &quot;strict&quot;: True,
+            &quot;schema&quot;: {
+                &quot;type&quot;: &quot;object&quot;,
+                &quot;properties&quot;: {
+                    &quot;product_name&quot;: {&quot;type&quot;: &quot;string&quot;},
+                    &quot;price&quot;: {&quot;type&quot;: &quot;number&quot;},
+                    &quot;category&quot;: {&quot;type&quot;: &quot;string&quot;},
+                },
+                &quot;required&quot;: [&quot;product_name&quot;, &quot;price&quot;, &quot;category&quot;],
+                &quot;additionalProperties&quot;: False,
+            },
+        },
+    },
+)
+choice = response.choices[0]
+message = choice.message
+if message.refusal:
+    raise RuntimeError(message.refusal)
+if choice.finish_reason != &quot;stop&quot; or not message.content:
+    raise RuntimeError(f&quot;No complete JSON response ({choice.finish_reason}).&quot;)
+product = json.loads(message.content)
+print(product)
+</code></pre><h3>3. Foydalanuvchilar uchun qulaylikni oshirish maqsadida oqimli uzatishni joriy qiling</h3><p>Oqimli uzatish javob to‘liq tayyor bo‘lishini kutmasdan, kontent kelishi bilan uni ko‘rsatish imkonini beradi.</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+with client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain quantum computing simply.&quot;}],
+    stream=True,
+) as stream:
+    for chunk in stream:
+        if chunk.choices:
+            text = chunk.choices[0].delta.content
+            if text:
+                print(text, end=&quot;&quot;, flush=True)
+print()
+</code></pre><h3>4. Kontekst va token cheklovlarini boshqaring</h3><p>Modelning kontekst oynasi kirish va chiqish uchun mavjud tokenlar sonini cheklaydi. Matn qisqarib qolishi va kutilmagan xarajatlarning oldini olish uchun sarfni kuzatib boring.</p><ul><li>Suhbat tarixini ixcham saqlang; eski xabarlarni qisqacha bayon qiling yoki olib tashlang.</li><li>Model va API qo‘llab-quvvatlaydigan tegishli chiqish cheklovidan foydalaning.</li><li>Javobdagi foydalanish ma’lumotlarini tekshiring.</li><li>Uzun hujjatlarni bo‘laklarga ajratish yoki qisqacha bayon qilishni ko‘rib chiqing.</li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain an API in two sentences.&quot;}],
+    max_completion_tokens=500,
+)
+print(response.choices[0].message.content)
+if response.usage is not None:
+    print(f&quot;Tokens used: {response.usage.total_tokens}&quot;)
+</code></pre><h3>5. Xatolarni to‘g‘ri qayta ishlang</h3><p>Tarmoq muammolari, so‘rovlar tezligi cheklovlari, noto‘g‘ri kirish ma’lumotlari yoki xizmatdagi uzilishlar tufayli so‘rovlar bajarilmay qolishi mumkin. Xatolarni SDK va API hujjatlariga muvofiq qayta ishlang.</p><p>prompt.py</p><pre><code>from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+import math
+import random
+import time
+
+from openai import APIConnectionError, APIStatusError, OpenAI, RateLimitError
+
+
+def retry_delay(error, attempt):
+    hint = error.response.headers.get(&quot;Retry-After&quot;)
+    if hint:
+        try:
+            seconds = float(hint)
+        except ValueError:
+            try:
+                date = parsedate_to_datetime(hint)
+                seconds = max(0.0, (date - datetime.now(timezone.utc)).total_seconds())
+            except (ValueError, TypeError, OverflowError):
+                seconds = -1
+        if math.isfinite(seconds) and seconds &gt;= 0:
+            return seconds
+    return 2**attempt + random.uniform(0, 0.25)
+
+
+client = OpenAI(max_retries=0, timeout=10.0)
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Suggest one way to improve API reliability.&quot;}]
+max_attempts = 3
+for attempt in range(max_attempts):
+    try:
+        response = client.chat.completions.create(model=&quot;gpt-4.1-mini&quot;, messages=messages)
+        print(response.choices[0].message.content)
+        break
+    except RateLimitError as error:
+        # Retry transient rate limits. Quota and billing errors need action.
+        if error.code != &quot;rate_limit_exceeded&quot; or attempt == max_attempts - 1:
+            raise
+        delay = retry_delay(error, attempt)
+        if delay &gt; 5:
+            raise
+        time.sleep(delay)
+    except APIConnectionError as error:
+        raise SystemExit(&quot;Connection failed. Check connectivity before resending.&quot;) from error
+    except APIStatusError as error:
+        raise SystemExit(f&quot;API returned HTTP {error.status_code}.&quot;) from error
+</code></pre><h3>6. Xarajatlarni optimallashtiring</h3><ul><li>Vazifaga mos modelni tanlang hamda sifat va xarajatlarni solishtiring.</li><li>Keragidan ortiq uzun javoblarning oldini olish uchun chiqish uzunligiga cheklov qo‘ying.</li><li>O‘rinli bo‘lsa, takroriy so‘rovlar natijalarini keshlang.</li><li>Qo‘llab-quvvatlansa va mos kelsa, o‘xshash so‘rovlarni guruhlab yuboring.</li><li><a href="https://platform.openai.com/usage">OpenAI foydalanish paneli</a> orqali xarajatlarni kuzating.</li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+prompt = &quot;Summarize in one sentence: The meeting moved from Monday to Tuesday.&quot;
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: prompt}],
+    max_completion_tokens=150,
+    temperature=0.3,
+)
+print(response.choices[0].message.content)
+</code></pre><p>Modellarning joriy narxlarini <a href="https://openai.com/api/pricing/">OpenAI narxlari sahifasi</a>dan tekshiring.</p><h3>7. So‘rovlar tezligini cheklashni joriy qiling</h3><p>Hisob va xizmat sharoitlariga qarab, vaqt davomida so‘rovlar va tokenlarga cheklovlar qo‘llanishi mumkin. 429 javobi tezlik cheklovi ishga tushganini bildiradi.</p><ul><li>Zarur bo‘lsa, so‘rovlar orasidagi tanaffusni bosqichma-bosqich uzaytiring.</li><li>So‘rovlar tezligini kuzating va kerak bo‘lsa, uni cheklang.</li><li>Hisobingizning joriy cheklovlari va ularni o‘zgartirishga qo‘yilgan talablarni tekshiring.</li><li>Mos ish yuklamalari uchun paketli qayta ishlashni ko‘rib chiqing.</li></ul><h3>8. Vositalarni integratsiya qilish uchun funksiyalarni chaqirishdan foydalaning</h3><p>Funksiyalarni chaqirish modelga ilovangizdan funksiya yoki vositani chaqirishni so‘rash imkonini beradi. Ilovangiz chaqiruvni bajaradi va tegishli hollarda natijalarni qaytaradi.</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+
+def celsius_to_fahrenheit(celsius):
+    return celsius * 9 / 5 + 32
+
+
+client = OpenAI()
+tools = [{
+    &quot;type&quot;: &quot;function&quot;,
+    &quot;function&quot;: {
+        &quot;name&quot;: &quot;celsius_to_fahrenheit&quot;,
+        &quot;description&quot;: &quot;Convert a temperature from Celsius to Fahrenheit.&quot;,
+        &quot;strict&quot;: True,
+        &quot;parameters&quot;: {
+            &quot;type&quot;: &quot;object&quot;,
+            &quot;properties&quot;: {&quot;celsius&quot;: {&quot;type&quot;: &quot;number&quot;}},
+            &quot;required&quot;: [&quot;celsius&quot;],
+            &quot;additionalProperties&quot;: False,
+        },
+    },
+}]
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Convert 20 degrees Celsius to Fahrenheit.&quot;}]
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;, messages=messages, tools=tools,
+    tool_choice=&quot;required&quot;, parallel_tool_calls=False,
+)
+assistant = response.choices[0].message
+if not assistant.tool_calls:
+    raise RuntimeError(assistant.refusal or &quot;The model did not request the tool.&quot;)
+messages.append(assistant)
+for call in assistant.tool_calls:
+    if call.function.name != &quot;celsius_to_fahrenheit&quot;:
+        raise ValueError(f&quot;Unexpected tool: {call.function.name}&quot;)
+    arguments = json.loads(call.function.arguments)
+    fahrenheit = celsius_to_fahrenheit(**arguments)
+    messages.append({
+        &quot;role&quot;: &quot;tool&quot;,
+        &quot;tool_call_id&quot;: call.id,
+        &quot;content&quot;: json.dumps({&quot;fahrenheit&quot;: fahrenheit}),
+    })
+
+final = client.chat.completions.create(model=&quot;gpt-4.1&quot;, messages=messages)
+print(final.choices[0].message.content)
+</code></pre><h3>9. API kalitingizni himoya qiling</h3><ul><li>Kalitlarni hech qachon versiyalarni boshqarish tizimiga qo‘shmang.</li><li>Kalitlarni muhit o‘zgaruvchilarida yoki boshqa xavfsiz joyda saqlang.</li><li>Zarur bo‘lganda kalitlarni almashtiring va eskirgan yoki oshkor bo‘lgan kalitlarni bekor qiling.</li><li>Mavjud bo‘lsa, har bir loyiha uchun alohida kalitlardan foydalaning.</li><li>Kutilmagan faoliyatni aniqlash uchun foydalanishni kuzating.</li><li>Qo‘llab-quvvatlansa, kalit ruxsatlarini cheklang.</li></ul><h3>10. Turli modellarni sinab ko‘ring</h3><p>Modellarni ish yuklamangizga xos vazifalarda sifat, kechikish va xarajat bo‘yicha solishtiring. Talablaringizga javob beradigan modeldan boshlang va sinovlar boshqa model kerakligini ko‘rsatsa, unga o‘ting.</p><h2>So‘rovlar tezligi cheklovlari va kirish darajalari</h2><p>Cheklovlar va hisob darajalari o‘zgarishi mumkin. Hisobga xos cheklovlar, xarajat nazorati va so‘rovlar tezligiga oid tafsilotlarni <a href="https://platform.openai.com/usage">OpenAI foydalanish paneli</a> va joriy hujjatlardan tekshiring. So‘rov tezlik bo‘yicha cheklansa, API ko‘rsatmalariga amal qiling va tanaffusni mos ravishda uzaytirish strategiyasidan foydalaning.</p><h2>ChatGPT API yordamida yaratish mumkin bo‘lgan ilovalar g‘oyalari</h2><h3>1. Mijozlarni qo‘llab-quvvatlash chat-botlari</h3><p>Ko‘p beriladigan savollarga javob beradigan, buyurtmalarni kuzatadigan, muammolarni hal qilishga yordam beradigan va mijozlarni qo‘llab-quvvatlaydigan yordamchilar yarating. Funksiyalarni chaqirish orqali ilovani CRM, murojaatlarni boshqarish yoki buyurtmalarni boshqarish tizimlariga ulash mumkin.</p><h3>2. Unumdorlik uchun virtual yordamchilar</h3><p>Unumdorlik API’laridan foydalanib, jadvalni boshqaradigan, xatlar qoralamasini yozadigan, vazifalarni tartibga soladigan, hujjatlarni qisqacha bayon qiladigan va uchrashuv qaydlaridan bajarilishi kerak bo‘lgan ishlarni ajratib oladigan yordamchilar yarating.</p><h3>3. AI asosidagi ta’lim vositalari</h3><p>Til o‘rganish ilovalari, interaktiv repetitorlar, dasturlash bo‘yicha mentorlar va mashq savollari yaratib, o‘quvchining ehtiyojlariga moslashadigan o‘quv vositalarini yarating.</p><h3>4. Kontent yaratish vositalari</h3><p>Blog postlari, ijtimoiy tarmoq kontenti, email kampaniyalari, mahsulot tavsiflari va video ssenariylari qoralamalarini tayyorlash vositalarini yarating. Nashr qilishdan oldin yaratilgan kontentning aniqligi va mosligini tekshiring.</p><h3>5. Ma’lumotlarni tahlil qilish va xulosalar</h3><p>Foydalanuvchilarga ma’lumotlar bazalariga tabiiy tilda so‘rov yuborish, hisobotlar yaratish, tendensiyalarni aniqlash va ma’lumotlarga izoh berish imkonini bering. Natijalarni asosiy ma’lumotlar bilan tekshiring.</p><h3>6. Kod yaratish va xatolarni tuzatish</h3><p>Kod yaratish, hujjatlashtirish, xatolarni topish, refaktoring yoki test yozish vositalarini yarating. Yaratilgan koddan foydalanishdan oldin uni tekshiring.</p><h3>7. Bilimlar bazalari va aqlli qidiruv</h3><p>Suhbat tarzidagi qidiruv, tadqiqot yordamchilari va hujjatlarni qisqacha bayon qiluvchi vositalarni o‘z ichiga olgan ichki bilimlar bazalarini yarating. Qidiruv bilan boyitilgan generatsiya modelni muayyan sohaga oid materiallarga ulashi mumkin. Maxfiy ma’lumotlarni himoya qiling va yaratilgan javoblarni manba hujjatlar bilan tekshiring.</p><h2>Tez-tez so‘raladigan savollar</h2><p><strong>ChatGPT’ning API’si bormi?</strong></p><p>Ha. OpenAI modellardan dasturiy foydalanish uchun API taqdim etadi. Ilovalar HTTP so‘rovlarini yuborishi yoki rasmiy SDK’lardan foydalanishi mumkin; mavjud modellar va funksiyalar haqida joriy hujjatlardan bilib oling.</p><p><strong>ChatGPT API qancha turadi?</strong></p><p>Narx model va foydalanish hajmiga bog‘liq. Joriy tariflar va mavjud xarajatlarni boshqarish usullari uchun <a href="https://openai.com/api/pricing/">OpenAI narxlari sahifasiga</a> qarang.</p><p><strong>ChatGPT bilan ChatGPT API o‘rtasidagi farq nima?</strong></p><p>ChatGPT — suhbatlashish uchun mo‘ljallangan mahsulot. API dasturchilarga so‘rovlarni dasturiy yuborish va model javoblarini ilovalarga integratsiya qilish imkonini beradi; boshqaruv imkoniyatlari API va tanlangan modelga qarab belgilanadi.</p><p><strong>ChatGPT API’da mavjud eng yangi model qaysi?</strong></p><p>Modellarning mavjudligi o‘zgarib turadi. Eng yangi modellar va imkoniyatlar uchun OpenAI’ning amaldagi <a href="https://developers.openai.com/api/docs">API hujjatlariga</a> murojaat qiling.</p><p><strong>Responses API’dan foydalanaymi yoki Chat Completions’danmi?</strong></p><p>Ilovangiz va unga kerakli funksiyalarga qarab API tanlang. OpenAI hujjatlarida joriy endpointlar va migratsiya bo‘yicha ko‘rsatmalar bayon qilingan. Mavjud ilovalar o‘z endpointi uchun hujjatlashtirilgan qo‘llab-quvvatlash va migratsiya ko‘rsatmalariga amal qilishi kerak.</p><p><strong>ChatGPT API’dan bepul foydalana olamanmi?</strong></p><p>Xarajatlar va mavjud kreditlar hisobning amaldagi shartlari hamda foydalanish hajmiga bog‘liq. Budjetni rejalashtirishdan oldin OpenAI narxlari haqidagi ma’lumotlarni tekshiring.</p><h2>ChatGPT API bilan yarating</h2><p>Bitta muayyan muammoga qaratilgan konsepsiya sinovidan boshlang. Natija, xarajat va ishonchlilikni odatiy kirish ma’lumotlarida baholang, so‘ngra zarur bo‘lsa, ko‘lamni kengaytiring.</p><p><strong>Muhim manbalar:</strong></p><ul><li><a href="https://developers.openai.com/api/docs">OpenAI API hujjatlari</a></li><li><a href="https://developers.openai.com/api/docs/pricing">OpenAI API narxlari</a></li><li><a href="https://platform.openai.com/api-keys">OpenAI API kalitlari</a></li><li><a href="https://platform.openai.com/usage">OpenAI foydalanish paneli</a></li></ul><p>ChatGPT API: sozlash, narxlash va kod namunalari (2026)</p><p><a href="https://ailoot.ai/">Ailoot beradigan API kalitini</a> xizmati bilan tanishing. Ailoot bergan bitta API kaliti bilan 15 toifadagi 1 284 ta model va variantdan foydalanishingiz mumkin. Modellar soni bo‘yicha Ailoot dunyodagi eng yirik AI routerlaridan biri. Claude, DeepSeek yoki Kimi bilan loyihangizni yarating. Tasvir uchun FLUX, video uchun Kling, nutq uchun Eleven v4, musiqa uchun Lyria va 3D obyektlar uchun Tripo3D’ni tanlang. Ailoot semantik qidiruv va tuzilmali qarorlarni ham qo‘llab-quvvatlaydi.</p><p>Loyihangizga <a href="https://ailoot.ai/">Chat GPT API kaliti</a> kerakmi? Ailoot hisobingizda o‘z kalitingizni yarating va Ailoot API’si orqali GPT-6.2 Astra yoki GPT-6.2 Sol modelidan foydalaning. Claude, Gemini va multimedia modellaridan foydalanish uchun ham shu umumiy balansdan to‘laysiz.</p><p>Bir nechta ilovaga alohida ChatGPT API kaliti kerakmi? Har bir loyiha uchun Ailootda alohida kalit yarating va limitlarini belgilang. Bu ilk “ChatGPT API kalitlari” prototipidan bir nechta model bilan ishlaydigan tayyor xizmatlargacha qo‘l keladi. Jamoa a’zolarining kirish huquqlarini va kompaniya xarajatlarini Ailootning bitta ish maydonidan boshqaring.</p><p>Yangi flagman modellar chiqqan kunidanoq ulardan o‘sha Ailoot balansi orqali foydalaning. Bitta obuna butun katalogni qamrab oladi. Obuna va promokodlar model provayderlarining rasmiy API tariflariga nisbatan 50% gacha tejash imkonini beradi. <a href="https://ailoot.ai/">https://ailoot.ai/</a> manzilida shaxsiy kabinetingizga kiring yoki Ailoot jamoasidan promokod so‘rang.</p><p><a href="https://ailoot.ai/blog/uz/chatgpt-api-setup-pricing-code-examples-2026/">Ailoot</a></p></article></main></body></html>

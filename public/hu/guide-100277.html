@@ -1,0 +1,189 @@
+<!doctype html><html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><link rel="canonical" href="https://ailoot-engineering-ja.onrender.com/hu/guide-100277.html"><link rel="alternate" hreflang="ar" href="https://ailoot-engineering-ja.onrender.com/ar/guide-100277.html"><link rel="alternate" hreflang="cs" href="https://ailoot-engineering-ja.onrender.com/cs/guide-100277.html"><link rel="alternate" hreflang="da" href="https://ailoot-engineering-ja.onrender.com/da/guide-100277.html"><link rel="alternate" hreflang="de" href="https://ailoot-engineering-ja.onrender.com/de/guide-100277.html"><link rel="alternate" hreflang="el" href="https://ailoot-engineering-ja.onrender.com/el/guide-100277.html"><link rel="alternate" hreflang="en" href="https://ailoot-engineering-ja.onrender.com/en/guide-100277.html"><link rel="alternate" hreflang="es" href="https://ailoot-engineering-ja.onrender.com/es/guide-100277.html"><link rel="alternate" hreflang="fi" href="https://ailoot-engineering-ja.onrender.com/fi/guide-100277.html"><link rel="alternate" hreflang="fr" href="https://ailoot-engineering-ja.onrender.com/fr/guide-100277.html"><link rel="alternate" hreflang="he" href="https://ailoot-engineering-ja.onrender.com/he/guide-100277.html"><link rel="alternate" hreflang="hu" href="https://ailoot-engineering-ja.onrender.com/hu/guide-100277.html"><link rel="alternate" hreflang="id" href="https://ailoot-engineering-ja.onrender.com/id/guide-100277.html"><link rel="alternate" hreflang="it" href="https://ailoot-engineering-ja.onrender.com/it/guide-100277.html"><link rel="alternate" hreflang="ja" href="https://ailoot-engineering-ja.onrender.com/ja/guide-100277.html"><link rel="alternate" hreflang="kk" href="https://ailoot-engineering-ja.onrender.com/kk/guide-100277.html"><link rel="alternate" hreflang="ko" href="https://ailoot-engineering-ja.onrender.com/ko/guide-100277.html"><link rel="alternate" hreflang="lt" href="https://ailoot-engineering-ja.onrender.com/lt/guide-100277.html"><link rel="alternate" hreflang="ms" href="https://ailoot-engineering-ja.onrender.com/ms/guide-100277.html"><link rel="alternate" hreflang="nb" href="https://ailoot-engineering-ja.onrender.com/nb/guide-100277.html"><link rel="alternate" hreflang="nl" href="https://ailoot-engineering-ja.onrender.com/nl/guide-100277.html"><link rel="alternate" hreflang="pl" href="https://ailoot-engineering-ja.onrender.com/pl/guide-100277.html"><link rel="alternate" hreflang="pt-pt" href="https://ailoot-engineering-ja.onrender.com/pt-pt/guide-100277.html"><link rel="alternate" hreflang="ru" href="https://ailoot-engineering-ja.onrender.com/ru/guide-100277.html"><link rel="alternate" hreflang="sk" href="https://ailoot-engineering-ja.onrender.com/sk/guide-100277.html"><link rel="alternate" hreflang="sl" href="https://ailoot-engineering-ja.onrender.com/sl/guide-100277.html"><link rel="alternate" hreflang="sv" href="https://ailoot-engineering-ja.onrender.com/sv/guide-100277.html"><link rel="alternate" hreflang="th" href="https://ailoot-engineering-ja.onrender.com/th/guide-100277.html"><link rel="alternate" hreflang="uz" href="https://ailoot-engineering-ja.onrender.com/uz/guide-100277.html"><link rel="alternate" hreflang="vi" href="https://ailoot-engineering-ja.onrender.com/vi/guide-100277.html"><link rel="alternate" hreflang="zh-hant-tw" href="https://ailoot-engineering-ja.onrender.com/zh-hant-tw/guide-100277.html"><link rel="alternate" type="application/rss+xml" href="https://ailoot-engineering-ja.onrender.com/hu/rss.xml"><title>ChatGPT API: Beállítás, árazás és kódpéldák (2026)</title><style>body{font:17px/1.8 system-ui,sans-serif;max-width:76ch;margin:2rem auto;padding:0 1rem}pre{overflow:auto}code{font-size:.93em}img{max-width:100%;height:auto}table{display:block;overflow:auto}nav{margin-bottom:2rem}</style></head><body><nav><a href="/hu/">Ailoot Engineering</a> · <a href="/hu/rss.xml">RSS</a></nav><main><article><h1>ChatGPT API: Beállítás, árazás és kódpéldák (2026)</h1><p>A ChatGPT API programozott hozzáférést biztosít a fejlesztőknek az OpenAI modelljeihez. Ez az útmutató az API-kulcs beállítását, a modellválasztást, az árazást, a kódpéldákat, valamint az alkalmazásépítés és a költségkezelés bevált gyakorlatait mutatja be.</p><h2>Mi az a ChatGPT API?</h2><p>A ChatGPT API lehetővé teszi a fejlesztők számára, hogy HTTP-kéréseken keresztül AI-képességeket integráljanak alkalmazásokba. Az alkalmazások strukturált kéréseket küldenek az OpenAI-nak, és a modell kimenetét tartalmazó JSON-válaszokat kapnak.</p><h3>Hogyan működik a ChatGPT API?</h3><p>A folyamat négy lépésből áll:</p><p><strong>Ön elküld egy kérést.</strong> Az alkalmazás POST-kérést küld az OpenAI-nak egy JSON-adattörzzsel, amely tartalmazza a modell nevét, az üzeneteket és olyan paramétereket, mint a hőmérséklet és a tokenkorlátok.</p><p><strong>Az OpenAI feldolgozza a kérést.</strong> A modell választ generál, majd egy JSON-objektumban visszaküldi. A streamelés bekapcsolásakor a tokenek fokozatosan érkeznek.</p><p><strong>Az alkalmazás megkapja a választ.</strong> A válasz tartalmazza a generált tartalmat, a tokenhasználatot, a modell adatait és a kérésazonosítót.</p><p><strong>A számlázás megtörténik.</strong> A díjak a feldolgozott tokenektől függenek. A bemeneti és kimeneti tokenek díja eltérhet.</p><p>A prompt hossza, a modell kiválasztása és a gyorsítótárazás egyaránt hatással van a teljesítményre és a költségekre.</p><h2>ChatGPT API-modellek és árak (2026)</h2><p>A modellek elérhetősége, funkciói és árai változhatnak. Az aktuális részletekért tekintse meg az OpenAI <a href="https://openai.com/api/pricing/">API-árait</a> és <a href="https://developers.openai.com/api/docs">fejlesztői dokumentációját</a>. Az árazás általában a bemeneti és kimeneti tokeneken alapul, amelyek díjszabása eltérhet.</p><h3>Modellek és képességek</h3><p>A forrás a következőket sorolja fel: GPT-5.4, GPT-5.4 mini, GPT-5.4 nano, GPT-5.4 pro, GPT-5.2, GPT-5 mini, GPT-5 nano, GPT-4.1, GPT-4.1 mini, GPT-4.1 nano, o3, o4-mini és o3-mini. A forrás konkrét állításai a megjelenési dátumokról, árakról, kontextusablakokról, modell-elérhetőségről és képességekről idővel változhatnak, ezért használat előtt ellenőrizze őket az aktuális hivatalos dokumentációban.</p><h3>Hogyan válasszon modellt?</h3><p>A feladat, a minőségi elvárások, a késleltetés és a költségkeret alapján válasszon modellt. Tesztelje a jelölteket reprezentatív munkaterheléseken, és hasonlítsa össze a kimenet minőségét és a költségeket.</p><ul><li>Ügyfélszolgálat, kérdések és válaszok, valamint tartalomgenerálás: hasonlítsa össze a modelleket reprezentatív kéréseken.</li><li>Kódgenerálás, elemzés és ügynöki munkafolyamatok: értékelje a minőséget a saját feladatai alapján.</li><li>Képfelismerés és multimodális alkalmazások: ellenőrizze, milyen bemeneteket támogat a modell.</li><li>Matematika és többlépéses következtetés: tesztelje az érvelő modelleket az igényei szerint.</li><li>Osztályozás és adatkinyerés: a pontosság mellett vegye figyelembe az áteresztőképességet és a költségeket is.</li></ul><h2>A ChatGPT API beállítása</h2><p>A kérések hitelesítéséhez API-kulcsra van szükség. Kezelje titokként, és tárolja biztonságosan.</p><h3>OpenAI API-kulcs beszerzése</h3><p><strong>1. lépés: Lépjen be az OpenAI Platformra</strong></p><ul><li>Látogasson el a <a href="https://platform.openai.com/api-keys">platform.openai.com/api-keys</a> oldalra, majd jelentkezzen be, vagy hozzon létre fiókot.</li></ul><p><strong>2. lépés: Hozza létre az API-kulcsot</strong></p><ul><li>Nyissa meg az irányítópulton az <strong>API Keys</strong> menüpontot.</li><li>Válassza a <strong>Create new secret key</strong> lehetőséget, és igény szerint adjon meg egy projektspecifikus nevet.</li><li>Másolja ki a kulcsot, amikor megjelenik; előfordulhat, hogy később már nem jelenik meg újra.</li></ul><p><strong>3. lépés: Tárolja biztonságosan</strong></p><ul><li>Tárolja a kulcsot jelszókezelőben vagy környezeti változóként.</li><li>Soha ne véglegesítsen API-kulcsokat verziókezelőben, és ne tegye őket elérhetővé kliensoldali kódban.</li><li>Ha <code>.env</code> fájlt használ, vegye fel a <code>.gitignore</code> fájlba, és tartsa távol a verziókezelőtől.</li></ul><p><strong>Biztonsági megjegyzések:</strong></p><ul><li>A kulcs hozzáférést biztosíthat a fiókjához és a számlázáshoz kapcsolódó erőforrásokhoz.</li><li>Ha elveszíti a kulcsot, hozzon létre helyette újat.</li><li>Vonja vissza azokat a kulcsokat, amelyek esetleg illetéktelenek kezébe kerültek.</li><li>Ha lehetséges, használjon külön, megfelelő hatókörű kulcsokat a különböző projektekhez.</li></ul><h2>A fejlesztői környezet beállítása</h2><p>Az API bármely olyan programozási nyelvből használható, amely képes HTTP-kéréseket küldeni. A Python, a JavaScript és a Java gyakori választás.</p><h3>1. Python: egyszerűség és gazdag ökoszisztéma</h3><p>A Python szintaxisa és könyvtári ökoszisztémája miatt gyakori választás. Az OpenAI Python-csomagja egyszerűsítheti a hitelesítést, a kérések formázását és a hibakezelést. Az olyan csomagok, mint a <code>python-dotenv</code>, segíthetnek a környezeti változók kezelésében.</p><p>A Pythont gépi tanulásra, adattudományra, webfejlesztésre és automatizálásra is használják, ezért hasznos lehet olyan projektekben, amelyek az API-hívásokat adatfeldolgozással kombinálják.</p><h3>2. JavaScript: rugalmasság webalkalmazásokhoz</h3><p>A JavaScript használható Node.js-alapú háttérrendszerekhez és olyan keretrendszereket alkalmazó webalkalmazásokhoz, mint a React, a Vue vagy a Next.js. Aszinkron funkciói, köztük az <code>async</code>/<code>await</code> és a Promises, támogatják a nem blokkoló API-kéréseket.</p><h3>3. Java: skálázhatóság és teljesítmény</h3><p>A Javát gyakran használják vállalati alkalmazásokhoz. A statikus típusosság egyes hibákat már fordítási időben felismerhet, az egyidejűségi funkciók pedig segíthetnek az alkalmazásoknak több kérés kezelésében. Olyan szoftverekhez is megfelelő lehet, amelyek meglévő Java-rendszerekkel integrálódnak.</p><p>Az alábbi példák Pythont használnak. Ha JavaScriptet vagy Javát használ, igazítsa a szintaxist a nyelvéhez és az SDK-jához.</p><h2>A ChatGPT API használatának bevált gyakorlatai</h2><h3>1. Írjon világos és konkrét promptokat</h3><p>A világos, konkrét utasítások hasznosabb válaszokat eredményezhetnek.</p><ul><li>Adja meg a kívánt formátumot, hangnemet és terjedelmet.</li><li>Ha hasznos, mellékeljen példákat.</li><li>A viselkedés és a kontextus meghatározásához használjon fejlesztői utasításokat.</li><li>Bontsa a komplex feladatokat kisebb lépésekre.</li></ul><p>Példa:</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()  # Reads OPENAI_API_KEY from the environment.
+
+# Vague instructions leave the topic and format open.
+vague = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Write about marketing.&quot;}],
+)
+print(vague.choices[0].message.content)
+
+# Specify the audience, deliverable, and focus.
+specific = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[
+        {&quot;role&quot;: &quot;developer&quot;, &quot;content&quot;: &quot;Write concise advice for SaaS teams.&quot;},
+        {&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+            &quot;Write three paragraphs on email marketing for a SaaS startup &quot;
+            &quot;selling to small businesses. Cover deliverability, segmentation, &quot;
+            &quot;and automation.&quot;
+        )},
+    ],
+)
+print(specific.choices[0].message.content)
+</code></pre><h3>2. Használjon strukturált kimenetet a megbízható adatokért</h3><p>JSON vagy más strukturált adatok esetén szabad szöveg elemzése helyett használja az API strukturált kimeneti funkcióit. A támogatott formátumokról és korlátozásokról a dokumentációban tájékozódjon.</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+        &quot;Extract the product name, price in US dollars, and category: &quot;
+        &quot;The iPhone 15 Pro costs $999 and is a smartphone.&quot;
+    )}],
+    response_format={
+        &quot;type&quot;: &quot;json_schema&quot;,
+        &quot;json_schema&quot;: {
+            &quot;name&quot;: &quot;product_extraction&quot;,
+            &quot;strict&quot;: True,
+            &quot;schema&quot;: {
+                &quot;type&quot;: &quot;object&quot;,
+                &quot;properties&quot;: {
+                    &quot;product_name&quot;: {&quot;type&quot;: &quot;string&quot;},
+                    &quot;price&quot;: {&quot;type&quot;: &quot;number&quot;},
+                    &quot;category&quot;: {&quot;type&quot;: &quot;string&quot;},
+                },
+                &quot;required&quot;: [&quot;product_name&quot;, &quot;price&quot;, &quot;category&quot;],
+                &quot;additionalProperties&quot;: False,
+            },
+        },
+    },
+)
+choice = response.choices[0]
+message = choice.message
+if message.refusal:
+    raise RuntimeError(message.refusal)
+if choice.finish_reason != &quot;stop&quot; or not message.content:
+    raise RuntimeError(f&quot;No complete JSON response ({choice.finish_reason}).&quot;)
+product = json.loads(message.content)
+print(product)
+</code></pre><h3>3. Vezessen be streamelést a jobb felhasználói élményért</h3><p>A streamelés lehetővé teszi, hogy a válasz tartalma érkezés közben jelenjen meg, ahelyett hogy a teljes válaszra kellene várni.</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+with client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain quantum computing simply.&quot;}],
+    stream=True,
+) as stream:
+    for chunk in stream:
+        if chunk.choices:
+            text = chunk.choices[0].delta.content
+            if text:
+                print(text, end=&quot;&quot;, flush=True)
+print()
+</code></pre><h3>4. Kezelje a kontextust és a tokenkorlátokat</h3><p>A modell kontextusablaka korlátozza a bemenethez és a kimenethez rendelkezésre álló tokenek számát. Kövesse nyomon a használatot, hogy elkerülje a csonkolást és a váratlan költségeket.</p><ul><li>Tartsa tömören a beszélgetés előzményeit; foglalja össze vagy vágja le a régebbi üzeneteket.</li><li>Használja a modell és az API által támogatott megfelelő kimeneti korlátot.</li><li>Ellenőrizze a válaszban szereplő használati adatokat.</li><li>Hosszú dokumentumoknál fontolja meg a darabolást vagy az összefoglalást.</li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain an API in two sentences.&quot;}],
+    max_completion_tokens=500,
+)
+print(response.choices[0].message.content)
+if response.usage is not None:
+    print(f&quot;Tokens used: {response.usage.total_tokens}&quot;)
+</code></pre><h3>5. Kezelje megfelelően a hibákat</h3><p>A kérések hálózati problémák, sebességkorlátozások, érvénytelen bemenet vagy szolgáltatáskiesés miatt meghiúsulhatnak. A hibákat az SDK és az API dokumentációjának megfelelően kezelje.</p><p>prompt.py</p><pre><code>from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+import math
+import random
+import time
+
+from openai import APIConnectionError, APIStatusError, OpenAI, RateLimitError
+
+
+def retry_delay(error, attempt):
+    hint = error.response.headers.get(&quot;Retry-After&quot;)
+    if hint:
+        try:
+            seconds = float(hint)
+        except ValueError:
+            try:
+                date = parsedate_to_datetime(hint)
+                seconds = max(0.0, (date - datetime.now(timezone.utc)).total_seconds())
+            except (ValueError, TypeError, OverflowError):
+                seconds = -1
+        if math.isfinite(seconds) and seconds &gt;= 0:
+            return seconds
+    return 2**attempt + random.uniform(0, 0.25)
+
+
+client = OpenAI(max_retries=0, timeout=10.0)
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Suggest one way to improve API reliability.&quot;}]
+max_attempts = 3
+for attempt in range(max_attempts):
+    try:
+        response = client.chat.completions.create(model=&quot;gpt-4.1-mini&quot;, messages=messages)
+        print(response.choices[0].message.content)
+        break
+    except RateLimitError as error:
+        # Retry transient rate limits. Quota and billing errors need action.
+        if error.code != &quot;rate_limit_exceeded&quot; or attempt == max_attempts - 1:
+            raise
+        delay = retry_delay(error, attempt)
+        if delay &gt; 5:
+            raise
+        time.sleep(delay)
+    except APIConnectionError as error:
+        raise SystemExit(&quot;Connection failed. Check connectivity before resending.&quot;) from error
+    except APIStatusError as error:
+        raise SystemExit(f&quot;API returned HTTP {error.status_code}.&quot;) from error
+</code></pre><h3>6. Optimalizálja a költségeket</h3><ul><li>Válasszon a feladathoz illő modellt, és hasonlítsa össze a minőséget és a költségeket.</li><li>Állítson be kimeneti korlátot, hogy elkerülje a szükségtelenül hosszú válaszokat.</li><li>Ismétlődő lekérdezéseknél, ha megfelelő, gyorsítótárazza az eredményeket.</li><li>Ha támogatott és megfelelő, csoportosítsa a hasonló kéréseket.</li><li>Kövesse nyomon a kiadásokat az <a href="https://platform.openai.com/usage">OpenAI használati irányítópultján</a>.</li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+prompt = &quot;Summarize in one sentence: The meeting moved from Monday to Tuesday.&quot;
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: prompt}],
+    max_completion_tokens=150,
+    temperature=0.3,
+)
+print(response.choices[0].message.content)
+</code></pre><p>Az aktuális modellárakat az <a href="https://openai.com/api/pricing/">OpenAI árazási oldalán</a> tekintheti meg.</p><h3>7. Alkalmazzon sebességkorlátozást</h3><p>A fiók és a szolgáltatás körülményeitől függően a kérésekre és a tokenekre időalapú sebességkorlátozások vonatkozhatnak. A 429-es válasz sebességkorlátozási állapotot jelez.</p><ul><li>Szükség esetén alkalmazzon növekvő várakozási időt.</li><li>Kövesse a kérések ütemét, és szükség esetén korlátozza azt.</li><li>Ellenőrizze fiókja aktuális korlátait, valamint a módosításukra való jogosultságot.</li><li>Megfelelő munkaterhelésekhez fontolja meg a kötegelt feldolgozást.</li></ul><h3>8. Használjon function callingot az eszközintegrációhoz</h3><p>A function calling lehetővé teszi, hogy a modell kérje az alkalmazástól egy függvény vagy eszköz meghívását. Az alkalmazás kezeli a hívást, és szükség szerint visszaküldi az eredményeket.</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+
+def celsius_to_fahrenheit(celsius):
+    return celsius * 9 / 5 + 32
+
+
+client = OpenAI()
+tools = [{
+    &quot;type&quot;: &quot;function&quot;,
+    &quot;function&quot;: {
+        &quot;name&quot;: &quot;celsius_to_fahrenheit&quot;,
+        &quot;description&quot;: &quot;Convert a temperature from Celsius to Fahrenheit.&quot;,
+        &quot;strict&quot;: True,
+        &quot;parameters&quot;: {
+            &quot;type&quot;: &quot;object&quot;,
+            &quot;properties&quot;: {&quot;celsius&quot;: {&quot;type&quot;: &quot;number&quot;}},
+            &quot;required&quot;: [&quot;celsius&quot;],
+            &quot;additionalProperties&quot;: False,
+        },
+    },
+}]
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Convert 20 degrees Celsius to Fahrenheit.&quot;}]
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;, messages=messages, tools=tools,
+    tool_choice=&quot;required&quot;, parallel_tool_calls=False,
+)
+assistant = response.choices[0].message
+if not assistant.tool_calls:
+    raise RuntimeError(assistant.refusal or &quot;The model did not request the tool.&quot;)
+messages.append(assistant)
+for call in assistant.tool_calls:
+    if call.function.name != &quot;celsius_to_fahrenheit&quot;:
+        raise ValueError(f&quot;Unexpected tool: {call.function.name}&quot;)
+    arguments = json.loads(call.function.arguments)
+    fahrenheit = celsius_to_fahrenheit(**arguments)
+    messages.append({
+        &quot;role&quot;: &quot;tool&quot;,
+        &quot;tool_call_id&quot;: call.id,
+        &quot;content&quot;: json.dumps({&quot;fahrenheit&quot;: fahrenheit}),
+    })
+
+final = client.chat.completions.create(model=&quot;gpt-4.1&quot;, messages=messages)
+print(final.choices[0].message.content)
+</code></pre><h3>9. Védje API-kulcsát</h3><ul><li>Soha ne véglegesítse a kulcsokat verziókezelőben.</li><li>Tartsa a kulcsokat környezeti változókban vagy más biztonságos tárolóban.</li><li>Szükség esetén cserélje le a kulcsokat, a régieket vagy nyilvánosságra kerülteket pedig vonja vissza.</li><li>Ha lehetséges, használjon külön kulcsot minden projekthez.</li><li>Figyelje a használatot, hogy észrevegye a váratlan tevékenységeket.</li><li>Ha támogatott, korlátozza a kulcs jogosultságait.</li></ul><h3>10. Teszteljen különböző modellekkel</h3><p>Reprezentatív munkaterheléseken hasonlítsa össze a modelleket minőség, késleltetés és költség szempontjából. Kezdjen egy olyan modellel, amely megfelel az igényeinek, és csak akkor váltson másikra, ha a tesztek ezt indokolják.</p><h2>Sebességkorlátozások és hozzáférési szintek</h2><p>A korlátozások és a fiókszintek változhatnak. A fiókspecifikus korlátokról, a kiadások szabályozásáról és a sebességkorlátozások részleteiről az <a href="https://platform.openai.com/usage">OpenAI használati irányítópultján</a> és az aktuális dokumentációban tájékozódjon. Sebességkorlátozott kérés esetén kövesse az API útmutatását, és alkalmazzon megfelelő várakozási stratégiát.</p><h2>Alkalmazásötletek a ChatGPT API-hoz</h2><h3>1. Ügyfélszolgálati chatbotok</h3><p>Építsen olyan asszisztenseket, amelyek megválaszolják a gyakori kérdéseket, nyomon követik a rendeléseket, elhárítják a problémákat és ügyfélszolgálatot nyújtanak. A function calling összekapcsolhatja az alkalmazást CRM-, jegykezelő vagy rendeléskezelő rendszerekkel.</p><h3>2. Virtuális produktivitási asszisztensek</h3><p>Építsen olyan asszisztenseket, amelyek produktivitási API-k használatával kezelik a beosztásokat, e-maileket fogalmaznak, rendszerezik a feladatokat, dokumentumokat foglalnak össze, és cselekvési tételeket emelnek ki az értekezleti jegyzetekből.</p><h3>3. AI-alapú oktatási eszközök</h3><p>Készítsen nyelvtanuló alkalmazásokat, interaktív oktatókat, programozási mentorokat és tanulási eszközöket, amelyek gyakorlókérdéseket generálnak és alkalmazkodnak a tanuló igényeihez.</p><h3>4. Tartalomkészítő eszközök</h3><p>Építsen eszközöket blogbejegyzések, közösségimédia-tartalmak, e-mail-kampányok, termékleírások és videóforgatókönyvek vázlatainak elkészítéséhez. Közzététel előtt ellenőrizze a generált tartalom pontosságát és megfelelőségét.</p><h3>5. Adatelemzés és betekintések</h3><p>Tegye lehetővé a felhasználók számára, hogy természetes nyelven kérdezzenek le adatbázisokat, jelentéseket készítsenek, trendeket azonosítsanak és magyarázatokat készítsenek az adatokról. Ellenőrizze a kimeneteket az alapul szolgáló adatokkal.</p><h3>6. Kódgenerálás és hibakeresés</h3><p>Építsen kódgeneráló, dokumentációíró, hibakereső, refaktoráló vagy tesztíró eszközöket. Használat előtt vizsgálja át a generált kódot.</p><h3>7. Tudásbázisok és intelligens keresés</h3><p>Hozzon létre belső tudásbázisokat beszélgetésalapú kereséssel, kutatási asszisztensekkel és dokumentumösszefoglaló eszközökkel. A retrieval-augmented generation összekapcsolhatja a modellt szakterületi anyagokkal. Védje a bizalmas adatokat, és ellenőrizze a generált válaszokat a forrásdokumentumok alapján.</p><h2>Gyakran ismételt kérdések</h2><p><strong>Van API-ja a ChatGPT-nek?</strong></p><p>Igen. Az OpenAI programozott modellhozzáférést biztosító API-t kínál. Az alkalmazások HTTP-kéréseket küldhetnek vagy hivatalos SDK-kat használhatnak; az elérhető modellekről és funkciókról az aktuális dokumentációban tájékozódjon.</p><p><strong>Mennyibe kerül a ChatGPT API?</strong></p><p>Az ár a modelltől és a használattól függ. Az aktuális díjakért és az elérhető költségkezelési lehetőségekért tekintse meg az <a href="https://openai.com/api/pricing/">OpenAI árazási oldalát</a>.</p><p><strong>Mi a különbség a ChatGPT és a ChatGPT API között?</strong></p><p>A ChatGPT egy beszélgetésalapú termék. Az API lehetővé teszi a fejlesztőknek, hogy programozottan küldjenek kéréseket, és a modell válaszait alkalmazásokba integrálják; a rendelkezésre álló vezérlési lehetőségeket az API és a kiválasztott modell határozza meg.</p><p><strong>Melyik a ChatGPT API legújabb elérhető modellje?</strong></p><p>A modellek elérhetősége változik. A legújabb modellekről és képességekről az OpenAI aktuális <a href="https://developers.openai.com/api/docs">API-dokumentációjában</a> tájékozódjon.</p><p><strong>A Responses API-t vagy a Chat Completions szolgáltatást használjam?</strong></p><p>Az alkalmazás és a szükséges funkciók alapján válasszon API-t. Az OpenAI dokumentációja ismerteti az aktuális végpontokat és a migrációs útmutatót. A meglévő alkalmazások esetében kövesse az adott végpontra vonatkozó dokumentált támogatási és migrációs útmutatást.</p><p><strong>Használhatom ingyen a ChatGPT API-t?</strong></p><p>A költségek és az esetleges kreditek az aktuális fiókfeltételektől és a használattól függenek. Költségkeret tervezése előtt tekintse meg az OpenAI árazási információit.</p><h2>Építsen a ChatGPT API-val</h2><p>Kezdjen egyetlen konkrét problémára összpontosító koncepciópróbával. Értékelje az eredményt, a költséget és a megbízhatóságot reprezentatív bemeneteken, majd szükség szerint bővítse a megoldást.</p><p><strong>Alapvető források:</strong></p><ul><li><a href="https://developers.openai.com/api/docs">OpenAI API-dokumentáció</a></li><li><a href="https://developers.openai.com/api/docs/pricing">OpenAI API-árazás</a></li><li><a href="https://platform.openai.com/api-keys">OpenAI API-kulcsok</a></li><li><a href="https://platform.openai.com/usage">OpenAI használati irányítópult</a></li></ul><p>ChatGPT API: Beállítás, árazás és kódpéldák (2026)</p><p>Ismerd meg <a href="https://ailoot.ai/">az Ailoot által kiadott API-kulcsot</a>. Az Ailoot egyetlen API-kulcsot ad ki 15 kategória 1 284 modelljéhez és modellváltozatához. A modellek száma alapján az Ailoot a világ egyik legnagyobb MI-átjárója. Használd a Claude, a DeepSeek vagy a Kimi modelljeit a FLUX képgenerálásával, a Kling videógenerálásával, az Eleven v4 beszédmodelljével, a Lyria zenéjével és a Tripo3D 3D-s elemeivel együtt. Az Ailoot a szemantikus keresést és a strukturált döntéseket is támogatja.</p><p>Ha <a href="https://ailoot.ai/">Chat GPT API-kulcs</a> kell a projektedhez, hozz létre egy Ailoot által kiadott kulcsot. Az Ailoot API-ján keresztül használhatod a GPT-6.2 Astra vagy a GPT-6.2 Sol modellt. A Claude, a Gemini és a médiamodellek használata is ugyanazt az egyenleget terheli.</p><p>Több alkalmazáshoz kellenek külön ChatGPT API-kulcs? Az első „ChatGPT API-kulcsok” prototípustól a több modellt használó szolgáltatásokig minden projekthez létrehozhatsz külön kulcsot, és saját limiteket állíthatsz be hozzá. A csapat hozzáféréseit és a vállalati kiadásokat egyetlen Ailoot-munkaterületen kezelheted.</p><p>Használd az új csúcsmodelleket a megjelenésük napjától, ugyanarról az Ailoot-egyenlegről. Egyetlen előfizetés lefedi a teljes katalógust. Az előfizetésekkel és promóciós kódokkal akár 50%-ot is megtakaríthatsz a modelleken a szolgáltatók hivatalos API-áraihoz képest. Nyisd meg a fiókodat a <a href="https://ailoot.ai/">https://ailoot.ai/</a> oldalon, vagy kérj promóciós kódot az Ailoot csapatától.</p><p><a href="https://ailoot.ai/blog/hu/chatgpt-api-setup-pricing-code-examples-2026/">Ailoot</a></p></article></main></body></html>

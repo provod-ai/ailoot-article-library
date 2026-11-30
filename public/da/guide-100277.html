@@ -1,0 +1,189 @@
+<!doctype html><html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><link rel="canonical" href="https://ailoot-engineering-ja.onrender.com/da/guide-100277.html"><link rel="alternate" hreflang="ar" href="https://ailoot-engineering-ja.onrender.com/ar/guide-100277.html"><link rel="alternate" hreflang="cs" href="https://ailoot-engineering-ja.onrender.com/cs/guide-100277.html"><link rel="alternate" hreflang="da" href="https://ailoot-engineering-ja.onrender.com/da/guide-100277.html"><link rel="alternate" hreflang="de" href="https://ailoot-engineering-ja.onrender.com/de/guide-100277.html"><link rel="alternate" hreflang="el" href="https://ailoot-engineering-ja.onrender.com/el/guide-100277.html"><link rel="alternate" hreflang="en" href="https://ailoot-engineering-ja.onrender.com/en/guide-100277.html"><link rel="alternate" hreflang="es" href="https://ailoot-engineering-ja.onrender.com/es/guide-100277.html"><link rel="alternate" hreflang="fi" href="https://ailoot-engineering-ja.onrender.com/fi/guide-100277.html"><link rel="alternate" hreflang="fr" href="https://ailoot-engineering-ja.onrender.com/fr/guide-100277.html"><link rel="alternate" hreflang="he" href="https://ailoot-engineering-ja.onrender.com/he/guide-100277.html"><link rel="alternate" hreflang="hu" href="https://ailoot-engineering-ja.onrender.com/hu/guide-100277.html"><link rel="alternate" hreflang="id" href="https://ailoot-engineering-ja.onrender.com/id/guide-100277.html"><link rel="alternate" hreflang="it" href="https://ailoot-engineering-ja.onrender.com/it/guide-100277.html"><link rel="alternate" hreflang="ja" href="https://ailoot-engineering-ja.onrender.com/ja/guide-100277.html"><link rel="alternate" hreflang="kk" href="https://ailoot-engineering-ja.onrender.com/kk/guide-100277.html"><link rel="alternate" hreflang="ko" href="https://ailoot-engineering-ja.onrender.com/ko/guide-100277.html"><link rel="alternate" hreflang="lt" href="https://ailoot-engineering-ja.onrender.com/lt/guide-100277.html"><link rel="alternate" hreflang="ms" href="https://ailoot-engineering-ja.onrender.com/ms/guide-100277.html"><link rel="alternate" hreflang="nb" href="https://ailoot-engineering-ja.onrender.com/nb/guide-100277.html"><link rel="alternate" hreflang="nl" href="https://ailoot-engineering-ja.onrender.com/nl/guide-100277.html"><link rel="alternate" hreflang="pl" href="https://ailoot-engineering-ja.onrender.com/pl/guide-100277.html"><link rel="alternate" hreflang="pt-pt" href="https://ailoot-engineering-ja.onrender.com/pt-pt/guide-100277.html"><link rel="alternate" hreflang="ru" href="https://ailoot-engineering-ja.onrender.com/ru/guide-100277.html"><link rel="alternate" hreflang="sk" href="https://ailoot-engineering-ja.onrender.com/sk/guide-100277.html"><link rel="alternate" hreflang="sl" href="https://ailoot-engineering-ja.onrender.com/sl/guide-100277.html"><link rel="alternate" hreflang="sv" href="https://ailoot-engineering-ja.onrender.com/sv/guide-100277.html"><link rel="alternate" hreflang="th" href="https://ailoot-engineering-ja.onrender.com/th/guide-100277.html"><link rel="alternate" hreflang="uz" href="https://ailoot-engineering-ja.onrender.com/uz/guide-100277.html"><link rel="alternate" hreflang="vi" href="https://ailoot-engineering-ja.onrender.com/vi/guide-100277.html"><link rel="alternate" hreflang="zh-hant-tw" href="https://ailoot-engineering-ja.onrender.com/zh-hant-tw/guide-100277.html"><link rel="alternate" type="application/rss+xml" href="https://ailoot-engineering-ja.onrender.com/da/rss.xml"><title>ChatGPT API: Sådan konfigurerer du den, priser og kodeeksempler (2026)</title><style>body{font:17px/1.8 system-ui,sans-serif;max-width:76ch;margin:2rem auto;padding:0 1rem}pre{overflow:auto}code{font-size:.93em}img{max-width:100%;height:auto}table{display:block;overflow:auto}nav{margin-bottom:2rem}</style></head><body><nav><a href="/da/">Ailoot Engineering</a> · <a href="/da/rss.xml">RSS</a></nav><main><article><h1>ChatGPT API: Sådan konfigurerer du den, priser og kodeeksempler (2026)</h1><p>ChatGPT API giver udviklere programmatisk adgang til OpenAI-modeller. Denne vejledning gennemgår opsætning af API-nøgler, valg af modeller, priser, kodeeksempler og metoder til at bygge applikationer og styre omkostninger.</p><h2>Hvad er ChatGPT API?</h2><p>ChatGPT API gør det muligt for udviklere at integrere AI-funktioner i applikationer via HTTP-anmodninger. Applikationer sender strukturerede anmodninger til OpenAI og modtager JSON-svar med modellens output.</p><h3>Sådan fungerer ChatGPT API</h3><p>Processen følger fire trin:</p><p><strong>Du sender en anmodning.</strong> Din applikation sender en POST-anmodning til OpenAI med en JSON-payload, der indeholder et modelnavn, meddelelser og parametre som temperatur og tokenbegrænsninger.</p><p><strong>OpenAI behandler anmodningen.</strong> Modellen genererer et svar og returnerer det i et JSON-objekt. Når streaming er aktiveret, ankommer tokens løbende.</p><p><strong>Din applikation modtager svaret.</strong> Svaret indeholder genereret indhold, tokenforbrug, modeloplysninger og et anmodnings-ID.</p><p><strong>Der opkræves betaling.</strong> Gebyrerne afhænger af de behandlede tokens. Input- og outputtokens kan have forskellige priser.</p><p>Promptens længde, modelvalg og caching påvirker ydeevne og omkostninger.</p><h2>ChatGPT API-modeller og priser (2026)</h2><p>Modellernes tilgængelighed, funktioner og priser kan ændre sig. Se OpenAI&#x27;s <a href="https://openai.com/api/pricing/">API-priser</a> og <a href="https://developers.openai.com/api/docs">udviklerdokumentation</a> for aktuelle oplysninger. Priserne er generelt baseret på input- og outputtokens, som kan have forskellige takster.</p><h3>Modeller og funktioner</h3><p>Kilden oplister GPT-5.4, GPT-5.4 mini, GPT-5.4 nano, GPT-5.4 pro, GPT-5.2, GPT-5 mini, GPT-5 nano, GPT-4.1, GPT-4.1 mini, GPT-4.1 nano, o3, o4-mini og o3-mini. Dens specifikke påstande om lanceringsdatoer, priser, kontekstvinduer, modellernes tilgængelighed og funktioner er tidsfølsomme og bør kontrolleres i den aktuelle officielle dokumentation før brug.</p><h3>Sådan vælger du en model</h3><p>Vælg en model ud fra din opgave, kvalitetskrav, svartid og budget. Test kandidater på repræsentative arbejdsbelastninger, og sammenlign outputkvalitet og omkostninger.</p><ul><li>Kundesupport, spørgsmål og svar samt indholdsgenerering: sammenlign modeller på repræsentative anmodninger.</li><li>Kodegenerering, analyse og agentarbejdsgange: vurder kvaliteten på dine egne opgaver.</li><li>Billedforståelse og multimodale applikationer: bekræft, hvilke input modellen understøtter.</li><li>Matematik og ræsonnement i flere trin: test ræsonnementsmodeller i forhold til dine krav.</li><li>Klassifikation og udtræk: overvej gennemløb og omkostninger sammen med nøjagtighed.</li></ul><h2>Sådan konfigurerer du ChatGPT API</h2><p>Du skal bruge en API-nøgle til at godkende anmodninger. Behandl den som en hemmelighed, og opbevar den sikkert.</p><h3>Sådan får du en OpenAI API-nøgle</h3><p><strong>Trin 1: Åbn OpenAI Platform</strong></p><ul><li>Gå til <a href="https://platform.openai.com/api-keys">platform.openai.com/api-keys</a>, og log ind eller opret en konto.</li></ul><p><strong>Trin 2: Opret din API-nøgle</strong></p><ul><li>Åbn <strong>API Keys</strong> i kontrolpanelet.</li><li>Vælg <strong>Create new secret key</strong>, og giv den eventuelt et projektspecifikt navn.</li><li>Kopiér nøglen, når den vises; den vises muligvis ikke igen.</li></ul><p><strong>Trin 3: Opbevar den sikkert</strong></p><ul><li>Opbevar nøglen i en adgangskodeadministrator eller som en miljøvariabel.</li><li>Læg aldrig API-nøgler i versionsstyring, og eksponér dem ikke i kode på klientsiden.</li><li>Hvis du bruger en <code>.env</code>-fil, skal du føje den til <code>.gitignore</code> og holde filen ude af versionsstyring.</li></ul><p><strong>Sikkerhedsbemærkninger:</strong></p><ul><li>En nøgle kan give adgang, der er knyttet til din konto og fakturering.</li><li>Opret en erstatningsnøgle, hvis du mister en nøgle.</li><li>Tilbagekald nøgler, der kan være kompromitteret.</li><li>Brug separate nøgler med passende begrænsede rettigheder til forskellige projekter, når det er muligt.</li></ul><h2>Opsætning af dit udviklingsmiljø</h2><p>API&#x27;et kan bruges fra ethvert programmeringssprog, der kan sende HTTP-anmodninger. Python, JavaScript og Java er almindelige valg.</p><h3>1. Python: enkelt og med et rigt økosystem</h3><p>Pythons syntaks og biblioteksøkosystem gør sproget til et almindeligt valg. OpenAI&#x27;s Python-pakke kan forenkle godkendelse, formatering af anmodninger og fejlhåndtering. Pakker som <code>python-dotenv</code> kan hjælpe med at håndtere miljøvariabler.</p><p>Python bruges også inden for maskinlæring, datalogi, webudvikling og automatisering, hvilket gør det nyttigt til projekter, der kombinerer API-kald med databehandling.</p><h3>2. JavaScript: fleksibilitet til webapplikationer</h3><p>JavaScript fungerer til backend-applikationer med Node.js og til webapplikationer, der bruger frameworks som React, Vue eller Next.js. De asynkrone funktioner, herunder <code>async</code>/<code>await</code> og Promises, understøtter ikke-blokerende API-anmodninger.</p><h3>3. Java: skalerbarhed og ydeevne</h3><p>Java bruges ofte til virksomhedsapplikationer. Statisk typning kan fange nogle fejl ved kompilering, og sprogets funktioner til samtidighed kan hjælpe applikationer med at håndtere flere anmodninger. Det kan egne sig til software, der integreres med eksisterende Java-systemer.</p><p>Eksemplerne nedenfor bruger Python. Hvis du bruger JavaScript eller Java, skal du tilpasse syntaksen til dit sprog og SDK.</p><h2>Bedste praksis for brug af ChatGPT API</h2><h3>1. Skriv klare og specifikke prompts</h3><p>Klare, specifikke instruktioner kan gøre svarene mere nyttige.</p><ul><li>Angiv det ønskede format, den ønskede tone og længde.</li><li>Giv eksempler, når det er nyttigt.</li><li>Brug udviklerinstruktioner til at angive adfærd og kontekst.</li><li>Opdel komplekse opgaver i mindre trin.</li></ul><p>Eksempel:</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()  # Reads OPENAI_API_KEY from the environment.
+
+# Vague instructions leave the topic and format open.
+vague = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Write about marketing.&quot;}],
+)
+print(vague.choices[0].message.content)
+
+# Specify the audience, deliverable, and focus.
+specific = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[
+        {&quot;role&quot;: &quot;developer&quot;, &quot;content&quot;: &quot;Write concise advice for SaaS teams.&quot;},
+        {&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+            &quot;Write three paragraphs on email marketing for a SaaS startup &quot;
+            &quot;selling to small businesses. Cover deliverability, segmentation, &quot;
+            &quot;and automation.&quot;
+        )},
+    ],
+)
+print(specific.choices[0].message.content)
+</code></pre><h3>2. Brug struktureret output til pålidelige data</h3><p>Til JSON eller andre strukturerede data skal du bruge API&#x27;ets funktioner til struktureret output i stedet for at fortolke fritekst. Se dokumentationen for understøttede formater og begrænsninger.</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+        &quot;Extract the product name, price in US dollars, and category: &quot;
+        &quot;The iPhone 15 Pro costs $999 and is a smartphone.&quot;
+    )}],
+    response_format={
+        &quot;type&quot;: &quot;json_schema&quot;,
+        &quot;json_schema&quot;: {
+            &quot;name&quot;: &quot;product_extraction&quot;,
+            &quot;strict&quot;: True,
+            &quot;schema&quot;: {
+                &quot;type&quot;: &quot;object&quot;,
+                &quot;properties&quot;: {
+                    &quot;product_name&quot;: {&quot;type&quot;: &quot;string&quot;},
+                    &quot;price&quot;: {&quot;type&quot;: &quot;number&quot;},
+                    &quot;category&quot;: {&quot;type&quot;: &quot;string&quot;},
+                },
+                &quot;required&quot;: [&quot;product_name&quot;, &quot;price&quot;, &quot;category&quot;],
+                &quot;additionalProperties&quot;: False,
+            },
+        },
+    },
+)
+choice = response.choices[0]
+message = choice.message
+if message.refusal:
+    raise RuntimeError(message.refusal)
+if choice.finish_reason != &quot;stop&quot; or not message.content:
+    raise RuntimeError(f&quot;No complete JSON response ({choice.finish_reason}).&quot;)
+product = json.loads(message.content)
+print(product)
+</code></pre><h3>3. Implementér streaming for en bedre brugeroplevelse</h3><p>Streaming kan vise svarindholdet, efterhånden som det ankommer, i stedet for at vente på, at hele svaret er færdigt.</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+with client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain quantum computing simply.&quot;}],
+    stream=True,
+) as stream:
+    for chunk in stream:
+        if chunk.choices:
+            text = chunk.choices[0].delta.content
+            if text:
+                print(text, end=&quot;&quot;, flush=True)
+print()
+</code></pre><h3>4. Håndter kontekst og tokenbegrænsninger</h3><p>En models kontekstvindue begrænser antallet af tokens, der er tilgængelige til input og output. Hold øje med forbruget for at undgå afkortning og uventede omkostninger.</p><ul><li>Hold samtalehistorikken kort; opsummér eller fjern ældre meddelelser.</li><li>Brug en passende outputgrænse, som modellen og API&#x27;et understøtter.</li><li>Kontrollér oplysninger om svarforbruget.</li><li>Overvej at opdele eller opsummere lange dokumenter.</li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain an API in two sentences.&quot;}],
+    max_completion_tokens=500,
+)
+print(response.choices[0].message.content)
+if response.usage is not None:
+    print(f&quot;Tokens used: {response.usage.total_tokens}&quot;)
+</code></pre><h3>5. Håndtér fejl på en hensigtsmæssig måde</h3><p>Anmodninger kan mislykkes på grund af netværksproblemer, hastighedsbegrænsninger, ugyldigt input eller driftsafbrydelser. Håndtér fejl i overensstemmelse med dokumentationen for SDK&#x27;et og API&#x27;et.</p><p>prompt.py</p><pre><code>from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+import math
+import random
+import time
+
+from openai import APIConnectionError, APIStatusError, OpenAI, RateLimitError
+
+
+def retry_delay(error, attempt):
+    hint = error.response.headers.get(&quot;Retry-After&quot;)
+    if hint:
+        try:
+            seconds = float(hint)
+        except ValueError:
+            try:
+                date = parsedate_to_datetime(hint)
+                seconds = max(0.0, (date - datetime.now(timezone.utc)).total_seconds())
+            except (ValueError, TypeError, OverflowError):
+                seconds = -1
+        if math.isfinite(seconds) and seconds &gt;= 0:
+            return seconds
+    return 2**attempt + random.uniform(0, 0.25)
+
+
+client = OpenAI(max_retries=0, timeout=10.0)
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Suggest one way to improve API reliability.&quot;}]
+max_attempts = 3
+for attempt in range(max_attempts):
+    try:
+        response = client.chat.completions.create(model=&quot;gpt-4.1-mini&quot;, messages=messages)
+        print(response.choices[0].message.content)
+        break
+    except RateLimitError as error:
+        # Retry transient rate limits. Quota and billing errors need action.
+        if error.code != &quot;rate_limit_exceeded&quot; or attempt == max_attempts - 1:
+            raise
+        delay = retry_delay(error, attempt)
+        if delay &gt; 5:
+            raise
+        time.sleep(delay)
+    except APIConnectionError as error:
+        raise SystemExit(&quot;Connection failed. Check connectivity before resending.&quot;) from error
+    except APIStatusError as error:
+        raise SystemExit(f&quot;API returned HTTP {error.status_code}.&quot;) from error
+</code></pre><h3>6. Optimer omkostningerne</h3><ul><li>Vælg en model, der passer til opgaven, og sammenlign kvalitet og omkostninger.</li><li>Sæt en outputgrænse for at undgå unødigt lange svar.</li><li>Cache resultater for gentagne forespørgsler, når det er relevant.</li><li>Gruppér lignende anmodninger, når det understøttes og passer til opgaven.</li><li>Hold øje med forbruget i <a href="https://platform.openai.com/usage">OpenAI&#x27;s forbrugsoversigt</a>.</li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+prompt = &quot;Summarize in one sentence: The meeting moved from Monday to Tuesday.&quot;
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: prompt}],
+    max_completion_tokens=150,
+    temperature=0.3,
+)
+print(response.choices[0].message.content)
+</code></pre><p>Se <a href="https://openai.com/api/pricing/">OpenAI&#x27;s prisside</a> for aktuelle modelpriser.</p><h3>7. Implementér hastighedsbegrænsning</h3><p>Der kan gælde hastighedsbegrænsninger for anmodninger og tokens over tid afhængigt af konto- og tjenestevilkår. Et 429-svar angiver, at en hastighedsbegrænsning er nået.</p><ul><li>Brug gradvis længere ventetid, når det er relevant.</li><li>Følg anmodningsfrekvensen, og sænk den om nødvendigt.</li><li>Kontrollér din kontos aktuelle grænser og betingelserne for at få dem ændret.</li><li>Overvej batchbehandling til passende arbejdsbelastninger.</li></ul><h3>8. Brug funktionskald til integration af værktøjer</h3><p>Funktionskald giver en model mulighed for at anmode om, at din applikation kalder en funktion eller et værktøj. Din applikation håndterer kaldet og returnerer resultater efter behov.</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+
+def celsius_to_fahrenheit(celsius):
+    return celsius * 9 / 5 + 32
+
+
+client = OpenAI()
+tools = [{
+    &quot;type&quot;: &quot;function&quot;,
+    &quot;function&quot;: {
+        &quot;name&quot;: &quot;celsius_to_fahrenheit&quot;,
+        &quot;description&quot;: &quot;Convert a temperature from Celsius to Fahrenheit.&quot;,
+        &quot;strict&quot;: True,
+        &quot;parameters&quot;: {
+            &quot;type&quot;: &quot;object&quot;,
+            &quot;properties&quot;: {&quot;celsius&quot;: {&quot;type&quot;: &quot;number&quot;}},
+            &quot;required&quot;: [&quot;celsius&quot;],
+            &quot;additionalProperties&quot;: False,
+        },
+    },
+}]
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Convert 20 degrees Celsius to Fahrenheit.&quot;}]
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;, messages=messages, tools=tools,
+    tool_choice=&quot;required&quot;, parallel_tool_calls=False,
+)
+assistant = response.choices[0].message
+if not assistant.tool_calls:
+    raise RuntimeError(assistant.refusal or &quot;The model did not request the tool.&quot;)
+messages.append(assistant)
+for call in assistant.tool_calls:
+    if call.function.name != &quot;celsius_to_fahrenheit&quot;:
+        raise ValueError(f&quot;Unexpected tool: {call.function.name}&quot;)
+    arguments = json.loads(call.function.arguments)
+    fahrenheit = celsius_to_fahrenheit(**arguments)
+    messages.append({
+        &quot;role&quot;: &quot;tool&quot;,
+        &quot;tool_call_id&quot;: call.id,
+        &quot;content&quot;: json.dumps({&quot;fahrenheit&quot;: fahrenheit}),
+    })
+
+final = client.chat.completions.create(model=&quot;gpt-4.1&quot;, messages=messages)
+print(final.choices[0].message.content)
+</code></pre><h3>9. Beskyt din API-nøgle</h3><ul><li>Læg aldrig nøgler i versionsstyring.</li><li>Opbevar nøgler i miljøvariabler eller et andet sikkert lager.</li><li>Rotér nøgler efter behov, og tilbagekald gamle eller eksponerede nøgler.</li><li>Brug separate nøgler til hvert projekt, når det er muligt.</li><li>Overvåg forbruget for uventet aktivitet.</li><li>Begræns nøglernes tilladelser, når det understøttes.</li></ul><h3>10. Test forskellige modeller</h3><p>Sammenlign modeller på repræsentative arbejdsbelastninger med hensyn til kvalitet, svartid og omkostninger. Start med en model, der opfylder dine krav, og skift til en anden, hvis test viser, at det er nødvendigt.</p><h2>Hastighedsbegrænsninger og adgangsniveauer</h2><p>Begrænsninger og kontoniveauer kan ændre sig. Se <a href="https://platform.openai.com/usage">OpenAI&#x27;s forbrugsoversigt</a> og den aktuelle dokumentation for kontospecifikke grænser, udgiftskontrol og oplysninger om hastighedsbegrænsninger. Når en anmodning rammer en hastighedsbegrænsning, skal du følge API&#x27;ets vejledning og bruge en passende strategi med gradvist længere ventetid.</p><h2>Idéer til applikationer, du kan bygge med ChatGPT API</h2><h3>1. Chatbots til kundesupport</h3><p>Byg assistenter, der besvarer ofte stillede spørgsmål, sporer ordrer, fejlsøger problemer og yder kundesupport. Funktionskald kan forbinde en applikation med CRM-, sagsstyrings- eller ordrebehandlingssystemer.</p><h3>2. Virtuelle produktivitetsassistenter</h3><p>Byg assistenter, der administrerer kalendere, skriver e-mailudkast, organiserer opgaver, opsummerer dokumenter og udtrækker handlingspunkter fra mødenotater ved hjælp af produktivitets-API&#x27;er.</p><h3>3. AI-drevne undervisningsværktøjer</h3><p>Opret sprogindlæringsapplikationer, interaktive undervisere, kodningsmentorer og studieværktøjer, der genererer øvelsesspørgsmål og tilpasser sig den lærendes behov.</p><h3>4. Værktøjer til indholdsskabelse</h3><p>Byg værktøjer til at skrive udkast til blogindlæg, indhold til sociale medier, e-mailkampagner, produktbeskrivelser og videomanuskripter. Gennemgå det genererede indhold for nøjagtighed og relevans, før det offentliggøres.</p><h3>5. Dataanalyse og indsigt</h3><p>Lad brugerne forespørge databaser på naturligt sprog, generere rapporter, identificere tendenser og udarbejde forklaringer på data. Validér outputtet mod de underliggende data.</p><h3>6. Kodegenerering og fejlfinding</h3><p>Byg værktøjer til kodegenerering, dokumentation, fejlfinding, refaktorering eller testskrivning. Gennemgå genereret kode, før du bruger den.</p><h3>7. Vidensbaser og intelligent søgning</h3><p>Opret interne vidensbaser med samtalebaseret søgning, researchassistenter og værktøjer, der opsummerer dokumenter. Retrieval-augmented generation kan forbinde en model med domænespecifikt materiale. Beskyt følsomme oplysninger, og verificér genererede svar mod kildedokumenterne.</p><h2>Ofte stillede spørgsmål</h2><p><strong>Har ChatGPT et API?</strong></p><p>Ja. OpenAI stiller et API til rådighed for programmatisk adgang til modeller. Applikationer kan sende HTTP-anmodninger eller bruge officielle SDK&#x27;er. Se den aktuelle dokumentation for tilgængelige modeller og funktioner.</p><p><strong>Hvad koster ChatGPT API?</strong></p><p>Prisen afhænger af modellen og forbruget. Se <a href="https://openai.com/api/pricing/">OpenAI&#x27;s prisside</a> for aktuelle priser og tilgængelige muligheder for omkostningsstyring.</p><p><strong>Hvad er forskellen på ChatGPT og ChatGPT API?</strong></p><p>ChatGPT er et samtaleprodukt. API&#x27;et lader udviklere sende anmodninger programmatisk og integrere modellsvar i applikationer med kontroller, der bestemmes af API&#x27;et og den valgte model.</p><p><strong>Hvad er den nyeste model, der er tilgængelig i ChatGPT API?</strong></p><p>Modellernes tilgængelighed ændrer sig. Se OpenAI&#x27;s aktuelle <a href="https://developers.openai.com/api/docs">API-dokumentation</a> for de nyeste modeller og funktioner.</p><p><strong>Skal jeg bruge Responses API eller Chat Completions?</strong></p><p>Vælg et API ud fra din applikation og de funktioner, den har brug for. OpenAI&#x27;s dokumentation beskriver aktuelle endpoints og vejledning om migrering. Eksisterende applikationer bør følge de dokumenterede instruktioner om understøttelse og migrering for deres endpoint.</p><p><strong>Kan jeg bruge ChatGPT API gratis?</strong></p><p>Omkostninger og eventuelle kreditter afhænger af de aktuelle kontovilkår og forbruget. Se OpenAI&#x27;s prisoplysninger, før du lægger et budget.</p><h2>Byg med ChatGPT API</h2><p>Start med et proof of concept, der fokuserer på ét specifikt problem. Vurdér resultatet, omkostningerne og pålideligheden med repræsentative input, og udvid derefter efter behov.</p><p><strong>Vigtige ressourcer:</strong></p><ul><li><a href="https://developers.openai.com/api/docs">OpenAI API-dokumentation</a></li><li><a href="https://developers.openai.com/api/docs/pricing">OpenAI API-priser</a></li><li><a href="https://platform.openai.com/api-keys">OpenAI API-nøgler</a></li><li><a href="https://platform.openai.com/usage">OpenAI&#x27;s forbrugsoversigt</a></li></ul><p>ChatGPT API: Sådan konfigurerer du den, priser og kodeeksempler (2026)</p><p>Udforsk <a href="https://ailoot.ai/">en API-nøgle udstedt af Ailoot</a>. Ailoot udsteder én API-nøgle, der giver adgang til 1.284 modeller og varianter i 15 kategorier. Det gør Ailoot til en af verdens største AI-routere målt på antal modeller. Brug Claude, DeepSeek eller Kimi sammen med FLUX til billeder, Kling til video, Eleven v4 til tale, Lyria til musik og Tripo3D til 3D. Ailoot understøtter også semantisk søgning og strukturerede beslutninger.</p><p>Opret en API-nøgle hos Ailoot til dit projekt »<a href="https://ailoot.ai/">Chat GPT api-nøgle</a>« og brug GPT-6.2 Astra eller GPT-6.2 Sol via Ailoots API. Den samme saldo dækker også Claude, Gemini og mediemodeller.</p><p>Saml dine OpenAI-projekter »ChatGPT api-nøgle« og »ChatGPT api-nøgler« med dine øvrige modelintegrationer hos Ailoot. Opret en særskilt Ailoot-nøgle til hvert projekt, og fastsæt grænserne for den. Styr teamets adgang og virksomhedens udgifter i det samme Ailoot-arbejdsområde.</p><p>Brug nye flagskibsmodeller på lanceringsdagen med samme Ailoot-saldo. Ét abonnement dækker hele kataloget. Med abonnement og kampagnekoder kan du spare op til 50 % i forhold til udbydernes officielle API-priser. Gå til din konto på <a href="https://ailoot.ai/">https://ailoot.ai/</a>, eller bed Ailoots team om en kampagnekode.</p><p><a href="https://ailoot.ai/blog/da/chatgpt-api-setup-pricing-code-examples-2026/">Ailoot</a></p></article></main></body></html>

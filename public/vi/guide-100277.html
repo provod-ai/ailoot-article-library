@@ -1,0 +1,189 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><link rel="canonical" href="https://ailoot-engineering-ja.onrender.com/vi/guide-100277.html"><link rel="alternate" hreflang="ar" href="https://ailoot-engineering-ja.onrender.com/ar/guide-100277.html"><link rel="alternate" hreflang="cs" href="https://ailoot-engineering-ja.onrender.com/cs/guide-100277.html"><link rel="alternate" hreflang="da" href="https://ailoot-engineering-ja.onrender.com/da/guide-100277.html"><link rel="alternate" hreflang="de" href="https://ailoot-engineering-ja.onrender.com/de/guide-100277.html"><link rel="alternate" hreflang="el" href="https://ailoot-engineering-ja.onrender.com/el/guide-100277.html"><link rel="alternate" hreflang="en" href="https://ailoot-engineering-ja.onrender.com/en/guide-100277.html"><link rel="alternate" hreflang="es" href="https://ailoot-engineering-ja.onrender.com/es/guide-100277.html"><link rel="alternate" hreflang="fi" href="https://ailoot-engineering-ja.onrender.com/fi/guide-100277.html"><link rel="alternate" hreflang="fr" href="https://ailoot-engineering-ja.onrender.com/fr/guide-100277.html"><link rel="alternate" hreflang="he" href="https://ailoot-engineering-ja.onrender.com/he/guide-100277.html"><link rel="alternate" hreflang="hu" href="https://ailoot-engineering-ja.onrender.com/hu/guide-100277.html"><link rel="alternate" hreflang="id" href="https://ailoot-engineering-ja.onrender.com/id/guide-100277.html"><link rel="alternate" hreflang="it" href="https://ailoot-engineering-ja.onrender.com/it/guide-100277.html"><link rel="alternate" hreflang="ja" href="https://ailoot-engineering-ja.onrender.com/ja/guide-100277.html"><link rel="alternate" hreflang="kk" href="https://ailoot-engineering-ja.onrender.com/kk/guide-100277.html"><link rel="alternate" hreflang="ko" href="https://ailoot-engineering-ja.onrender.com/ko/guide-100277.html"><link rel="alternate" hreflang="lt" href="https://ailoot-engineering-ja.onrender.com/lt/guide-100277.html"><link rel="alternate" hreflang="ms" href="https://ailoot-engineering-ja.onrender.com/ms/guide-100277.html"><link rel="alternate" hreflang="nb" href="https://ailoot-engineering-ja.onrender.com/nb/guide-100277.html"><link rel="alternate" hreflang="nl" href="https://ailoot-engineering-ja.onrender.com/nl/guide-100277.html"><link rel="alternate" hreflang="pl" href="https://ailoot-engineering-ja.onrender.com/pl/guide-100277.html"><link rel="alternate" hreflang="pt-pt" href="https://ailoot-engineering-ja.onrender.com/pt-pt/guide-100277.html"><link rel="alternate" hreflang="ru" href="https://ailoot-engineering-ja.onrender.com/ru/guide-100277.html"><link rel="alternate" hreflang="sk" href="https://ailoot-engineering-ja.onrender.com/sk/guide-100277.html"><link rel="alternate" hreflang="sl" href="https://ailoot-engineering-ja.onrender.com/sl/guide-100277.html"><link rel="alternate" hreflang="sv" href="https://ailoot-engineering-ja.onrender.com/sv/guide-100277.html"><link rel="alternate" hreflang="th" href="https://ailoot-engineering-ja.onrender.com/th/guide-100277.html"><link rel="alternate" hreflang="uz" href="https://ailoot-engineering-ja.onrender.com/uz/guide-100277.html"><link rel="alternate" hreflang="vi" href="https://ailoot-engineering-ja.onrender.com/vi/guide-100277.html"><link rel="alternate" hreflang="zh-hant-tw" href="https://ailoot-engineering-ja.onrender.com/zh-hant-tw/guide-100277.html"><link rel="alternate" type="application/rss+xml" href="https://ailoot-engineering-ja.onrender.com/vi/rss.xml"><title>ChatGPT API: Cách thiết lập, định giá và ví dụ mã (2026)</title><style>body{font:17px/1.8 system-ui,sans-serif;max-width:76ch;margin:2rem auto;padding:0 1rem}pre{overflow:auto}code{font-size:.93em}img{max-width:100%;height:auto}table{display:block;overflow:auto}nav{margin-bottom:2rem}</style></head><body><nav><a href="/vi/">Ailoot Engineering</a> · <a href="/vi/rss.xml">RSS</a></nav><main><article><h1>ChatGPT API: Cách thiết lập, định giá và ví dụ mã (2026)</h1><p>ChatGPT API cung cấp cho nhà phát triển quyền truy cập lập trình vào các mô hình của OpenAI. Hướng dẫn này trình bày cách thiết lập khóa API, lựa chọn mô hình, định giá, ví dụ mã và các phương pháp xây dựng ứng dụng cũng như quản lý chi phí.</p><h2>ChatGPT API là gì?</h2><p>ChatGPT API cho phép nhà phát triển tích hợp các khả năng AI vào ứng dụng thông qua các yêu cầu HTTP. Ứng dụng gửi các yêu cầu có cấu trúc đến OpenAI và nhận về phản hồi JSON chứa đầu ra của mô hình.</p><h3>ChatGPT API hoạt động như thế nào</h3><p>Quy trình gồm bốn bước:</p><p><strong>Bạn gửi một yêu cầu.</strong> Ứng dụng của bạn gửi yêu cầu POST đến OpenAI với tải trọng JSON chứa tên mô hình, các tin nhắn và tham số như nhiệt độ và giới hạn token.</p><p><strong>OpenAI xử lý yêu cầu.</strong> Mô hình tạo phản hồi và trả về trong một đối tượng JSON. Khi bật tính năng truyền phát, các token sẽ đến lần lượt.</p><p><strong>Ứng dụng của bạn nhận phản hồi.</strong> Phản hồi bao gồm nội dung được tạo, lượng token đã sử dụng, thông tin mô hình và mã yêu cầu.</p><p><strong>Phát sinh thanh toán.</strong> Chi phí phụ thuộc vào số token được xử lý. Token đầu vào và đầu ra có thể có mức giá khác nhau.</p><p>Độ dài lời nhắc, lựa chọn mô hình và bộ nhớ đệm ảnh hưởng đến hiệu suất và chi phí.</p><h2>Các mô hình và mức giá ChatGPT API (2026)</h2><p>Tính khả dụng, tính năng và giá của mô hình có thể thay đổi. Hãy xem <a href="https://openai.com/api/pricing/">bảng giá API</a> và <a href="https://developers.openai.com/api/docs">tài liệu dành cho nhà phát triển</a> của OpenAI để biết thông tin hiện hành. Giá thường được tính dựa trên token đầu vào và đầu ra, vốn có thể áp dụng mức giá khác nhau.</p><h3>Mô hình và khả năng</h3><p>Nguồn liệt kê GPT-5.4, GPT-5.4 mini, GPT-5.4 nano, GPT-5.4 pro, GPT-5.2, GPT-5 mini, GPT-5 nano, GPT-4.1, GPT-4.1 mini, GPT-4.1 nano, o3, o4-mini và o3-mini. Các tuyên bố cụ thể trong nguồn về ngày ra mắt, giá, cửa sổ ngữ cảnh, tính khả dụng của mô hình và khả năng đều có thể thay đổi theo thời gian; cần kiểm tra tài liệu chính thức hiện hành trước khi sử dụng.</p><h3>Cách chọn mô hình</h3><p>Hãy chọn mô hình dựa trên tác vụ, yêu cầu chất lượng, độ trễ và ngân sách. Kiểm thử các ứng viên với khối lượng công việc đại diện và so sánh chất lượng đầu ra cũng như chi phí.</p><ul><li>Hỗ trợ khách hàng, hỏi đáp và tạo nội dung: so sánh các mô hình trên những yêu cầu đại diện.</li><li>Tạo mã, phân tích và quy trình làm việc của tác nhân: đánh giá chất lượng trên các tác vụ của chính bạn.</li><li>Hiểu hình ảnh và ứng dụng đa phương thức: xác nhận các đầu vào mà mô hình hỗ trợ.</li><li>Toán học và suy luận nhiều bước: kiểm thử các mô hình suy luận theo yêu cầu của bạn.</li><li>Phân loại và trích xuất: cân nhắc thông lượng và chi phí cùng với độ chính xác.</li></ul><h2>Cách thiết lập ChatGPT API</h2><p>Bạn cần khóa API để xác thực các yêu cầu. Hãy coi khóa này là bí mật và lưu trữ an toàn.</p><h3>Cách lấy khóa API OpenAI</h3><p><strong>Bước 1: Truy cập OpenAI Platform</strong></p><ul><li>Truy cập <a href="https://platform.openai.com/api-keys">platform.openai.com/api-keys</a> và đăng nhập hoặc tạo tài khoản.</li></ul><p><strong>Bước 2: Tạo khóa API</strong></p><ul><li>Mở <strong>API Keys</strong> trong bảng điều khiển.</li><li>Chọn <strong>Create new secret key</strong> và có thể đặt tên riêng cho dự án.</li><li>Sao chép khóa khi nó hiển thị; khóa có thể không được hiển thị lại.</li></ul><p><strong>Bước 3: Lưu trữ an toàn</strong></p><ul><li>Lưu khóa trong trình quản lý mật khẩu hoặc biến môi trường.</li><li>Không bao giờ commit khóa API vào hệ thống quản lý phiên bản hoặc để lộ trong mã phía máy khách.</li><li>Nếu dùng tệp <code>.env</code>, hãy thêm tệp đó vào <code>.gitignore</code> và không đưa vào hệ thống quản lý phiên bản.</li></ul><p><strong>Lưu ý bảo mật:</strong></p><ul><li>Khóa có thể cấp quyền truy cập liên quan đến tài khoản và thanh toán của bạn.</li><li>Nếu mất khóa, hãy tạo khóa thay thế.</li><li>Thu hồi các khóa có thể đã bị xâm phạm.</li><li>Khi có thể, hãy dùng các khóa riêng, có phạm vi phù hợp cho từng dự án.</li></ul><h2>Thiết lập môi trường phát triển</h2><p>Có thể sử dụng API từ bất kỳ ngôn ngữ lập trình nào có khả năng gửi yêu cầu HTTP. Python, JavaScript và Java là những lựa chọn phổ biến.</p><h3>1. Python: đơn giản và hệ sinh thái phong phú</h3><p>Cú pháp và hệ sinh thái thư viện của Python khiến ngôn ngữ này trở thành lựa chọn phổ biến. Gói Python của OpenAI có thể đơn giản hóa việc xác thực, định dạng yêu cầu và xử lý lỗi. Các gói như <code>python-dotenv</code> có thể giúp quản lý biến môi trường.</p><p>Python cũng được dùng trong học máy, khoa học dữ liệu, phát triển web và tự động hóa, nên hữu ích cho các dự án kết hợp lệnh gọi API với xử lý dữ liệu.</p><h3>2. JavaScript: linh hoạt cho ứng dụng web</h3><p>JavaScript phù hợp với các ứng dụng backend dùng Node.js và ứng dụng web dùng những framework như React, Vue hoặc Next.js. Các tính năng bất đồng bộ, gồm <code>async</code>/<code>await</code> và Promises, hỗ trợ các yêu cầu API không chặn.</p><h3>3. Java: khả năng mở rộng và hiệu năng</h3><p>Java thường được dùng cho ứng dụng doanh nghiệp. Kiểu tĩnh có thể phát hiện một số lỗi trong thời gian biên dịch, còn các tính năng đồng thời giúp ứng dụng xử lý nhiều yêu cầu. Java có thể phù hợp với phần mềm tích hợp các hệ thống Java hiện có.</p><p>Các ví dụ bên dưới dùng Python. Nếu dùng JavaScript hoặc Java, hãy điều chỉnh cú pháp theo ngôn ngữ và SDK của bạn.</p><h2>Các phương pháp hay nhất khi sử dụng ChatGPT API</h2><h3>1. Viết lời nhắc rõ ràng và cụ thể</h3><p>Chỉ dẫn rõ ràng, cụ thể có thể cải thiện tính hữu ích của phản hồi.</p><ul><li>Nêu định dạng, giọng điệu và độ dài mong muốn.</li><li>Đưa ví dụ khi hữu ích.</li><li>Dùng chỉ dẫn dành cho nhà phát triển để thiết lập hành vi và ngữ cảnh.</li><li>Chia tác vụ phức tạp thành các bước nhỏ hơn.</li></ul><p>Ví dụ:</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()  # Reads OPENAI_API_KEY from the environment.
+
+# Vague instructions leave the topic and format open.
+vague = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Write about marketing.&quot;}],
+)
+print(vague.choices[0].message.content)
+
+# Specify the audience, deliverable, and focus.
+specific = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[
+        {&quot;role&quot;: &quot;developer&quot;, &quot;content&quot;: &quot;Write concise advice for SaaS teams.&quot;},
+        {&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+            &quot;Write three paragraphs on email marketing for a SaaS startup &quot;
+            &quot;selling to small businesses. Cover deliverability, segmentation, &quot;
+            &quot;and automation.&quot;
+        )},
+    ],
+)
+print(specific.choices[0].message.content)
+</code></pre><h3>2. Dùng đầu ra có cấu trúc để nhận dữ liệu đáng tin cậy</h3><p>Với JSON hoặc dữ liệu có cấu trúc khác, hãy sử dụng các tính năng đầu ra có cấu trúc của API thay vì phân tích văn bản tự do. Xem tài liệu để biết định dạng và các ràng buộc được hỗ trợ.</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+        &quot;Extract the product name, price in US dollars, and category: &quot;
+        &quot;The iPhone 15 Pro costs $999 and is a smartphone.&quot;
+    )}],
+    response_format={
+        &quot;type&quot;: &quot;json_schema&quot;,
+        &quot;json_schema&quot;: {
+            &quot;name&quot;: &quot;product_extraction&quot;,
+            &quot;strict&quot;: True,
+            &quot;schema&quot;: {
+                &quot;type&quot;: &quot;object&quot;,
+                &quot;properties&quot;: {
+                    &quot;product_name&quot;: {&quot;type&quot;: &quot;string&quot;},
+                    &quot;price&quot;: {&quot;type&quot;: &quot;number&quot;},
+                    &quot;category&quot;: {&quot;type&quot;: &quot;string&quot;},
+                },
+                &quot;required&quot;: [&quot;product_name&quot;, &quot;price&quot;, &quot;category&quot;],
+                &quot;additionalProperties&quot;: False,
+            },
+        },
+    },
+)
+choice = response.choices[0]
+message = choice.message
+if message.refusal:
+    raise RuntimeError(message.refusal)
+if choice.finish_reason != &quot;stop&quot; or not message.content:
+    raise RuntimeError(f&quot;No complete JSON response ({choice.finish_reason}).&quot;)
+product = json.loads(message.content)
+print(product)
+</code></pre><h3>3. Triển khai truyền phát để cải thiện trải nghiệm người dùng</h3><p>Truyền phát có thể hiển thị nội dung phản hồi khi nội dung đến, thay vì chờ toàn bộ phản hồi.</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+with client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain quantum computing simply.&quot;}],
+    stream=True,
+) as stream:
+    for chunk in stream:
+        if chunk.choices:
+            text = chunk.choices[0].delta.content
+            if text:
+                print(text, end=&quot;&quot;, flush=True)
+print()
+</code></pre><h3>4. Quản lý ngữ cảnh và giới hạn token</h3><p>Cửa sổ ngữ cảnh của mô hình giới hạn số token có thể dùng cho đầu vào và đầu ra. Theo dõi mức sử dụng để tránh bị cắt cụt và phát sinh chi phí ngoài dự kiến.</p><ul><li>Giữ lịch sử hội thoại ngắn gọn; tóm tắt hoặc cắt bớt các tin nhắn cũ.</li><li>Dùng giới hạn đầu ra phù hợp mà mô hình và API hỗ trợ.</li><li>Kiểm tra thông tin sử dụng trong phản hồi.</li><li>Cân nhắc chia nhỏ hoặc tóm tắt tài liệu dài.</li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain an API in two sentences.&quot;}],
+    max_completion_tokens=500,
+)
+print(response.choices[0].message.content)
+if response.usage is not None:
+    print(f&quot;Tokens used: {response.usage.total_tokens}&quot;)
+</code></pre><h3>5. Xử lý lỗi một cách phù hợp</h3><p>Yêu cầu có thể thất bại do sự cố mạng, giới hạn tốc độ, đầu vào không hợp lệ hoặc dịch vụ gián đoạn. Xử lý lỗi theo tài liệu SDK và API.</p><p>prompt.py</p><pre><code>from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+import math
+import random
+import time
+
+from openai import APIConnectionError, APIStatusError, OpenAI, RateLimitError
+
+
+def retry_delay(error, attempt):
+    hint = error.response.headers.get(&quot;Retry-After&quot;)
+    if hint:
+        try:
+            seconds = float(hint)
+        except ValueError:
+            try:
+                date = parsedate_to_datetime(hint)
+                seconds = max(0.0, (date - datetime.now(timezone.utc)).total_seconds())
+            except (ValueError, TypeError, OverflowError):
+                seconds = -1
+        if math.isfinite(seconds) and seconds &gt;= 0:
+            return seconds
+    return 2**attempt + random.uniform(0, 0.25)
+
+
+client = OpenAI(max_retries=0, timeout=10.0)
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Suggest one way to improve API reliability.&quot;}]
+max_attempts = 3
+for attempt in range(max_attempts):
+    try:
+        response = client.chat.completions.create(model=&quot;gpt-4.1-mini&quot;, messages=messages)
+        print(response.choices[0].message.content)
+        break
+    except RateLimitError as error:
+        # Retry transient rate limits. Quota and billing errors need action.
+        if error.code != &quot;rate_limit_exceeded&quot; or attempt == max_attempts - 1:
+            raise
+        delay = retry_delay(error, attempt)
+        if delay &gt; 5:
+            raise
+        time.sleep(delay)
+    except APIConnectionError as error:
+        raise SystemExit(&quot;Connection failed. Check connectivity before resending.&quot;) from error
+    except APIStatusError as error:
+        raise SystemExit(f&quot;API returned HTTP {error.status_code}.&quot;) from error
+</code></pre><h3>6. Tối ưu chi phí</h3><ul><li>Chọn mô hình phù hợp với tác vụ và so sánh chất lượng cùng chi phí.</li><li>Đặt giới hạn đầu ra để tránh phản hồi dài không cần thiết.</li><li>Lưu đệm kết quả cho các truy vấn lặp lại khi phù hợp.</li><li>Gộp các yêu cầu tương tự khi được hỗ trợ và phù hợp.</li><li>Theo dõi chi tiêu trong <a href="https://platform.openai.com/usage">bảng điều khiển mức sử dụng OpenAI</a>.</li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+prompt = &quot;Summarize in one sentence: The meeting moved from Monday to Tuesday.&quot;
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: prompt}],
+    max_completion_tokens=150,
+    temperature=0.3,
+)
+print(response.choices[0].message.content)
+</code></pre><p>Tham khảo <a href="https://openai.com/api/pricing/">trang giá của OpenAI</a> để biết giá hiện hành của các mô hình.</p><h3>7. Triển khai giới hạn tốc độ</h3><p>Giới hạn tốc độ có thể áp dụng cho yêu cầu và token theo thời gian, tùy thuộc vào tài khoản và điều kiện dịch vụ. Phản hồi 429 cho biết có tình trạng giới hạn tốc độ.</p><ul><li>Sử dụng thời gian chờ lũy tiến khi phù hợp.</li><li>Theo dõi tốc độ yêu cầu và điều tiết nếu cần.</li><li>Kiểm tra giới hạn hiện tại và điều kiện đủ của tài khoản để thay đổi giới hạn.</li><li>Cân nhắc xử lý theo lô đối với khối lượng công việc phù hợp.</li></ul><h3>8. Dùng gọi hàm để tích hợp công cụ</h3><p>Gọi hàm cho phép mô hình yêu cầu ứng dụng của bạn gọi một hàm hoặc công cụ. Ứng dụng của bạn xử lý lệnh gọi và trả kết quả khi phù hợp.</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+
+def celsius_to_fahrenheit(celsius):
+    return celsius * 9 / 5 + 32
+
+
+client = OpenAI()
+tools = [{
+    &quot;type&quot;: &quot;function&quot;,
+    &quot;function&quot;: {
+        &quot;name&quot;: &quot;celsius_to_fahrenheit&quot;,
+        &quot;description&quot;: &quot;Convert a temperature from Celsius to Fahrenheit.&quot;,
+        &quot;strict&quot;: True,
+        &quot;parameters&quot;: {
+            &quot;type&quot;: &quot;object&quot;,
+            &quot;properties&quot;: {&quot;celsius&quot;: {&quot;type&quot;: &quot;number&quot;}},
+            &quot;required&quot;: [&quot;celsius&quot;],
+            &quot;additionalProperties&quot;: False,
+        },
+    },
+}]
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Convert 20 degrees Celsius to Fahrenheit.&quot;}]
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;, messages=messages, tools=tools,
+    tool_choice=&quot;required&quot;, parallel_tool_calls=False,
+)
+assistant = response.choices[0].message
+if not assistant.tool_calls:
+    raise RuntimeError(assistant.refusal or &quot;The model did not request the tool.&quot;)
+messages.append(assistant)
+for call in assistant.tool_calls:
+    if call.function.name != &quot;celsius_to_fahrenheit&quot;:
+        raise ValueError(f&quot;Unexpected tool: {call.function.name}&quot;)
+    arguments = json.loads(call.function.arguments)
+    fahrenheit = celsius_to_fahrenheit(**arguments)
+    messages.append({
+        &quot;role&quot;: &quot;tool&quot;,
+        &quot;tool_call_id&quot;: call.id,
+        &quot;content&quot;: json.dumps({&quot;fahrenheit&quot;: fahrenheit}),
+    })
+
+final = client.chat.completions.create(model=&quot;gpt-4.1&quot;, messages=messages)
+print(final.choices[0].message.content)
+</code></pre><h3>9. Bảo mật khóa API</h3><ul><li>Không bao giờ commit khóa vào hệ thống quản lý phiên bản.</li><li>Giữ khóa trong biến môi trường hoặc một kho lưu trữ an toàn khác.</li><li>Xoay vòng khóa khi cần và thu hồi khóa cũ hoặc bị lộ.</li><li>Khi có thể, hãy dùng khóa riêng cho mỗi dự án.</li><li>Theo dõi mức sử dụng để phát hiện hoạt động bất thường.</li><li>Hạn chế quyền của khóa khi được hỗ trợ.</li></ul><h3>10. Kiểm thử với các mô hình khác nhau</h3><p>So sánh các mô hình trên khối lượng công việc đại diện về chất lượng, độ trễ và chi phí. Bắt đầu với mô hình đáp ứng yêu cầu của bạn và chuyển sang mô hình khác nếu kết quả kiểm thử cho thấy cần thiết.</p><h2>Giới hạn tốc độ và cấp độ truy cập</h2><p>Giới hạn và cấp tài khoản có thể thay đổi. Hãy kiểm tra <a href="https://platform.openai.com/usage">bảng điều khiển mức sử dụng OpenAI</a> và tài liệu hiện hành để biết giới hạn theo tài khoản, các biện pháp kiểm soát chi tiêu và chi tiết về giới hạn tốc độ. Khi yêu cầu bị giới hạn tốc độ, hãy làm theo hướng dẫn của API và dùng chiến lược chờ lũy tiến phù hợp.</p><h2>Ý tưởng ứng dụng để xây dựng với ChatGPT API</h2><h3>1. Chatbot hỗ trợ khách hàng</h3><p>Xây dựng trợ lý trả lời câu hỏi thường gặp, theo dõi đơn hàng, khắc phục sự cố và hỗ trợ khách hàng. Gọi hàm có thể kết nối ứng dụng với hệ thống CRM, quản lý yêu cầu hỗ trợ hoặc quản lý đơn hàng.</p><h3>2. Trợ lý ảo nâng cao năng suất</h3><p>Xây dựng trợ lý quản lý lịch, soạn email, sắp xếp công việc, tóm tắt tài liệu và trích xuất các đầu việc từ ghi chú cuộc họp bằng API năng suất.</p><h3>3. Công cụ giáo dục ứng dụng AI</h3><p>Tạo ứng dụng học ngôn ngữ, gia sư tương tác, cố vấn lập trình và công cụ học tập tạo câu hỏi luyện tập cũng như điều chỉnh theo nhu cầu của người học.</p><h3>4. Công cụ sáng tạo nội dung</h3><p>Xây dựng công cụ soạn bản nháp bài blog, nội dung mạng xã hội, chiến dịch email, mô tả sản phẩm và kịch bản video. Hãy kiểm tra độ chính xác và mức độ phù hợp của nội dung được tạo trước khi xuất bản.</p><h3>5. Phân tích dữ liệu và thông tin chuyên sâu</h3><p>Cho phép người dùng truy vấn cơ sở dữ liệu bằng ngôn ngữ tự nhiên, tạo báo cáo, xác định xu hướng và giải thích dữ liệu. Xác thực đầu ra dựa trên dữ liệu gốc.</p><h3>6. Tạo mã và gỡ lỗi</h3><p>Xây dựng công cụ tạo mã, viết tài liệu, tìm lỗi, tái cấu trúc hoặc viết kiểm thử. Hãy xem xét mã được tạo trước khi sử dụng.</p><h3>7. Cơ sở tri thức và tìm kiếm thông minh</h3><p>Tạo cơ sở tri thức nội bộ với tính năng tìm kiếm hội thoại, trợ lý nghiên cứu và công cụ tóm tắt tài liệu. Tạo sinh tăng cường truy xuất có thể kết nối mô hình với tài liệu chuyên ngành. Bảo vệ thông tin nhạy cảm và xác minh câu trả lời được tạo dựa trên tài liệu nguồn.</p><h2>Câu hỏi thường gặp</h2><p><strong>ChatGPT có API không?</strong></p><p>Có. OpenAI cung cấp API để truy cập lập trình vào các mô hình. Ứng dụng có thể gửi yêu cầu HTTP hoặc dùng SDK chính thức; hãy xem tài liệu hiện hành để biết các mô hình và tính năng khả dụng.</p><p><strong>ChatGPT API có giá bao nhiêu?</strong></p><p>Giá phụ thuộc vào mô hình và mức sử dụng. Hãy xem <a href="https://openai.com/api/pricing/">trang giá của OpenAI</a> để biết mức giá hiện hành và các tùy chọn quản lý chi phí khả dụng.</p><p><strong>ChatGPT và ChatGPT API khác nhau như thế nào?</strong></p><p>ChatGPT là một sản phẩm hội thoại. API cho phép nhà phát triển gửi yêu cầu theo chương trình và tích hợp phản hồi của mô hình vào ứng dụng, với các quyền kiểm soát do API và mô hình được chọn quyết định.</p><p><strong>Mô hình mới nhất có trong ChatGPT API là gì?</strong></p><p>Tính khả dụng của mô hình thay đổi. Hãy tham khảo <a href="https://developers.openai.com/api/docs">tài liệu API</a> hiện hành của OpenAI để biết các mô hình và khả năng mới nhất.</p><p><strong>Nên dùng Responses API hay Chat Completions?</strong></p><p>Hãy chọn API dựa trên ứng dụng và các tính năng cần thiết. Tài liệu của OpenAI mô tả các điểm cuối hiện hành và hướng dẫn di chuyển. Ứng dụng hiện có nên làm theo hướng dẫn hỗ trợ và di chuyển được tài liệu hóa cho điểm cuối của mình.</p><p><strong>Tôi có thể dùng ChatGPT API miễn phí không?</strong></p><p>Chi phí và mọi khoản tín dụng phụ thuộc vào điều khoản tài khoản và mức sử dụng hiện hành. Hãy kiểm tra thông tin giá của OpenAI trước khi lập ngân sách.</p><h2>Xây dựng với ChatGPT API</h2><p>Hãy bắt đầu bằng một bằng chứng khái niệm tập trung vào một vấn đề cụ thể. Đánh giá kết quả, chi phí và độ tin cậy trên các đầu vào đại diện, sau đó mở rộng khi cần.</p><p><strong>Tài nguyên thiết yếu:</strong></p><ul><li><a href="https://developers.openai.com/api/docs">Tài liệu API OpenAI</a></li><li><a href="https://developers.openai.com/api/docs/pricing">Bảng giá API OpenAI</a></li><li><a href="https://platform.openai.com/api-keys">Khóa API OpenAI</a></li><li><a href="https://platform.openai.com/usage">Bảng điều khiển mức sử dụng OpenAI</a></li></ul><p>ChatGPT API: Cách thiết lập, định giá và ví dụ mã (2026)</p><p>Dùng <a href="https://ailoot.ai/">khóa API do Ailoot cấp</a> với một khóa API do Ailoot cấp để gọi tổng cộng 1.284 mô hình và biến thể trong 15 danh mục. Xét theo số lượng mô hình, Ailoot là một trong những bộ định tuyến AI lớn nhất thế giới. Phát triển với Claude, DeepSeek hoặc Kimi, kết hợp FLUX để tạo ảnh, Kling để tạo video, Eleven v4 cho giọng nói, Lyria để làm nhạc và Tripo3D cho các tác vụ 3D. Ailoot cũng hỗ trợ tìm kiếm ngữ nghĩa và ra quyết định có cấu trúc.</p><p>Nếu dự án của bạn cần <a href="https://ailoot.ai/">khóa API Chat GPT</a>, hãy tạo khóa do Ailoot cấp và dùng GPT-6.2 Astra hoặc GPT-6.2 Sol qua API của Ailoot. Số dư này cũng dùng được cho Claude, Gemini và các mô hình xử lý nội dung đa phương tiện.</p><p>Đưa các dự án về “khóa API ChatGPT” và “nhiều khóa API ChatGPT” vào Ailoot cùng các quy trình dùng mô hình khác. Tạo một khóa Ailoot riêng cho từng dự án và đặt giới hạn sử dụng cho từng khóa. Quản lý quyền truy cập của nhóm và chi phí của công ty trong cùng một không gian làm việc trên Ailoot.</p><p>Dùng mô hình chủ lực mới ngay trong ngày ra mắt với số dư hiện có tại Ailoot. Một gói đăng ký cho phép dùng toàn bộ danh mục. Gói đăng ký và mã khuyến mãi giúp tiết kiệm tới 50% chi phí mô hình so với giá API chính thức của nhà cung cấp mô hình. Mở tài khoản tại <a href="https://ailoot.ai/">https://ailoot.ai/</a> hoặc liên hệ đội ngũ Ailoot để xin mã khuyến mãi.</p><p><a href="https://ailoot.ai/blog/vi/chatgpt-api-setup-pricing-code-examples-2026/">Ailoot</a></p></article></main></body></html>

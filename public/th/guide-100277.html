@@ -1,0 +1,189 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><link rel="canonical" href="https://ailoot-engineering-ja.onrender.com/th/guide-100277.html"><link rel="alternate" hreflang="ar" href="https://ailoot-engineering-ja.onrender.com/ar/guide-100277.html"><link rel="alternate" hreflang="cs" href="https://ailoot-engineering-ja.onrender.com/cs/guide-100277.html"><link rel="alternate" hreflang="da" href="https://ailoot-engineering-ja.onrender.com/da/guide-100277.html"><link rel="alternate" hreflang="de" href="https://ailoot-engineering-ja.onrender.com/de/guide-100277.html"><link rel="alternate" hreflang="el" href="https://ailoot-engineering-ja.onrender.com/el/guide-100277.html"><link rel="alternate" hreflang="en" href="https://ailoot-engineering-ja.onrender.com/en/guide-100277.html"><link rel="alternate" hreflang="es" href="https://ailoot-engineering-ja.onrender.com/es/guide-100277.html"><link rel="alternate" hreflang="fi" href="https://ailoot-engineering-ja.onrender.com/fi/guide-100277.html"><link rel="alternate" hreflang="fr" href="https://ailoot-engineering-ja.onrender.com/fr/guide-100277.html"><link rel="alternate" hreflang="he" href="https://ailoot-engineering-ja.onrender.com/he/guide-100277.html"><link rel="alternate" hreflang="hu" href="https://ailoot-engineering-ja.onrender.com/hu/guide-100277.html"><link rel="alternate" hreflang="id" href="https://ailoot-engineering-ja.onrender.com/id/guide-100277.html"><link rel="alternate" hreflang="it" href="https://ailoot-engineering-ja.onrender.com/it/guide-100277.html"><link rel="alternate" hreflang="ja" href="https://ailoot-engineering-ja.onrender.com/ja/guide-100277.html"><link rel="alternate" hreflang="kk" href="https://ailoot-engineering-ja.onrender.com/kk/guide-100277.html"><link rel="alternate" hreflang="ko" href="https://ailoot-engineering-ja.onrender.com/ko/guide-100277.html"><link rel="alternate" hreflang="lt" href="https://ailoot-engineering-ja.onrender.com/lt/guide-100277.html"><link rel="alternate" hreflang="ms" href="https://ailoot-engineering-ja.onrender.com/ms/guide-100277.html"><link rel="alternate" hreflang="nb" href="https://ailoot-engineering-ja.onrender.com/nb/guide-100277.html"><link rel="alternate" hreflang="nl" href="https://ailoot-engineering-ja.onrender.com/nl/guide-100277.html"><link rel="alternate" hreflang="pl" href="https://ailoot-engineering-ja.onrender.com/pl/guide-100277.html"><link rel="alternate" hreflang="pt-pt" href="https://ailoot-engineering-ja.onrender.com/pt-pt/guide-100277.html"><link rel="alternate" hreflang="ru" href="https://ailoot-engineering-ja.onrender.com/ru/guide-100277.html"><link rel="alternate" hreflang="sk" href="https://ailoot-engineering-ja.onrender.com/sk/guide-100277.html"><link rel="alternate" hreflang="sl" href="https://ailoot-engineering-ja.onrender.com/sl/guide-100277.html"><link rel="alternate" hreflang="sv" href="https://ailoot-engineering-ja.onrender.com/sv/guide-100277.html"><link rel="alternate" hreflang="th" href="https://ailoot-engineering-ja.onrender.com/th/guide-100277.html"><link rel="alternate" hreflang="uz" href="https://ailoot-engineering-ja.onrender.com/uz/guide-100277.html"><link rel="alternate" hreflang="vi" href="https://ailoot-engineering-ja.onrender.com/vi/guide-100277.html"><link rel="alternate" hreflang="zh-hant-tw" href="https://ailoot-engineering-ja.onrender.com/zh-hant-tw/guide-100277.html"><link rel="alternate" type="application/rss+xml" href="https://ailoot-engineering-ja.onrender.com/th/rss.xml"><title>ChatGPT API: วิธีตั้งค่า ราคา และตัวอย่างโค้ด (2026)</title><style>body{font:17px/1.8 system-ui,sans-serif;max-width:76ch;margin:2rem auto;padding:0 1rem}pre{overflow:auto}code{font-size:.93em}img{max-width:100%;height:auto}table{display:block;overflow:auto}nav{margin-bottom:2rem}</style></head><body><nav><a href="/th/">Ailoot Engineering</a> · <a href="/th/rss.xml">RSS</a></nav><main><article><h1>ChatGPT API: วิธีตั้งค่า ราคา และตัวอย่างโค้ด (2026)</h1><p>ChatGPT API ช่วยให้นักพัฒนาเข้าถึงโมเดลของ OpenAI ผ่านโปรแกรมได้ คู่มือนี้ครอบคลุมการตั้งค่า API key การเลือกโมเดล ราคา ตัวอย่างโค้ด ตลอดจนแนวทางสร้างแอปพลิเคชันและจัดการค่าใช้จ่าย</p><h2>ChatGPT API คืออะไร?</h2><p>ChatGPT API ช่วยให้นักพัฒนาผสานความสามารถด้าน AI เข้ากับแอปพลิเคชันผ่านคำขอ HTTP แอปพลิเคชันจะส่งคำขอที่มีโครงสร้างไปยัง OpenAI และรับการตอบกลับ JSON ซึ่งมีผลลัพธ์จากโมเดล</p><h3>ChatGPT API ทำงานอย่างไร</h3><p>กระบวนการมีสี่ขั้นตอน:</p><p><strong>คุณส่งคำขอ</strong> แอปพลิเคชันของคุณส่งคำขอ POST ไปยัง OpenAI พร้อมเพย์โหลด JSON ที่มีชื่อโมเดล ข้อความ และพารามิเตอร์ เช่น temperature และขีดจำกัดโทเค็น</p><p><strong>OpenAI ประมวลผลคำขอ</strong> โมเดลสร้างคำตอบและส่งกลับมาในออบเจ็กต์ JSON เมื่อเปิดใช้การสตรีม โทเค็นจะทยอยมาถึง</p><p><strong>แอปพลิเคชันของคุณรับคำตอบ</strong> คำตอบประกอบด้วยเนื้อหาที่สร้างขึ้น การใช้โทเค็น ข้อมูลโมเดล และรหัสคำขอ</p><p><strong>เกิดการเรียกเก็บเงิน</strong> ค่าใช้จ่ายขึ้นอยู่กับโทเค็นที่ประมวลผล โทเค็นขาเข้าและขาออกอาจมีอัตราค่าบริการต่างกัน</p><p>ความยาว prompt การเลือกโมเดล และการแคชส่งผลต่อประสิทธิภาพและค่าใช้จ่าย</p><h2>โมเดลและราคาของ ChatGPT API (2026)</h2><p>ความพร้อมใช้งานของโมเดล คุณสมบัติ และราคาอาจเปลี่ยนแปลงได้ โปรดตรวจสอบ<a href="https://openai.com/api/pricing/">ราคา API</a> และ<a href="https://developers.openai.com/api/docs">เอกสารสำหรับนักพัฒนา</a> ของ OpenAI เพื่อดูรายละเอียดล่าสุด โดยทั่วไป ราคาคำนวณจากโทเค็นขาเข้าและขาออก ซึ่งอาจมีอัตราค่าบริการต่างกัน</p><h3>โมเดลและความสามารถ</h3><p>แหล่งข้อมูลนี้ระบุ GPT-5.4, GPT-5.4 mini, GPT-5.4 nano, GPT-5.4 pro, GPT-5.2, GPT-5 mini, GPT-5 nano, GPT-4.1, GPT-4.1 mini, GPT-4.1 nano, o3, o4-mini และ o3-mini ข้อกล่าวอ้างเฉพาะเกี่ยวกับวันเปิดตัว ราคา หน้าต่างบริบท ความพร้อมใช้งานของโมเดล และความสามารถ อาจเปลี่ยนไปตามเวลา ควรตรวจสอบกับเอกสารทางการฉบับปัจจุบันก่อนใช้งาน</p><h3>วิธีเลือกโมเดล</h3><p>เลือกโมเดลตามงาน ข้อกำหนดด้านคุณภาพ เวลาแฝง และงบประมาณ ทดสอบตัวเลือกกับงานที่เป็นตัวแทนการใช้งานจริง แล้วเปรียบเทียบคุณภาพผลลัพธ์กับค่าใช้จ่าย</p><ul><li>งานบริการลูกค้า ถามตอบ และสร้างเนื้อหา: เปรียบเทียบโมเดลด้วยคำขอที่เป็นตัวแทนการใช้งานจริง</li><li>การสร้างโค้ด การวิเคราะห์ และเวิร์กโฟลว์ของเอเจนต์: ประเมินคุณภาพกับงานของคุณเอง</li><li>การทำความเข้าใจภาพและแอปพลิเคชันมัลติโหมด: ตรวจสอบว่าโมเดลรองรับอินพุตประเภทใด</li><li>คณิตศาสตร์และการให้เหตุผลหลายขั้นตอน: ทดสอบโมเดลด้านการให้เหตุผลตามข้อกำหนดของคุณ</li><li>การจำแนกและการดึงข้อมูล: พิจารณาปริมาณงานและค่าใช้จ่ายควบคู่กับความแม่นยำ</li></ul><h2>วิธีตั้งค่า ChatGPT API</h2><p>คุณต้องมี API key เพื่อยืนยันคำขอ ให้ถือว่าเป็นข้อมูลลับและจัดเก็บไว้อย่างปลอดภัย</p><h3>วิธีรับ OpenAI API key</h3><p><strong>ขั้นตอนที่ 1: เข้าสู่ OpenAI Platform</strong></p><ul><li>ไปที่ <a href="https://platform.openai.com/api-keys">platform.openai.com/api-keys</a> แล้วเข้าสู่ระบบหรือสร้างบัญชี</li></ul><p><strong>ขั้นตอนที่ 2: สร้าง API key</strong></p><ul><li>เปิด <strong>API Keys</strong> ในแดชบอร์ด</li><li>เลือก <strong>Create new secret key</strong> และตั้งชื่อเฉพาะโครงการได้หากต้องการ</li><li>คัดลอกคีย์เมื่อแสดงขึ้นมา เพราะอาจไม่สามารถดูได้อีก</li></ul><p><strong>ขั้นตอนที่ 3: จัดเก็บอย่างปลอดภัย</strong></p><ul><li>จัดเก็บคีย์ไว้ในตัวจัดการรหัสผ่านหรือตัวแปรสภาพแวดล้อม</li><li>ห้าม commit API key ลงในระบบควบคุมเวอร์ชันหรือเปิดเผยไว้ในโค้ดฝั่งไคลเอ็นต์</li><li>หากใช้ไฟล์ <code>.env</code> ให้เพิ่มไฟล์ดังกล่าวใน <code>.gitignore</code> และไม่นำไฟล์เข้าระบบควบคุมเวอร์ชัน</li></ul><p><strong>หมายเหตุด้านความปลอดภัย:</strong></p><ul><li>คีย์อาจให้สิทธิ์เข้าถึงที่เชื่อมโยงกับบัญชีและการเรียกเก็บเงินของคุณ</li><li>หากคีย์สูญหาย ให้สร้างคีย์ทดแทน</li><li>เพิกถอนคีย์ที่อาจถูกละเมิด</li><li>หากมีให้ใช้ ให้ใช้คีย์แยกกันที่กำหนดขอบเขตสิทธิ์เหมาะสมสำหรับแต่ละโครงการ</li></ul><h2>การตั้งค่าสภาพแวดล้อมการพัฒนา</h2><p>ใช้ API ได้จากภาษาโปรแกรมใดก็ได้ที่ส่งคำขอ HTTP ได้ Python, JavaScript และ Java เป็นตัวเลือกที่ใช้กันทั่วไป</p><h3>1. Python: เรียบง่ายและมีระบบนิเวศที่หลากหลาย</h3><p>ไวยากรณ์และระบบไลบรารีของ Python ทำให้เป็นตัวเลือกที่นิยม แพ็กเกจ Python ของ OpenAI ช่วยให้การยืนยันตัวตน การจัดรูปแบบคำขอ และการจัดการข้อผิดพลาดง่ายขึ้น แพ็กเกจอย่าง <code>python-dotenv</code> ช่วยจัดการตัวแปรสภาพแวดล้อมได้</p><p>Python ยังใช้ในแมชชีนเลิร์นนิง วิทยาการข้อมูล การพัฒนาเว็บ และระบบอัตโนมัติ จึงมีประโยชน์กับโครงการที่รวมการเรียก API เข้ากับการประมวลผลข้อมูล</p><h3>2. JavaScript: ยืดหยุ่นสำหรับเว็บแอปพลิเคชัน</h3><p>JavaScript ใช้กับแอปพลิเคชันฝั่งแบ็กเอนด์ผ่าน Node.js และเว็บแอปพลิเคชันที่ใช้เฟรมเวิร์กอย่าง React, Vue หรือ Next.js ได้ คุณสมบัติแบบอะซิงโครนัส รวมถึง <code>async</code>/<code>await</code> และ Promises รองรับคำขอ API ที่ไม่บล็อกการทำงาน</p><h3>3. Java: ความสามารถในการปรับขนาดและประสิทธิภาพ</h3><p>Java นิยมใช้กับแอปพลิเคชันระดับองค์กร การกำหนดชนิดข้อมูลแบบสแตติกช่วยตรวจพบข้อผิดพลาดบางอย่างขณะคอมไพล์ และคุณสมบัติด้านการทำงานพร้อมกันช่วยให้แอปพลิเคชันจัดการคำขอหลายรายการได้ Java อาจเหมาะกับซอฟต์แวร์ที่เชื่อมต่อกับระบบ Java ที่มีอยู่</p><p>ตัวอย่างด้านล่างใช้ Python หากคุณใช้ JavaScript หรือ Java ให้ปรับไวยากรณ์ให้เข้ากับภาษาและ SDK ของคุณ</p><h2>แนวทางปฏิบัติที่ดีที่สุดสำหรับการใช้ ChatGPT API</h2><h3>1. เขียน prompt ที่ชัดเจนและเฉพาะเจาะจง</h3><p>คำสั่งที่ชัดเจนและเฉพาะเจาะจงช่วยให้คำตอบมีประโยชน์มากขึ้นได้</p><ul><li>ระบุรูปแบบ น้ำเสียง และความยาวที่ต้องการ</li><li>ให้ตัวอย่างเมื่อมีประโยชน์</li><li>ใช้คำสั่งสำหรับนักพัฒนาเพื่อกำหนดพฤติกรรมและบริบท</li><li>แบ่งงานซับซ้อนออกเป็นขั้นตอนย่อย</li></ul><p>ตัวอย่าง:</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()  # Reads OPENAI_API_KEY from the environment.
+
+# Vague instructions leave the topic and format open.
+vague = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Write about marketing.&quot;}],
+)
+print(vague.choices[0].message.content)
+
+# Specify the audience, deliverable, and focus.
+specific = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[
+        {&quot;role&quot;: &quot;developer&quot;, &quot;content&quot;: &quot;Write concise advice for SaaS teams.&quot;},
+        {&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+            &quot;Write three paragraphs on email marketing for a SaaS startup &quot;
+            &quot;selling to small businesses. Cover deliverability, segmentation, &quot;
+            &quot;and automation.&quot;
+        )},
+    ],
+)
+print(specific.choices[0].message.content)
+</code></pre><h3>2. ใช้ผลลัพธ์ที่มีโครงสร้างเพื่อให้ได้ข้อมูลที่เชื่อถือได้</h3><p>สำหรับ JSON หรือข้อมูลที่มีโครงสร้างประเภทอื่น ให้ใช้คุณสมบัติผลลัพธ์แบบมีโครงสร้างของ API แทนการแยกวิเคราะห์ข้อความอิสระ ตรวจสอบเอกสารเพื่อดูรูปแบบและข้อจำกัดที่รองรับ</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+        &quot;Extract the product name, price in US dollars, and category: &quot;
+        &quot;The iPhone 15 Pro costs $999 and is a smartphone.&quot;
+    )}],
+    response_format={
+        &quot;type&quot;: &quot;json_schema&quot;,
+        &quot;json_schema&quot;: {
+            &quot;name&quot;: &quot;product_extraction&quot;,
+            &quot;strict&quot;: True,
+            &quot;schema&quot;: {
+                &quot;type&quot;: &quot;object&quot;,
+                &quot;properties&quot;: {
+                    &quot;product_name&quot;: {&quot;type&quot;: &quot;string&quot;},
+                    &quot;price&quot;: {&quot;type&quot;: &quot;number&quot;},
+                    &quot;category&quot;: {&quot;type&quot;: &quot;string&quot;},
+                },
+                &quot;required&quot;: [&quot;product_name&quot;, &quot;price&quot;, &quot;category&quot;],
+                &quot;additionalProperties&quot;: False,
+            },
+        },
+    },
+)
+choice = response.choices[0]
+message = choice.message
+if message.refusal:
+    raise RuntimeError(message.refusal)
+if choice.finish_reason != &quot;stop&quot; or not message.content:
+    raise RuntimeError(f&quot;No complete JSON response ({choice.finish_reason}).&quot;)
+product = json.loads(message.content)
+print(product)
+</code></pre><h3>3. ใช้การสตรีมเพื่อประสบการณ์ผู้ใช้ที่ดีขึ้น</h3><p>การสตรีมช่วยแสดงเนื้อหาคำตอบทันทีที่ได้รับ แทนที่จะต้องรอจนกว่าจะได้คำตอบครบถ้วน</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+with client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain quantum computing simply.&quot;}],
+    stream=True,
+) as stream:
+    for chunk in stream:
+        if chunk.choices:
+            text = chunk.choices[0].delta.content
+            if text:
+                print(text, end=&quot;&quot;, flush=True)
+print()
+</code></pre><h3>4. จัดการบริบทและขีดจำกัดโทเค็น</h3><p>หน้าต่างบริบทของโมเดลจำกัดจำนวนโทเค็นที่ใช้ได้สำหรับอินพุตและเอาต์พุต ติดตามการใช้งานเพื่อหลีกเลี่ยงการถูกตัดทอนและค่าใช้จ่ายที่ไม่คาดคิด</p><ul><li>ทำประวัติการสนทนาให้กระชับ โดยสรุปหรือตัดข้อความเก่าออก</li><li>ใช้ขีดจำกัดเอาต์พุตที่เหมาะสมและโมเดลกับ API รองรับ</li><li>ตรวจสอบข้อมูลการใช้งานในคำตอบ</li><li>พิจารณาแบ่งเอกสารยาวเป็นส่วนย่อยหรือสรุปเอกสาร</li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain an API in two sentences.&quot;}],
+    max_completion_tokens=500,
+)
+print(response.choices[0].message.content)
+if response.usage is not None:
+    print(f&quot;Tokens used: {response.usage.total_tokens}&quot;)
+</code></pre><h3>5. จัดการข้อผิดพลาดอย่างเหมาะสม</h3><p>คำขออาจล้มเหลวจากปัญหาเครือข่าย ขีดจำกัดอัตราการเรียกใช้ อินพุตไม่ถูกต้อง หรือบริการขัดข้อง จัดการข้อผิดพลาดตามเอกสารของ SDK และ API</p><p>prompt.py</p><pre><code>from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+import math
+import random
+import time
+
+from openai import APIConnectionError, APIStatusError, OpenAI, RateLimitError
+
+
+def retry_delay(error, attempt):
+    hint = error.response.headers.get(&quot;Retry-After&quot;)
+    if hint:
+        try:
+            seconds = float(hint)
+        except ValueError:
+            try:
+                date = parsedate_to_datetime(hint)
+                seconds = max(0.0, (date - datetime.now(timezone.utc)).total_seconds())
+            except (ValueError, TypeError, OverflowError):
+                seconds = -1
+        if math.isfinite(seconds) and seconds &gt;= 0:
+            return seconds
+    return 2**attempt + random.uniform(0, 0.25)
+
+
+client = OpenAI(max_retries=0, timeout=10.0)
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Suggest one way to improve API reliability.&quot;}]
+max_attempts = 3
+for attempt in range(max_attempts):
+    try:
+        response = client.chat.completions.create(model=&quot;gpt-4.1-mini&quot;, messages=messages)
+        print(response.choices[0].message.content)
+        break
+    except RateLimitError as error:
+        # Retry transient rate limits. Quota and billing errors need action.
+        if error.code != &quot;rate_limit_exceeded&quot; or attempt == max_attempts - 1:
+            raise
+        delay = retry_delay(error, attempt)
+        if delay &gt; 5:
+            raise
+        time.sleep(delay)
+    except APIConnectionError as error:
+        raise SystemExit(&quot;Connection failed. Check connectivity before resending.&quot;) from error
+    except APIStatusError as error:
+        raise SystemExit(f&quot;API returned HTTP {error.status_code}.&quot;) from error
+</code></pre><h3>6. เพิ่มประสิทธิภาพค่าใช้จ่าย</h3><ul><li>เลือกโมเดลที่เหมาะกับงานและเปรียบเทียบคุณภาพกับค่าใช้จ่าย</li><li>กำหนดขีดจำกัดเอาต์พุตเพื่อป้องกันคำตอบที่ยาวเกินจำเป็น</li><li>แคชผลลัพธ์สำหรับคำถามซ้ำเมื่อเหมาะสม</li><li>รวมคำขอที่คล้ายกันเป็นชุดเมื่อรองรับและเหมาะสม</li><li>ติดตามการใช้จ่ายใน<a href="https://platform.openai.com/usage">แดชบอร์ดการใช้งาน OpenAI</a></li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+prompt = &quot;Summarize in one sentence: The meeting moved from Monday to Tuesday.&quot;
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: prompt}],
+    max_completion_tokens=150,
+    temperature=0.3,
+)
+print(response.choices[0].message.content)
+</code></pre><p>ดู<a href="https://openai.com/api/pricing/">หน้าราคา OpenAI</a> เพื่อดูราคาโมเดลปัจจุบัน</p><h3>7. ใช้การจำกัดอัตราการเรียกใช้</h3><p>อาจมีการจำกัดอัตราคำขอและโทเค็นในช่วงเวลาหนึ่ง โดยขึ้นอยู่กับเงื่อนไขของบัญชีและบริการ การตอบกลับ 429 หมายถึงมีการจำกัดอัตราการเรียกใช้</p><ul><li>ใช้การหน่วงเวลาแบบ backoff เมื่อเหมาะสม</li><li>ติดตามอัตราคำขอและจำกัดความถี่หากจำเป็น</li><li>ตรวจสอบขีดจำกัดปัจจุบันของบัญชีและสิทธิ์ในการขอเปลี่ยนแปลง</li><li>พิจารณาการประมวลผลแบบแบตช์สำหรับงานที่เหมาะสม</li></ul><h3>8. ใช้การเรียกฟังก์ชันเพื่อเชื่อมต่อเครื่องมือ</h3><p>การเรียกฟังก์ชันช่วยให้โมเดลร้องขอให้แอปพลิเคชันของคุณเรียกใช้ฟังก์ชันหรือเครื่องมือได้ แอปพลิเคชันของคุณจะจัดการการเรียกและส่งผลลัพธ์กลับตามความเหมาะสม</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+
+def celsius_to_fahrenheit(celsius):
+    return celsius * 9 / 5 + 32
+
+
+client = OpenAI()
+tools = [{
+    &quot;type&quot;: &quot;function&quot;,
+    &quot;function&quot;: {
+        &quot;name&quot;: &quot;celsius_to_fahrenheit&quot;,
+        &quot;description&quot;: &quot;Convert a temperature from Celsius to Fahrenheit.&quot;,
+        &quot;strict&quot;: True,
+        &quot;parameters&quot;: {
+            &quot;type&quot;: &quot;object&quot;,
+            &quot;properties&quot;: {&quot;celsius&quot;: {&quot;type&quot;: &quot;number&quot;}},
+            &quot;required&quot;: [&quot;celsius&quot;],
+            &quot;additionalProperties&quot;: False,
+        },
+    },
+}]
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Convert 20 degrees Celsius to Fahrenheit.&quot;}]
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;, messages=messages, tools=tools,
+    tool_choice=&quot;required&quot;, parallel_tool_calls=False,
+)
+assistant = response.choices[0].message
+if not assistant.tool_calls:
+    raise RuntimeError(assistant.refusal or &quot;The model did not request the tool.&quot;)
+messages.append(assistant)
+for call in assistant.tool_calls:
+    if call.function.name != &quot;celsius_to_fahrenheit&quot;:
+        raise ValueError(f&quot;Unexpected tool: {call.function.name}&quot;)
+    arguments = json.loads(call.function.arguments)
+    fahrenheit = celsius_to_fahrenheit(**arguments)
+    messages.append({
+        &quot;role&quot;: &quot;tool&quot;,
+        &quot;tool_call_id&quot;: call.id,
+        &quot;content&quot;: json.dumps({&quot;fahrenheit&quot;: fahrenheit}),
+    })
+
+final = client.chat.completions.create(model=&quot;gpt-4.1&quot;, messages=messages)
+print(final.choices[0].message.content)
+</code></pre><h3>9. รักษาความปลอดภัยของ API key</h3><ul><li>ห้าม commit คีย์ลงในระบบควบคุมเวอร์ชัน</li><li>เก็บคีย์ไว้ในตัวแปรสภาพแวดล้อมหรือพื้นที่จัดเก็บที่ปลอดภัยอื่น</li><li>เปลี่ยนคีย์เมื่อจำเป็นและเพิกถอนคีย์เก่าหรือคีย์ที่ถูกเปิดเผย</li><li>หากมีให้ใช้ ให้แยกคีย์สำหรับแต่ละโครงการ</li><li>ติดตามการใช้งานเพื่อหากิจกรรมที่ไม่คาดคิด</li><li>จำกัดสิทธิ์ของคีย์เมื่อระบบรองรับ</li></ul><h3>10. ทดสอบด้วยโมเดลต่าง ๆ</h3><p>เปรียบเทียบโมเดลกับงานที่เป็นตัวแทนการใช้งานจริงทั้งด้านคุณภาพ เวลาแฝง และค่าใช้จ่าย เริ่มจากโมเดลที่ตรงตามข้อกำหนดของคุณ แล้วเปลี่ยนไปใช้โมเดลอื่นหากผลการทดสอบแสดงว่าจำเป็น</p><h2>ขีดจำกัดอัตราการเรียกใช้และระดับการเข้าถึง</h2><p>ขีดจำกัดและระดับบัญชีอาจเปลี่ยนแปลงได้ ตรวจสอบ<a href="https://platform.openai.com/usage">แดชบอร์ดการใช้งาน OpenAI</a> และเอกสารปัจจุบันเพื่อดูขีดจำกัดเฉพาะบัญชี การควบคุมการใช้จ่าย และรายละเอียดการจำกัดอัตรา เมื่อคำขอถูกจำกัดอัตรา ให้ทำตามคำแนะนำของ API และใช้กลยุทธ์หน่วงเวลาแบบ backoff ที่เหมาะสม</p><h2>ไอเดียแอปพลิเคชันสำหรับสร้างด้วย ChatGPT API</h2><h3>1. แชตบอตบริการลูกค้า</h3><p>สร้างผู้ช่วยที่ตอบคำถามที่พบบ่อย ติดตามคำสั่งซื้อ แก้ไขปัญหา และให้บริการลูกค้า การเรียกฟังก์ชันช่วยเชื่อมแอปพลิเคชันกับระบบ CRM ระบบรับเรื่อง หรือระบบจัดการคำสั่งซื้อได้</p><h3>2. ผู้ช่วยเสมือนเพื่อเพิ่มประสิทธิภาพการทำงาน</h3><p>สร้างผู้ช่วยที่จัดการตารางเวลา ร่างอีเมล จัดระเบียบงาน สรุปเอกสาร และดึงรายการที่ต้องดำเนินการจากบันทึกการประชุมโดยใช้ API ด้านประสิทธิภาพการทำงาน</p><h3>3. เครื่องมือการศึกษาที่ขับเคลื่อนด้วย AI</h3><p>สร้างแอปพลิเคชันเรียนภาษา ติวเตอร์แบบโต้ตอบ พี่เลี้ยงด้านการเขียนโค้ด และเครื่องมือการเรียนที่สร้างคำถามฝึกหัดและปรับให้เข้ากับความต้องการของผู้เรียน</p><h3>4. เครื่องมือสร้างเนื้อหา</h3><p>สร้างเครื่องมือสำหรับร่างบทความบล็อก เนื้อหาบนโซเชียลมีเดีย แคมเปญอีเมล คำอธิบายสินค้า และสคริปต์วิดีโอ ตรวจสอบความถูกต้องและความเหมาะสมของเนื้อหาที่สร้างก่อนเผยแพร่</p><h3>5. การวิเคราะห์ข้อมูลและข้อมูลเชิงลึก</h3><p>ให้ผู้ใช้สอบถามฐานข้อมูลด้วยภาษาธรรมชาติ สร้างรายงาน ระบุแนวโน้ม และสร้างคำอธิบายข้อมูล ตรวจสอบผลลัพธ์กับข้อมูลต้นทาง</p><h3>6. การสร้างโค้ดและการดีบัก</h3><p>สร้างเครื่องมือสร้างโค้ด จัดทำเอกสาร ค้นหาบั๊ก ปรับโครงสร้างโค้ด หรือเขียนการทดสอบ ตรวจสอบโค้ดที่สร้างก่อนนำไปใช้</p><h3>7. ฐานความรู้และการค้นหาอัจฉริยะ</h3><p>สร้างฐานความรู้ภายในที่มีการค้นหาแบบสนทนา ผู้ช่วยวิจัย และเครื่องมือสรุปเอกสาร การสร้างแบบเสริมด้วยการดึงข้อมูลช่วยเชื่อมโมเดลกับเนื้อหาเฉพาะทางได้ ปกป้องข้อมูลที่ละเอียดอ่อนและตรวจสอบคำตอบที่สร้างกับเอกสารต้นทาง</p><h2>คำถามที่พบบ่อย</h2><p><strong>ChatGPT มี API หรือไม่?</strong></p><p>มี OpenAI ให้บริการ API สำหรับเข้าถึงโมเดลผ่านโปรแกรม แอปพลิเคชันสามารถส่งคำขอ HTTP หรือใช้ SDK อย่างเป็นทางการได้ โปรดตรวจสอบเอกสารปัจจุบันเพื่อดูโมเดลและคุณสมบัติที่มีให้ใช้งาน</p><p><strong>ChatGPT API มีค่าใช้จ่ายเท่าไร?</strong></p><p>ราคาขึ้นอยู่กับโมเดลและการใช้งาน ตรวจสอบ<a href="https://openai.com/api/pricing/">หน้าราคา OpenAI</a> เพื่อดูอัตราปัจจุบันและตัวเลือกการจัดการค่าใช้จ่ายที่มี</p><p><strong>ChatGPT กับ ChatGPT API แตกต่างกันอย่างไร?</strong></p><p>ChatGPT เป็นผลิตภัณฑ์สำหรับสนทนา ส่วน API ช่วยให้นักพัฒนาส่งคำขอผ่านโปรแกรมและผสานคำตอบจากโมเดลเข้ากับแอปพลิเคชันได้ โดยการควบคุมจะขึ้นอยู่กับ API และโมเดลที่เลือก</p><p><strong>โมเดลรุ่นใหม่ล่าสุดที่ใช้ได้ใน ChatGPT API คืออะไร?</strong></p><p>ความพร้อมใช้งานของโมเดลเปลี่ยนแปลงได้ ดู<a href="https://developers.openai.com/api/docs">เอกสาร API</a> ปัจจุบันของ OpenAI เพื่อทราบโมเดลและความสามารถล่าสุด</p><p><strong>ควรใช้ Responses API หรือ Chat Completions?</strong></p><p>เลือก API ตามแอปพลิเคชันและคุณสมบัติที่ต้องการ เอกสารของ OpenAI อธิบาย endpoint ปัจจุบันและแนวทางการย้ายระบบ แอปพลิเคชันที่มีอยู่ควรทำตามคำแนะนำการรองรับและการย้ายระบบที่ระบุไว้สำหรับ endpoint ของตน</p><p><strong>ใช้ ChatGPT API ได้ฟรีหรือไม่?</strong></p><p>ค่าใช้จ่ายและเครดิต (ถ้ามี) ขึ้นอยู่กับเงื่อนไขบัญชีปัจจุบันและการใช้งาน ตรวจสอบข้อมูลราคาของ OpenAI ก่อนวางแผนงบประมาณ</p><h2>สร้างด้วย ChatGPT API</h2><p>เริ่มจาก proof of concept ที่มุ่งแก้ปัญหาเฉพาะหนึ่งอย่าง ประเมินผลลัพธ์ ค่าใช้จ่าย และความน่าเชื่อถือกับอินพุตที่เป็นตัวแทนการใช้งานจริง แล้วค่อยขยายตามความจำเป็น</p><p><strong>แหล่งข้อมูลสำคัญ:</strong></p><ul><li><a href="https://developers.openai.com/api/docs">เอกสาร OpenAI API</a></li><li><a href="https://developers.openai.com/api/docs/pricing">ราคา OpenAI API</a></li><li><a href="https://platform.openai.com/api-keys">OpenAI API keys</a></li><li><a href="https://platform.openai.com/usage">แดชบอร์ดการใช้งาน OpenAI</a></li></ul><p>ChatGPT API: วิธีตั้งค่า ราคา และตัวอย่างโค้ด (2026)</p><p>ใช้ <a href="https://ailoot.ai/">คีย์ API ที่ Ailoot ออกให้</a> ด้วยคีย์ API เดียวที่ Ailoot ออกให้ เพื่อเรียกใช้โมเดลและรุ่นย่อยรวม 1,284 รายการใน 15 หมวดหมู่ เมื่อวัดจากจำนวนโมเดล Ailoot เป็นหนึ่งในเราเตอร์ AI ที่ใหญ่ที่สุดในโลก พัฒนาด้วย Claude, DeepSeek หรือ Kimi ควบคู่กับ FLUX สำหรับสร้างภาพ Kling สำหรับสร้างวิดีโอ Eleven v4 สำหรับสร้างเสียงพูด Lyria สำหรับทำเพลง และ Tripo3D สำหรับงาน 3D Ailoot ยังรองรับการค้นหาเชิงความหมายและการตัดสินใจแบบมีโครงสร้าง</p><p>หากโปรเจกต์ของคุณต้องใช้ <a href="https://ailoot.ai/">คีย์ API ของ Chat GPT</a> ให้สร้างคีย์ที่ Ailoot ออกให้ แล้วเรียกใช้ GPT-6.2 Astra หรือ GPT-6.2 Sol ผ่าน API ของ Ailoot ยอดคงเหลือเดียวกันยังใช้กับ Claude, Gemini และโมเดลสำหรับงานสื่อได้</p><p>รวมโปรเจกต์เกี่ยวกับ “คีย์ API ของ ChatGPT” และ “คีย์ API ของ ChatGPT หลายคีย์” ไว้กับงานที่ใช้โมเดลอื่นบน Ailoot สร้างคีย์ Ailoot แยกสำหรับแต่ละโปรเจกต์และตั้งขีดจำกัดการใช้งาน จัดการสิทธิ์เข้าถึงของทีมและค่าใช้จ่ายของบริษัทในพื้นที่ทำงานเดียวกันบน Ailoot</p><p>ใช้โมเดลเรือธงใหม่ได้ตั้งแต่วันเปิดตัวด้วยยอดเงินเดิมในบัญชี Ailoot แพ็กเกจสมาชิกเดียวครอบคลุมโมเดลทั้งแค็ตตาล็อก แพ็กเกจสมาชิกและโค้ดโปรโมชันช่วยให้ประหยัดสูงสุด 50% เมื่อเทียบกับราคา API ทางการของผู้ให้บริการโมเดล เปิดบัญชีที่ <a href="https://ailoot.ai/">https://ailoot.ai/</a> หรือขอโค้ดโปรโมชันจากทีม Ailoot</p><p><a href="https://ailoot.ai/blog/th/chatgpt-api-setup-pricing-code-examples-2026/">Ailoot</a></p></article></main></body></html>

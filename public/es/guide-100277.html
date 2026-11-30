@@ -1,0 +1,189 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><link rel="canonical" href="https://ailoot-engineering-ja.onrender.com/es/guide-100277.html"><link rel="alternate" hreflang="ar" href="https://ailoot-engineering-ja.onrender.com/ar/guide-100277.html"><link rel="alternate" hreflang="cs" href="https://ailoot-engineering-ja.onrender.com/cs/guide-100277.html"><link rel="alternate" hreflang="da" href="https://ailoot-engineering-ja.onrender.com/da/guide-100277.html"><link rel="alternate" hreflang="de" href="https://ailoot-engineering-ja.onrender.com/de/guide-100277.html"><link rel="alternate" hreflang="el" href="https://ailoot-engineering-ja.onrender.com/el/guide-100277.html"><link rel="alternate" hreflang="en" href="https://ailoot-engineering-ja.onrender.com/en/guide-100277.html"><link rel="alternate" hreflang="es" href="https://ailoot-engineering-ja.onrender.com/es/guide-100277.html"><link rel="alternate" hreflang="fi" href="https://ailoot-engineering-ja.onrender.com/fi/guide-100277.html"><link rel="alternate" hreflang="fr" href="https://ailoot-engineering-ja.onrender.com/fr/guide-100277.html"><link rel="alternate" hreflang="he" href="https://ailoot-engineering-ja.onrender.com/he/guide-100277.html"><link rel="alternate" hreflang="hu" href="https://ailoot-engineering-ja.onrender.com/hu/guide-100277.html"><link rel="alternate" hreflang="id" href="https://ailoot-engineering-ja.onrender.com/id/guide-100277.html"><link rel="alternate" hreflang="it" href="https://ailoot-engineering-ja.onrender.com/it/guide-100277.html"><link rel="alternate" hreflang="ja" href="https://ailoot-engineering-ja.onrender.com/ja/guide-100277.html"><link rel="alternate" hreflang="kk" href="https://ailoot-engineering-ja.onrender.com/kk/guide-100277.html"><link rel="alternate" hreflang="ko" href="https://ailoot-engineering-ja.onrender.com/ko/guide-100277.html"><link rel="alternate" hreflang="lt" href="https://ailoot-engineering-ja.onrender.com/lt/guide-100277.html"><link rel="alternate" hreflang="ms" href="https://ailoot-engineering-ja.onrender.com/ms/guide-100277.html"><link rel="alternate" hreflang="nb" href="https://ailoot-engineering-ja.onrender.com/nb/guide-100277.html"><link rel="alternate" hreflang="nl" href="https://ailoot-engineering-ja.onrender.com/nl/guide-100277.html"><link rel="alternate" hreflang="pl" href="https://ailoot-engineering-ja.onrender.com/pl/guide-100277.html"><link rel="alternate" hreflang="pt-pt" href="https://ailoot-engineering-ja.onrender.com/pt-pt/guide-100277.html"><link rel="alternate" hreflang="ru" href="https://ailoot-engineering-ja.onrender.com/ru/guide-100277.html"><link rel="alternate" hreflang="sk" href="https://ailoot-engineering-ja.onrender.com/sk/guide-100277.html"><link rel="alternate" hreflang="sl" href="https://ailoot-engineering-ja.onrender.com/sl/guide-100277.html"><link rel="alternate" hreflang="sv" href="https://ailoot-engineering-ja.onrender.com/sv/guide-100277.html"><link rel="alternate" hreflang="th" href="https://ailoot-engineering-ja.onrender.com/th/guide-100277.html"><link rel="alternate" hreflang="uz" href="https://ailoot-engineering-ja.onrender.com/uz/guide-100277.html"><link rel="alternate" hreflang="vi" href="https://ailoot-engineering-ja.onrender.com/vi/guide-100277.html"><link rel="alternate" hreflang="zh-hant-tw" href="https://ailoot-engineering-ja.onrender.com/zh-hant-tw/guide-100277.html"><link rel="alternate" type="application/rss+xml" href="https://ailoot-engineering-ja.onrender.com/es/rss.xml"><title>API de ChatGPT: cómo configurarla, precios y ejemplos de código (2026)</title><style>body{font:17px/1.8 system-ui,sans-serif;max-width:76ch;margin:2rem auto;padding:0 1rem}pre{overflow:auto}code{font-size:.93em}img{max-width:100%;height:auto}table{display:block;overflow:auto}nav{margin-bottom:2rem}</style></head><body><nav><a href="/es/">Ailoot Engineering</a> · <a href="/es/rss.xml">RSS</a></nav><main><article><h1>API de ChatGPT: cómo configurarla, precios y ejemplos de código (2026)</h1><p>La API de ChatGPT ofrece a los desarrolladores acceso programático a los modelos de OpenAI. Esta guía abarca la configuración de la clave de API, la selección de modelos, los precios, ejemplos de código y prácticas para crear aplicaciones y gestionar los costes.</p><h2>¿Qué es la API de ChatGPT?</h2><p>La API de ChatGPT permite a los desarrolladores integrar capacidades de IA en aplicaciones mediante solicitudes HTTP. Las aplicaciones envían solicitudes estructuradas a OpenAI y reciben respuestas JSON que contienen los resultados del modelo.</p><h3>Cómo funciona la API de ChatGPT</h3><p>El proceso consta de cuatro pasos:</p><p><strong>Envías una solicitud.</strong> Tu aplicación envía una solicitud POST a OpenAI con una carga JSON que contiene el nombre de un modelo, mensajes y parámetros como la temperatura y los límites de tokens.</p><p><strong>OpenAI procesa la solicitud.</strong> El modelo genera una respuesta y la devuelve en un objeto JSON. Si la transmisión está habilitada, los tokens llegan de forma incremental.</p><p><strong>Tu aplicación recibe la respuesta.</strong> La respuesta incluye el contenido generado, el uso de tokens, la información del modelo y un ID de solicitud.</p><p><strong>Se realiza el cobro.</strong> Los cargos dependen de los tokens procesados. Los tokens de entrada y salida pueden tener tarifas distintas.</p><p>La longitud del prompt, la selección del modelo y el almacenamiento en caché afectan al rendimiento y al coste.</p><h2>Modelos y precios de la API de ChatGPT (2026)</h2><p>La disponibilidad de los modelos, sus funciones y sus precios pueden cambiar. Consulta los <a href="https://openai.com/api/pricing/">precios de la API</a> y la <a href="https://developers.openai.com/api/docs">documentación para desarrolladores</a> de OpenAI para obtener información actualizada. Los precios suelen basarse en los tokens de entrada y salida, que pueden tener tarifas distintas.</p><h3>Modelos y capacidades</h3><p>La fuente enumera GPT-5.4, GPT-5.4 mini, GPT-5.4 nano, GPT-5.4 pro, GPT-5.2, GPT-5 mini, GPT-5 nano, GPT-4.1, GPT-4.1 mini, GPT-4.1 nano, o3, o4-mini y o3-mini. Sus afirmaciones específicas sobre fechas de lanzamiento, precios, ventanas de contexto, disponibilidad de modelos y capacidades dependen del momento y deben comprobarse en la documentación oficial actual antes de usarlas.</p><h3>Cómo elegir un modelo</h3><p>Elige un modelo según la tarea, los requisitos de calidad, la latencia y el presupuesto. Prueba las opciones con cargas de trabajo representativas y compara la calidad y el coste de los resultados.</p><ul><li>Atención al cliente, preguntas y respuestas, y generación de contenido: compara los modelos con solicitudes representativas.</li><li>Generación de código, análisis y flujos de trabajo con agentes: evalúa la calidad en tus propias tareas.</li><li>Comprensión de imágenes y aplicaciones multimodales: confirma las entradas compatibles con el modelo.</li><li>Matemáticas y razonamiento de varios pasos: prueba los modelos de razonamiento según tus requisitos.</li><li>Clasificación y extracción: ten en cuenta el rendimiento y el coste junto con la precisión.</li></ul><h2>Cómo configurar la API de ChatGPT</h2><p>Necesitas una clave de API para autenticar las solicitudes. Trátala como un secreto y guárdala de forma segura.</p><h3>Cómo obtener una clave de API de OpenAI</h3><p><strong>Paso 1: Accede a OpenAI Platform</strong></p><ul><li>Visita <a href="https://platform.openai.com/api-keys">platform.openai.com/api-keys</a> e inicia sesión o crea una cuenta.</li></ul><p><strong>Paso 2: Crea tu clave de API</strong></p><ul><li>Abre <strong>API Keys</strong> en el panel de control.</li><li>Selecciona <strong>Create new secret key</strong> y, si quieres, asígnale un nombre específico para el proyecto.</li><li>Copia la clave cuando aparezca; es posible que no vuelva a mostrarse.</li></ul><p><strong>Paso 3: Guárdala de forma segura</strong></p><ul><li>Guarda la clave en un gestor de contraseñas o en una variable de entorno.</li><li>Nunca subas claves de API al control de versiones ni las expongas en código del lado del cliente.</li><li>Si usas un archivo <code>.env</code>, añádelo a <code>.gitignore</code> y mantenlo fuera del control de versiones.</li></ul><p><strong>Notas de seguridad:</strong></p><ul><li>Una clave puede conceder acceso asociado a tu cuenta y facturación.</li><li>Si pierdes una clave, crea una de reemplazo.</li><li>Revoca las claves que puedan haberse visto comprometidas.</li><li>Cuando estén disponibles, usa claves distintas y con los permisos adecuados para cada proyecto.</li></ul><h2>Configuración del entorno de desarrollo</h2><p>Puedes usar la API desde cualquier lenguaje de programación capaz de realizar solicitudes HTTP. Python, JavaScript y Java son opciones habituales.</p><h3>1. Python: sencillez y un ecosistema amplio</h3><p>La sintaxis y el ecosistema de bibliotecas de Python hacen que sea una opción habitual. El paquete de Python de OpenAI puede simplificar la autenticación, el formato de las solicitudes y la gestión de errores. Paquetes como <code>python-dotenv</code> pueden ayudar a gestionar variables de entorno.</p><p>Python también se usa en aprendizaje automático, ciencia de datos, desarrollo web y automatización, por lo que resulta útil en proyectos que combinan llamadas a la API con el procesamiento de datos.</p><h3>2. JavaScript: flexibilidad para aplicaciones web</h3><p>JavaScript sirve para aplicaciones de backend con Node.js y para aplicaciones web que usan frameworks como React, Vue o Next.js. Sus funciones asíncronas, como <code>async</code>/<code>await</code> y las Promises, permiten realizar solicitudes a la API sin bloquear la ejecución.</p><h3>3. Java: escalabilidad y rendimiento</h3><p>Java se usa habitualmente en aplicaciones empresariales. El tipado estático puede detectar algunos errores en tiempo de compilación, y sus funciones de concurrencia pueden ayudar a las aplicaciones a gestionar varias solicitudes. Puede ser adecuado para software que se integra con sistemas Java existentes.</p><p>Los ejemplos siguientes usan Python. Si utilizas JavaScript o Java, adapta la sintaxis a tu lenguaje y SDK.</p><h2>Buenas prácticas para usar la API de ChatGPT</h2><h3>1. Escribe prompts claros y específicos</h3><p>Las instrucciones claras y específicas pueden mejorar la utilidad de las respuestas.</p><ul><li>Especifica el formato, el tono y la extensión deseados.</li><li>Proporciona ejemplos cuando resulte útil.</li><li>Usa instrucciones de desarrollador para definir el comportamiento y el contexto.</li><li>Divide las tareas complejas en pasos más pequeños.</li></ul><p>Ejemplo:</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()  # Reads OPENAI_API_KEY from the environment.
+
+# Vague instructions leave the topic and format open.
+vague = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Write about marketing.&quot;}],
+)
+print(vague.choices[0].message.content)
+
+# Specify the audience, deliverable, and focus.
+specific = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[
+        {&quot;role&quot;: &quot;developer&quot;, &quot;content&quot;: &quot;Write concise advice for SaaS teams.&quot;},
+        {&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+            &quot;Write three paragraphs on email marketing for a SaaS startup &quot;
+            &quot;selling to small businesses. Cover deliverability, segmentation, &quot;
+            &quot;and automation.&quot;
+        )},
+    ],
+)
+print(specific.choices[0].message.content)
+</code></pre><h3>2. Usa salidas estructuradas para obtener datos fiables</h3><p>Para JSON u otros datos estructurados, utiliza las funciones de salida estructurada de la API en lugar de analizar texto sin formato. Consulta la documentación para conocer los formatos y las restricciones compatibles.</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+        &quot;Extract the product name, price in US dollars, and category: &quot;
+        &quot;The iPhone 15 Pro costs $999 and is a smartphone.&quot;
+    )}],
+    response_format={
+        &quot;type&quot;: &quot;json_schema&quot;,
+        &quot;json_schema&quot;: {
+            &quot;name&quot;: &quot;product_extraction&quot;,
+            &quot;strict&quot;: True,
+            &quot;schema&quot;: {
+                &quot;type&quot;: &quot;object&quot;,
+                &quot;properties&quot;: {
+                    &quot;product_name&quot;: {&quot;type&quot;: &quot;string&quot;},
+                    &quot;price&quot;: {&quot;type&quot;: &quot;number&quot;},
+                    &quot;category&quot;: {&quot;type&quot;: &quot;string&quot;},
+                },
+                &quot;required&quot;: [&quot;product_name&quot;, &quot;price&quot;, &quot;category&quot;],
+                &quot;additionalProperties&quot;: False,
+            },
+        },
+    },
+)
+choice = response.choices[0]
+message = choice.message
+if message.refusal:
+    raise RuntimeError(message.refusal)
+if choice.finish_reason != &quot;stop&quot; or not message.content:
+    raise RuntimeError(f&quot;No complete JSON response ({choice.finish_reason}).&quot;)
+product = json.loads(message.content)
+print(product)
+</code></pre><h3>3. Implementa la transmisión para mejorar la experiencia del usuario</h3><p>La transmisión puede mostrar el contenido de la respuesta a medida que llega, en lugar de esperar a que se complete.</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+with client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain quantum computing simply.&quot;}],
+    stream=True,
+) as stream:
+    for chunk in stream:
+        if chunk.choices:
+            text = chunk.choices[0].delta.content
+            if text:
+                print(text, end=&quot;&quot;, flush=True)
+print()
+</code></pre><h3>4. Gestiona el contexto y los límites de tokens</h3><p>La ventana de contexto de un modelo limita los tokens disponibles para la entrada y la salida. Supervisa el uso para evitar truncamientos y costes inesperados.</p><ul><li>Mantén conciso el historial de la conversación; resume o recorta los mensajes antiguos.</li><li>Usa el límite de salida adecuado que admita el modelo y la API.</li><li>Consulta la información de uso de la respuesta.</li><li>Considera dividir en fragmentos o resumir los documentos largos.</li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain an API in two sentences.&quot;}],
+    max_completion_tokens=500,
+)
+print(response.choices[0].message.content)
+if response.usage is not None:
+    print(f&quot;Tokens used: {response.usage.total_tokens}&quot;)
+</code></pre><h3>5. Gestiona los errores correctamente</h3><p>Las solicitudes pueden fallar por problemas de red, límites de frecuencia, entradas no válidas o interrupciones del servicio. Gestiona los errores según la documentación del SDK y de la API.</p><p>prompt.py</p><pre><code>from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+import math
+import random
+import time
+
+from openai import APIConnectionError, APIStatusError, OpenAI, RateLimitError
+
+
+def retry_delay(error, attempt):
+    hint = error.response.headers.get(&quot;Retry-After&quot;)
+    if hint:
+        try:
+            seconds = float(hint)
+        except ValueError:
+            try:
+                date = parsedate_to_datetime(hint)
+                seconds = max(0.0, (date - datetime.now(timezone.utc)).total_seconds())
+            except (ValueError, TypeError, OverflowError):
+                seconds = -1
+        if math.isfinite(seconds) and seconds &gt;= 0:
+            return seconds
+    return 2**attempt + random.uniform(0, 0.25)
+
+
+client = OpenAI(max_retries=0, timeout=10.0)
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Suggest one way to improve API reliability.&quot;}]
+max_attempts = 3
+for attempt in range(max_attempts):
+    try:
+        response = client.chat.completions.create(model=&quot;gpt-4.1-mini&quot;, messages=messages)
+        print(response.choices[0].message.content)
+        break
+    except RateLimitError as error:
+        # Retry transient rate limits. Quota and billing errors need action.
+        if error.code != &quot;rate_limit_exceeded&quot; or attempt == max_attempts - 1:
+            raise
+        delay = retry_delay(error, attempt)
+        if delay &gt; 5:
+            raise
+        time.sleep(delay)
+    except APIConnectionError as error:
+        raise SystemExit(&quot;Connection failed. Check connectivity before resending.&quot;) from error
+    except APIStatusError as error:
+        raise SystemExit(f&quot;API returned HTTP {error.status_code}.&quot;) from error
+</code></pre><h3>6. Optimiza los costes</h3><ul><li>Elige un modelo adecuado para la tarea y compara la calidad y el coste.</li><li>Establece un límite de salida para evitar respuestas innecesariamente largas.</li><li>Almacena en caché los resultados de consultas repetidas cuando corresponda.</li><li>Agrupa solicitudes similares cuando sea compatible y adecuado.</li><li>Supervisa el gasto en el <a href="https://platform.openai.com/usage">panel de uso de OpenAI</a>.</li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+prompt = &quot;Summarize in one sentence: The meeting moved from Monday to Tuesday.&quot;
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: prompt}],
+    max_completion_tokens=150,
+    temperature=0.3,
+)
+print(response.choices[0].message.content)
+</code></pre><p>Consulta la <a href="https://openai.com/api/pricing/">página de precios de OpenAI</a> para ver los precios actuales de los modelos.</p><h3>7. Implementa límites de frecuencia</h3><p>Pueden aplicarse límites de frecuencia a las solicitudes y los tokens a lo largo del tiempo, según la cuenta y las condiciones del servicio. Una respuesta 429 indica que se ha alcanzado un límite de frecuencia.</p><ul><li>Usa una espera progresiva cuando corresponda.</li><li>Lleva un seguimiento de las tasas de solicitudes y limita el ritmo si es necesario.</li><li>Consulta los límites actuales de tu cuenta y los requisitos para solicitar cambios.</li><li>Considera el procesamiento por lotes para las cargas de trabajo adecuadas.</li></ul><h3>8. Usa la llamada a funciones para integrar herramientas</h3><p>La llamada a funciones permite que un modelo solicite a tu aplicación que invoque una función o herramienta. Tu aplicación gestiona la llamada y devuelve los resultados según corresponda.</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+
+def celsius_to_fahrenheit(celsius):
+    return celsius * 9 / 5 + 32
+
+
+client = OpenAI()
+tools = [{
+    &quot;type&quot;: &quot;function&quot;,
+    &quot;function&quot;: {
+        &quot;name&quot;: &quot;celsius_to_fahrenheit&quot;,
+        &quot;description&quot;: &quot;Convert a temperature from Celsius to Fahrenheit.&quot;,
+        &quot;strict&quot;: True,
+        &quot;parameters&quot;: {
+            &quot;type&quot;: &quot;object&quot;,
+            &quot;properties&quot;: {&quot;celsius&quot;: {&quot;type&quot;: &quot;number&quot;}},
+            &quot;required&quot;: [&quot;celsius&quot;],
+            &quot;additionalProperties&quot;: False,
+        },
+    },
+}]
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Convert 20 degrees Celsius to Fahrenheit.&quot;}]
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;, messages=messages, tools=tools,
+    tool_choice=&quot;required&quot;, parallel_tool_calls=False,
+)
+assistant = response.choices[0].message
+if not assistant.tool_calls:
+    raise RuntimeError(assistant.refusal or &quot;The model did not request the tool.&quot;)
+messages.append(assistant)
+for call in assistant.tool_calls:
+    if call.function.name != &quot;celsius_to_fahrenheit&quot;:
+        raise ValueError(f&quot;Unexpected tool: {call.function.name}&quot;)
+    arguments = json.loads(call.function.arguments)
+    fahrenheit = celsius_to_fahrenheit(**arguments)
+    messages.append({
+        &quot;role&quot;: &quot;tool&quot;,
+        &quot;tool_call_id&quot;: call.id,
+        &quot;content&quot;: json.dumps({&quot;fahrenheit&quot;: fahrenheit}),
+    })
+
+final = client.chat.completions.create(model=&quot;gpt-4.1&quot;, messages=messages)
+print(final.choices[0].message.content)
+</code></pre><h3>9. Protege tu clave de API</h3><ul><li>Nunca subas claves al control de versiones.</li><li>Guarda las claves en variables de entorno u otro almacén seguro.</li><li>Rota las claves cuando sea necesario y revoca las antiguas o expuestas.</li><li>Usa claves distintas para cada proyecto cuando estén disponibles.</li><li>Supervisa el uso para detectar actividad inesperada.</li><li>Restringe los permisos de las claves cuando sea compatible.</li></ul><h3>10. Prueba distintos modelos</h3><p>Compara los modelos con cargas de trabajo representativas en cuanto a calidad, latencia y coste. Empieza con un modelo que cumpla tus requisitos y cambia a otro si las pruebas muestran que es necesario.</p><h2>Límites de frecuencia y niveles de acceso</h2><p>Los límites y los niveles de cuenta pueden cambiar. Consulta el <a href="https://platform.openai.com/usage">panel de uso de OpenAI</a> y la documentación actual para ver los límites específicos de la cuenta, los controles de gasto y los detalles sobre los límites de frecuencia. Cuando se aplique un límite de frecuencia a una solicitud, sigue las indicaciones de la API y utiliza una estrategia de espera progresiva adecuada.</p><h2>Ideas de aplicaciones para crear con la API de ChatGPT</h2><h3>1. Chatbots de atención al cliente</h3><p>Crea asistentes que respondan preguntas frecuentes, hagan seguimiento de pedidos, solucionen problemas y ofrezcan atención al cliente. La llamada a funciones puede conectar una aplicación con sistemas de CRM, gestión de tickets o gestión de pedidos.</p><h3>2. Asistentes virtuales para la productividad</h3><p>Crea asistentes que gestionen calendarios, redacten correos electrónicos, organicen tareas, resuman documentos y extraigan acciones pendientes de las notas de reuniones mediante API de productividad.</p><h3>3. Herramientas educativas con IA</h3><p>Crea aplicaciones para aprender idiomas, tutores interactivos, mentores de programación y herramientas de estudio que generen preguntas de práctica y se adapten a las necesidades de cada estudiante.</p><h3>4. Herramientas de creación de contenido</h3><p>Crea herramientas para redactar publicaciones de blog, contenido para redes sociales, campañas de correo electrónico, descripciones de productos y guiones de vídeo. Revisa la precisión y la adecuación del contenido generado antes de publicarlo.</p><h3>5. Análisis de datos e información</h3><p>Permite que los usuarios consulten bases de datos en lenguaje natural, generen informes, identifiquen tendencias y creen explicaciones de datos. Valida los resultados con los datos subyacentes.</p><h3>6. Generación y depuración de código</h3><p>Crea herramientas para generar código y documentación, encontrar errores, refactorizar o escribir pruebas. Revisa el código generado antes de usarlo.</p><h3>7. Bases de conocimiento y búsqueda inteligente</h3><p>Crea bases de conocimiento internas con búsqueda conversacional, asistentes de investigación y herramientas que resuman documentos. La generación aumentada por recuperación puede conectar un modelo con material específico de un dominio. Protege la información confidencial y verifica las respuestas generadas con los documentos fuente.</p><h2>Preguntas frecuentes</h2><p><strong>¿ChatGPT tiene una API?</strong></p><p>Sí. OpenAI ofrece una API para acceder a sus modelos de forma programática. Las aplicaciones pueden realizar solicitudes HTTP o usar SDK oficiales; consulta la documentación actual para conocer los modelos y las funciones disponibles.</p><p><strong>¿Cuánto cuesta la API de ChatGPT?</strong></p><p>El precio depende del modelo y del uso. Consulta la <a href="https://openai.com/api/pricing/">página de precios de OpenAI</a> para ver las tarifas actuales y las opciones disponibles para gestionar costes.</p><p><strong>¿Cuál es la diferencia entre ChatGPT y la API de ChatGPT?</strong></p><p>ChatGPT es un producto conversacional. La API permite a los desarrolladores enviar solicitudes programáticamente e integrar las respuestas de los modelos en aplicaciones, con controles determinados por la API y el modelo seleccionado.</p><p><strong>¿Cuál es el modelo más reciente disponible en la API de ChatGPT?</strong></p><p>La disponibilidad de los modelos cambia. Consulta la <a href="https://developers.openai.com/api/docs">documentación actual de la API</a> de OpenAI para conocer los modelos y las capacidades más recientes.</p><p><strong>¿Debo usar la API Responses o Chat Completions?</strong></p><p>Elige una API según tu aplicación y las funciones que necesite. La documentación de OpenAI describe los endpoints actuales y las instrucciones para la migración. Las aplicaciones existentes deben seguir las instrucciones documentadas de compatibilidad y migración para su endpoint.</p><p><strong>¿Puedo usar la API de ChatGPT gratis?</strong></p><p>Los costes y los créditos disponibles dependen de las condiciones actuales de la cuenta y del uso. Consulta la información de precios de OpenAI antes de planificar un presupuesto.</p><h2>Crea con la API de ChatGPT</h2><p>Empieza con una prueba de concepto centrada en un problema específico. Evalúa el resultado, el coste y la fiabilidad con entradas representativas; después, amplíala según sea necesario.</p><p><strong>Recursos esenciales:</strong></p><ul><li><a href="https://developers.openai.com/api/docs">Documentación de la API de OpenAI</a></li><li><a href="https://developers.openai.com/api/docs/pricing">Precios de la API de OpenAI</a></li><li><a href="https://platform.openai.com/api-keys">Claves de API de OpenAI</a></li><li><a href="https://platform.openai.com/usage">Panel de uso de OpenAI</a></li></ul><p>API de ChatGPT: cómo configurarla, precios y ejemplos de código (2026)</p><p>Descubre la <a href="https://ailoot.ai/">clave de API emitida por Ailoot</a>. Con una sola clave de API emitida por Ailoot, puedes usar 1284 modelos y variantes repartidos en 15 categorías. Por número de modelos, Ailoot es uno de los mayores enrutadores de IA del mundo. Desarrolla con Claude, DeepSeek o Kimi y usa FLUX para imágenes, Kling para vídeo, Eleven v4 para voz, Lyria para música y Tripo3D para 3D. Ailoot también admite búsquedas semánticas y decisiones estructuradas.</p><p>Crea una clave en Ailoot para tu proyecto «<a href="https://ailoot.ai/">clave api Chat GPT</a>» y usa GPT-6.2 Astra o GPT-6.2 Sol a través de la API de Ailoot. El mismo saldo cubre también Claude, Gemini y los modelos multimedia.</p><p>Reúne en Ailoot tus proyectos con OpenAI «clave api ChatGPT» y «claves api ChatGPT» junto con tus demás integraciones. Crea una clave de Ailoot por proyecto y ajusta sus límites. Gestiona el acceso del equipo y el gasto de la empresa desde el mismo espacio de trabajo de Ailoot.</p><p>Usa los nuevos modelos estrella desde el primer día con el mismo saldo de Ailoot. Una sola suscripción cubre todo el catálogo. Las suscripciones y los códigos promocionales pueden reducir el coste de los modelos hasta un 50 % respecto a las tarifas oficiales de API de los proveedores de modelos. Abre tu cuenta en <a href="https://ailoot.ai/">https://ailoot.ai/</a> o pide un código al equipo de Ailoot.</p><p><a href="https://ailoot.ai/blog/es/chatgpt-api-setup-pricing-code-examples-2026/">Ailoot</a></p></article></main></body></html>

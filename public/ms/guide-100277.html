@@ -1,0 +1,189 @@
+<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><link rel="canonical" href="https://ailoot-engineering-ja.onrender.com/ms/guide-100277.html"><link rel="alternate" hreflang="ar" href="https://ailoot-engineering-ja.onrender.com/ar/guide-100277.html"><link rel="alternate" hreflang="cs" href="https://ailoot-engineering-ja.onrender.com/cs/guide-100277.html"><link rel="alternate" hreflang="da" href="https://ailoot-engineering-ja.onrender.com/da/guide-100277.html"><link rel="alternate" hreflang="de" href="https://ailoot-engineering-ja.onrender.com/de/guide-100277.html"><link rel="alternate" hreflang="el" href="https://ailoot-engineering-ja.onrender.com/el/guide-100277.html"><link rel="alternate" hreflang="en" href="https://ailoot-engineering-ja.onrender.com/en/guide-100277.html"><link rel="alternate" hreflang="es" href="https://ailoot-engineering-ja.onrender.com/es/guide-100277.html"><link rel="alternate" hreflang="fi" href="https://ailoot-engineering-ja.onrender.com/fi/guide-100277.html"><link rel="alternate" hreflang="fr" href="https://ailoot-engineering-ja.onrender.com/fr/guide-100277.html"><link rel="alternate" hreflang="he" href="https://ailoot-engineering-ja.onrender.com/he/guide-100277.html"><link rel="alternate" hreflang="hu" href="https://ailoot-engineering-ja.onrender.com/hu/guide-100277.html"><link rel="alternate" hreflang="id" href="https://ailoot-engineering-ja.onrender.com/id/guide-100277.html"><link rel="alternate" hreflang="it" href="https://ailoot-engineering-ja.onrender.com/it/guide-100277.html"><link rel="alternate" hreflang="ja" href="https://ailoot-engineering-ja.onrender.com/ja/guide-100277.html"><link rel="alternate" hreflang="kk" href="https://ailoot-engineering-ja.onrender.com/kk/guide-100277.html"><link rel="alternate" hreflang="ko" href="https://ailoot-engineering-ja.onrender.com/ko/guide-100277.html"><link rel="alternate" hreflang="lt" href="https://ailoot-engineering-ja.onrender.com/lt/guide-100277.html"><link rel="alternate" hreflang="ms" href="https://ailoot-engineering-ja.onrender.com/ms/guide-100277.html"><link rel="alternate" hreflang="nb" href="https://ailoot-engineering-ja.onrender.com/nb/guide-100277.html"><link rel="alternate" hreflang="nl" href="https://ailoot-engineering-ja.onrender.com/nl/guide-100277.html"><link rel="alternate" hreflang="pl" href="https://ailoot-engineering-ja.onrender.com/pl/guide-100277.html"><link rel="alternate" hreflang="pt-pt" href="https://ailoot-engineering-ja.onrender.com/pt-pt/guide-100277.html"><link rel="alternate" hreflang="ru" href="https://ailoot-engineering-ja.onrender.com/ru/guide-100277.html"><link rel="alternate" hreflang="sk" href="https://ailoot-engineering-ja.onrender.com/sk/guide-100277.html"><link rel="alternate" hreflang="sl" href="https://ailoot-engineering-ja.onrender.com/sl/guide-100277.html"><link rel="alternate" hreflang="sv" href="https://ailoot-engineering-ja.onrender.com/sv/guide-100277.html"><link rel="alternate" hreflang="th" href="https://ailoot-engineering-ja.onrender.com/th/guide-100277.html"><link rel="alternate" hreflang="uz" href="https://ailoot-engineering-ja.onrender.com/uz/guide-100277.html"><link rel="alternate" hreflang="vi" href="https://ailoot-engineering-ja.onrender.com/vi/guide-100277.html"><link rel="alternate" hreflang="zh-hant-tw" href="https://ailoot-engineering-ja.onrender.com/zh-hant-tw/guide-100277.html"><link rel="alternate" type="application/rss+xml" href="https://ailoot-engineering-ja.onrender.com/ms/rss.xml"><title>ChatGPT API: Cara Menyediakan, Harga dan Contoh Kod (2026)</title><style>body{font:17px/1.8 system-ui,sans-serif;max-width:76ch;margin:2rem auto;padding:0 1rem}pre{overflow:auto}code{font-size:.93em}img{max-width:100%;height:auto}table{display:block;overflow:auto}nav{margin-bottom:2rem}</style></head><body><nav><a href="/ms/">Ailoot Engineering</a> · <a href="/ms/rss.xml">RSS</a></nav><main><article><h1>ChatGPT API: Cara Menyediakan, Harga dan Contoh Kod (2026)</h1><p>ChatGPT API memberikan pembangun akses programatik kepada model OpenAI. Panduan ini merangkumi penyediaan kunci API, pemilihan model, harga, contoh kod serta amalan untuk membina aplikasi dan mengurus kos.</p><h2>Apakah ChatGPT API?</h2><p>ChatGPT API membolehkan pembangun mengintegrasikan keupayaan AI ke dalam aplikasi melalui permintaan HTTP. Aplikasi menghantar permintaan berstruktur kepada OpenAI dan menerima respons JSON yang mengandungi output model.</p><h3>Cara ChatGPT API Berfungsi</h3><p>Proses ini mengikuti empat langkah:</p><p><strong>Anda menghantar permintaan.</strong> Aplikasi anda menghantar permintaan POST kepada OpenAI dengan muatan JSON yang mengandungi nama model, mesej dan parameter seperti suhu serta had token.</p><p><strong>OpenAI memproses permintaan.</strong> Model menjana respons dan mengembalikannya dalam objek JSON. Dengan penstriman diaktifkan, token tiba secara berperingkat.</p><p><strong>Aplikasi anda menerima respons.</strong> Respons itu merangkumi kandungan yang dijana, penggunaan token, maklumat model dan ID permintaan.</p><p><strong>Pengebilan berlaku.</strong> Caj bergantung pada token yang diproses. Token input dan output mungkin mempunyai kadar yang berbeza.</p><p>Panjang prompt, pemilihan model dan caching mempengaruhi prestasi dan kos.</p><h2>Model dan Harga ChatGPT API (2026)</h2><p>Ketersediaan model, ciri dan harga boleh berubah. Semak <a href="https://openai.com/api/pricing/">harga API</a> dan <a href="https://developers.openai.com/api/docs">dokumentasi pembangun</a> OpenAI untuk butiran terkini. Harga biasanya berdasarkan token input dan output, yang mungkin mempunyai kadar yang berbeza.</p><h3>Model dan Keupayaan</h3><p>Sumber ini menyenaraikan GPT-5.4, GPT-5.4 mini, GPT-5.4 nano, GPT-5.4 pro, GPT-5.2, GPT-5 mini, GPT-5 nano, GPT-4.1, GPT-4.1 mini, GPT-4.1 nano, o3, o4-mini dan o3-mini. Dakwaan khususnya tentang tarikh pelancaran, harga, tetingkap konteks, ketersediaan model dan keupayaan adalah sensitif terhadap masa dan hendaklah disemak dengan dokumentasi rasmi terkini sebelum digunakan.</p><h3>Cara Memilih Model</h3><p>Pilih model berdasarkan tugas, keperluan kualiti, kependaman dan bajet anda. Uji calon model dengan beban kerja yang mewakili penggunaan sebenar dan bandingkan kualiti output serta kos.</p><ul><li>Sokongan pelanggan, soal jawab dan penjanaan kandungan: bandingkan model menggunakan permintaan yang mewakili penggunaan sebenar.</li><li>Penjanaan kod, analisis dan aliran kerja ejen: nilai kualiti berdasarkan tugas anda sendiri.</li><li>Pemahaman imej dan aplikasi multimodal: pastikan input yang disokong oleh model.</li><li>Matematik dan penaakulan berbilang langkah: uji model penaakulan berbanding keperluan anda.</li><li>Pengelasan dan pengekstrakan: pertimbangkan kadar pemprosesan dan kos bersama-sama ketepatan.</li></ul><h2>Cara Menyediakan ChatGPT API</h2><p>Anda memerlukan kunci API untuk mengesahkan permintaan. Anggap kunci itu sebagai rahsia dan simpan dengan selamat.</p><h3>Cara Mendapatkan Kunci API OpenAI</h3><p><strong>Langkah 1: Akses Platform OpenAI</strong></p><ul><li>Lawati <a href="https://platform.openai.com/api-keys">platform.openai.com/api-keys</a> dan log masuk atau cipta akaun.</li></ul><p><strong>Langkah 2: Cipta Kunci API Anda</strong></p><ul><li>Buka <strong>Kunci API</strong> dalam papan pemuka.</li><li>Pilih <strong>Cipta kunci rahsia baharu</strong> dan berikan nama khusus projek jika mahu.</li><li>Salin kunci apabila dipaparkan; kunci itu mungkin tidak akan dipaparkan lagi.</li></ul><p><strong>Langkah 3: Simpan dengan Selamat</strong></p><ul><li>Simpan kunci dalam pengurus kata laluan atau pemboleh ubah persekitaran.</li><li>Jangan sekali-kali komit kunci API ke kawalan versi atau mendedahkannya dalam kod sebelah klien.</li><li>Jika anda menggunakan fail <code>.env</code>, tambahkannya ke <code>.gitignore</code> dan jangan masukkan fail itu dalam kawalan versi.</li></ul><p><strong>Nota keselamatan:</strong></p><ul><li>Kunci boleh memberikan akses yang dikaitkan dengan akaun dan pengebilan anda.</li><li>Jika kunci hilang, cipta kunci pengganti.</li><li>Batalkan kunci yang mungkin telah terjejas.</li><li>Gunakan kunci berasingan dengan skop yang sesuai untuk projek berlainan apabila tersedia.</li></ul><h2>Menyediakan Persekitaran Pembangunan</h2><p>API ini boleh digunakan daripada mana-mana bahasa pengaturcaraan yang boleh membuat permintaan HTTP. Python, JavaScript dan Java ialah pilihan yang lazim.</p><h3>1. Python: Ringkas dan Ekosistem yang Kaya</h3><p>Sintaks dan ekosistem pustaka Python menjadikannya pilihan yang lazim. Pakej Python OpenAI boleh memudahkan pengesahan, pemformatan permintaan dan pengendalian ralat. Pakej seperti <code>python-dotenv</code> boleh membantu mengurus pemboleh ubah persekitaran.</p><p>Python juga digunakan dalam pembelajaran mesin, sains data, pembangunan web dan automasi, menjadikannya berguna untuk projek yang menggabungkan panggilan API dengan pemprosesan data.</p><h3>2. JavaScript: Fleksibel untuk Aplikasi Web</h3><p>JavaScript sesuai untuk aplikasi bahagian belakang dengan Node.js dan aplikasi web yang menggunakan rangka kerja seperti React, Vue atau Next.js. Ciri asinkronnya, termasuk <code>async</code>/<code>await</code> dan Promises, menyokong permintaan API yang tidak menyekat proses lain.</p><h3>3. Java: Kebolehskalaan dan Prestasi</h3><p>Java lazim digunakan untuk aplikasi perusahaan. Penaipan statik boleh mengesan sesetengah ralat pada masa kompilasi, manakala ciri keserentakannya boleh membantu aplikasi mengendalikan berbilang permintaan. Java sesuai untuk perisian yang berintegrasi dengan sistem Java sedia ada.</p><p>Contoh di bawah menggunakan Python. Jika anda menggunakan JavaScript atau Java, sesuaikan sintaks dengan bahasa dan SDK anda.</p><h2>Amalan Terbaik untuk Menggunakan ChatGPT API</h2><h3>1. Tulis Prompt yang Jelas dan Khusus</h3><p>Arahan yang jelas dan khusus boleh meningkatkan kegunaan respons.</p><ul><li>Nyatakan format, nada dan panjang yang dikehendaki.</li><li>Berikan contoh apabila berguna.</li><li>Gunakan arahan pembangun untuk menetapkan tingkah laku dan konteks.</li><li>Bahagikan tugas yang rumit kepada langkah yang lebih kecil.</li></ul><p>Contoh:</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()  # Reads OPENAI_API_KEY from the environment.
+
+# Vague instructions leave the topic and format open.
+vague = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Write about marketing.&quot;}],
+)
+print(vague.choices[0].message.content)
+
+# Specify the audience, deliverable, and focus.
+specific = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[
+        {&quot;role&quot;: &quot;developer&quot;, &quot;content&quot;: &quot;Write concise advice for SaaS teams.&quot;},
+        {&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+            &quot;Write three paragraphs on email marketing for a SaaS startup &quot;
+            &quot;selling to small businesses. Cover deliverability, segmentation, &quot;
+            &quot;and automation.&quot;
+        )},
+    ],
+)
+print(specific.choices[0].message.content)
+</code></pre><h3>2. Gunakan Output Berstruktur untuk Data yang Boleh Dipercayai</h3><p>Untuk JSON atau data berstruktur lain, gunakan ciri output berstruktur API dan bukannya menghuraikan teks bebas. Semak dokumentasi untuk format dan kekangan yang disokong.</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: (
+        &quot;Extract the product name, price in US dollars, and category: &quot;
+        &quot;The iPhone 15 Pro costs $999 and is a smartphone.&quot;
+    )}],
+    response_format={
+        &quot;type&quot;: &quot;json_schema&quot;,
+        &quot;json_schema&quot;: {
+            &quot;name&quot;: &quot;product_extraction&quot;,
+            &quot;strict&quot;: True,
+            &quot;schema&quot;: {
+                &quot;type&quot;: &quot;object&quot;,
+                &quot;properties&quot;: {
+                    &quot;product_name&quot;: {&quot;type&quot;: &quot;string&quot;},
+                    &quot;price&quot;: {&quot;type&quot;: &quot;number&quot;},
+                    &quot;category&quot;: {&quot;type&quot;: &quot;string&quot;},
+                },
+                &quot;required&quot;: [&quot;product_name&quot;, &quot;price&quot;, &quot;category&quot;],
+                &quot;additionalProperties&quot;: False,
+            },
+        },
+    },
+)
+choice = response.choices[0]
+message = choice.message
+if message.refusal:
+    raise RuntimeError(message.refusal)
+if choice.finish_reason != &quot;stop&quot; or not message.content:
+    raise RuntimeError(f&quot;No complete JSON response ({choice.finish_reason}).&quot;)
+product = json.loads(message.content)
+print(product)
+</code></pre><h3>3. Laksanakan Penstriman untuk Pengalaman Pengguna yang Lebih Baik</h3><p>Penstriman boleh memaparkan kandungan respons sebaik sahaja ia tiba, tanpa menunggu respons lengkap.</p><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+with client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain quantum computing simply.&quot;}],
+    stream=True,
+) as stream:
+    for chunk in stream:
+        if chunk.choices:
+            text = chunk.choices[0].delta.content
+            if text:
+                print(text, end=&quot;&quot;, flush=True)
+print()
+</code></pre><h3>4. Urus Konteks dan Had Token</h3><p>Tetingkap konteks model mengehadkan token yang tersedia untuk input dan output. Pantau penggunaan untuk mengelakkan pemotongan dan kos yang tidak dijangka.</p><ul><li>Pastikan sejarah perbualan ringkas; ringkaskan atau buang mesej lama.</li><li>Gunakan had output yang sesuai dan disokong oleh model serta API.</li><li>Semak maklumat penggunaan respons.</li><li>Pertimbangkan untuk memecahkan atau meringkaskan dokumen yang panjang.</li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Explain an API in two sentences.&quot;}],
+    max_completion_tokens=500,
+)
+print(response.choices[0].message.content)
+if response.usage is not None:
+    print(f&quot;Tokens used: {response.usage.total_tokens}&quot;)
+</code></pre><h3>5. Kendalikan Ralat dengan Baik</h3><p>Permintaan mungkin gagal disebabkan masalah rangkaian, had kadar, input tidak sah atau gangguan perkhidmatan. Kendalikan ralat mengikut dokumentasi SDK dan API.</p><p>prompt.py</p><pre><code>from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+import math
+import random
+import time
+
+from openai import APIConnectionError, APIStatusError, OpenAI, RateLimitError
+
+
+def retry_delay(error, attempt):
+    hint = error.response.headers.get(&quot;Retry-After&quot;)
+    if hint:
+        try:
+            seconds = float(hint)
+        except ValueError:
+            try:
+                date = parsedate_to_datetime(hint)
+                seconds = max(0.0, (date - datetime.now(timezone.utc)).total_seconds())
+            except (ValueError, TypeError, OverflowError):
+                seconds = -1
+        if math.isfinite(seconds) and seconds &gt;= 0:
+            return seconds
+    return 2**attempt + random.uniform(0, 0.25)
+
+
+client = OpenAI(max_retries=0, timeout=10.0)
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Suggest one way to improve API reliability.&quot;}]
+max_attempts = 3
+for attempt in range(max_attempts):
+    try:
+        response = client.chat.completions.create(model=&quot;gpt-4.1-mini&quot;, messages=messages)
+        print(response.choices[0].message.content)
+        break
+    except RateLimitError as error:
+        # Retry transient rate limits. Quota and billing errors need action.
+        if error.code != &quot;rate_limit_exceeded&quot; or attempt == max_attempts - 1:
+            raise
+        delay = retry_delay(error, attempt)
+        if delay &gt; 5:
+            raise
+        time.sleep(delay)
+    except APIConnectionError as error:
+        raise SystemExit(&quot;Connection failed. Check connectivity before resending.&quot;) from error
+    except APIStatusError as error:
+        raise SystemExit(f&quot;API returned HTTP {error.status_code}.&quot;) from error
+</code></pre><h3>6. Optimumkan Kos</h3><ul><li>Pilih model yang sesuai dengan tugas dan bandingkan kualiti serta kos.</li><li>Tetapkan had output untuk mengelakkan respons yang terlalu panjang.</li><li>Cache hasil untuk pertanyaan berulang apabila sesuai.</li><li>Himpunkan permintaan serupa secara berkumpulan apabila disokong dan sesuai.</li><li>Pantau perbelanjaan dalam <a href="https://platform.openai.com/usage">papan pemuka penggunaan OpenAI</a>.</li></ul><p>prompt.py</p><pre><code>from openai import OpenAI
+
+client = OpenAI()
+prompt = &quot;Summarize in one sentence: The meeting moved from Monday to Tuesday.&quot;
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1-mini&quot;,
+    messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: prompt}],
+    max_completion_tokens=150,
+    temperature=0.3,
+)
+print(response.choices[0].message.content)
+</code></pre><p>Rujuk <a href="https://openai.com/api/pricing/">halaman harga OpenAI</a> untuk harga model terkini.</p><h3>7. Laksanakan Had Kadar</h3><p>Had kadar mungkin dikenakan pada permintaan dan token dari semasa ke semasa, bergantung pada keadaan akaun dan perkhidmatan. Respons 429 menandakan keadaan had kadar.</p><ul><li>Gunakan sela masa yang semakin meningkat apabila sesuai.</li><li>Jejaki kadar permintaan dan hadkan jika perlu.</li><li>Semak had semasa akaun anda dan kelayakan untuk perubahan.</li><li>Pertimbangkan pemprosesan kelompok untuk beban kerja yang sesuai.</li></ul><h3>8. Gunakan Panggilan Fungsi untuk Integrasi Alat</h3><p>Panggilan fungsi membolehkan model meminta aplikasi anda memanggil fungsi atau alat. Aplikasi anda mengendalikan panggilan tersebut dan memulangkan hasil yang sesuai.</p><p>prompt.py</p><pre><code>import json
+
+from openai import OpenAI
+
+
+def celsius_to_fahrenheit(celsius):
+    return celsius * 9 / 5 + 32
+
+
+client = OpenAI()
+tools = [{
+    &quot;type&quot;: &quot;function&quot;,
+    &quot;function&quot;: {
+        &quot;name&quot;: &quot;celsius_to_fahrenheit&quot;,
+        &quot;description&quot;: &quot;Convert a temperature from Celsius to Fahrenheit.&quot;,
+        &quot;strict&quot;: True,
+        &quot;parameters&quot;: {
+            &quot;type&quot;: &quot;object&quot;,
+            &quot;properties&quot;: {&quot;celsius&quot;: {&quot;type&quot;: &quot;number&quot;}},
+            &quot;required&quot;: [&quot;celsius&quot;],
+            &quot;additionalProperties&quot;: False,
+        },
+    },
+}]
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Convert 20 degrees Celsius to Fahrenheit.&quot;}]
+response = client.chat.completions.create(
+    model=&quot;gpt-4.1&quot;, messages=messages, tools=tools,
+    tool_choice=&quot;required&quot;, parallel_tool_calls=False,
+)
+assistant = response.choices[0].message
+if not assistant.tool_calls:
+    raise RuntimeError(assistant.refusal or &quot;The model did not request the tool.&quot;)
+messages.append(assistant)
+for call in assistant.tool_calls:
+    if call.function.name != &quot;celsius_to_fahrenheit&quot;:
+        raise ValueError(f&quot;Unexpected tool: {call.function.name}&quot;)
+    arguments = json.loads(call.function.arguments)
+    fahrenheit = celsius_to_fahrenheit(**arguments)
+    messages.append({
+        &quot;role&quot;: &quot;tool&quot;,
+        &quot;tool_call_id&quot;: call.id,
+        &quot;content&quot;: json.dumps({&quot;fahrenheit&quot;: fahrenheit}),
+    })
+
+final = client.chat.completions.create(model=&quot;gpt-4.1&quot;, messages=messages)
+print(final.choices[0].message.content)
+</code></pre><h3>9. Lindungi Kunci API Anda</h3><ul><li>Jangan sekali-kali komit kunci ke kawalan versi.</li><li>Simpan kunci dalam pemboleh ubah persekitaran atau storan selamat yang lain.</li><li>Putarkan kunci apabila perlu dan batalkan kunci lama atau yang terdedah.</li><li>Gunakan kunci berasingan bagi setiap projek apabila tersedia.</li><li>Pantau penggunaan untuk aktiviti yang tidak dijangka.</li><li>Hadkan kebenaran kunci apabila disokong.</li></ul><h3>10. Uji dengan Model yang Berbeza</h3><p>Bandingkan model pada beban kerja yang mewakili penggunaan sebenar dari segi kualiti, kependaman dan kos. Mulakan dengan model yang memenuhi keperluan anda dan beralih kepada model lain jika ujian menunjukkan keperluan tersebut.</p><h2>Had Kadar dan Tahap Akses</h2><p>Had dan tahap akaun boleh berubah. Semak <a href="https://platform.openai.com/usage">papan pemuka penggunaan OpenAI</a> dan dokumentasi terkini untuk had khusus akaun, kawalan perbelanjaan dan butiran had kadar. Apabila permintaan dikenakan had kadar, ikuti panduan API dan gunakan strategi sela masa yang sesuai.</p><h2>Idea Aplikasi untuk Dibina dengan ChatGPT API</h2><h3>1. Chatbot Sokongan Pelanggan</h3><p>Bina pembantu yang menjawab soalan lazim, menjejak pesanan, menyelesaikan masalah dan menyediakan sokongan pelanggan. Panggilan fungsi boleh menghubungkan aplikasi kepada sistem CRM, tiket atau pengurusan pesanan.</p><h3>2. Pembantu Maya untuk Produktiviti</h3><p>Bina pembantu yang mengurus jadual, merangka e-mel, menyusun tugas, meringkaskan dokumen dan mengekstrak tindakan susulan daripada nota mesyuarat menggunakan API produktiviti.</p><h3>3. Alat Pendidikan Berkuasa AI</h3><p>Cipta aplikasi pembelajaran bahasa, tutor interaktif, mentor pengekodan dan alat pembelajaran yang menjana soalan latihan serta menyesuaikan diri dengan keperluan pelajar.</p><h3>4. Alat Penciptaan Kandungan</h3><p>Bina alat untuk merangka catatan blog, kandungan media sosial, kempen e-mel, penerangan produk dan skrip video. Semak ketepatan dan kesesuaian kandungan yang dijana sebelum menerbitkannya.</p><h3>5. Analisis Data dan Wawasan</h3><p>Benarkan pengguna membuat pertanyaan pada pangkalan data dalam bahasa semula jadi, menjana laporan, mengenal pasti trend dan menghasilkan penerangan data. Sahkan output berdasarkan data asas.</p><h3>6. Penjanaan dan Penyahpepijatan Kod</h3><p>Bina alat untuk menjana kod, menyediakan dokumentasi, mencari pepijat, memfaktor semula atau menulis ujian. Semak kod yang dijana sebelum menggunakannya.</p><h3>7. Pangkalan Pengetahuan dan Carian Pintar</h3><p>Cipta pangkalan pengetahuan dalaman dengan carian perbualan, pembantu penyelidikan dan alat yang meringkaskan dokumen. Penjanaan diperkaya dengan pengambilan semula boleh menghubungkan model kepada bahan khusus domain. Lindungi maklumat sensitif dan sahkan jawapan yang dijana berdasarkan dokumen sumber.</p><h2>Soalan Lazim</h2><p><strong>Adakah ChatGPT mempunyai API?</strong></p><p>Ya. OpenAI menyediakan API untuk akses programatik kepada model. Aplikasi boleh membuat permintaan HTTP atau menggunakan SDK rasmi; semak dokumentasi terkini untuk model dan ciri yang tersedia.</p><p><strong>Berapakah kos ChatGPT API?</strong></p><p>Harga bergantung pada model dan penggunaan. Semak <a href="https://openai.com/api/pricing/">halaman harga OpenAI</a> untuk kadar terkini dan pilihan pengurusan kos yang tersedia.</p><p><strong>Apakah perbezaan antara ChatGPT dengan ChatGPT API?</strong></p><p>ChatGPT ialah produk perbualan. API membolehkan pembangun menghantar permintaan secara programatik dan mengintegrasikan respons model ke dalam aplikasi, dengan kawalan yang ditentukan oleh API dan model yang dipilih.</p><p><strong>Apakah model terbaharu yang tersedia dalam ChatGPT API?</strong></p><p>Ketersediaan model berubah. Rujuk <a href="https://developers.openai.com/api/docs">dokumentasi API</a> terkini OpenAI untuk model dan keupayaan terbaharu.</p><p><strong>Patutkah saya menggunakan Responses API atau Chat Completions?</strong></p><p>Pilih API berdasarkan aplikasi dan ciri yang diperlukan. Dokumentasi OpenAI menerangkan titik akhir semasa dan panduan migrasi. Aplikasi sedia ada hendaklah mengikuti arahan sokongan dan migrasi yang didokumenkan untuk titik akhir masing-masing.</p><p><strong>Bolehkah saya menggunakan ChatGPT API secara percuma?</strong></p><p>Kos dan sebarang kredit bergantung pada terma akaun semasa dan penggunaan. Semak maklumat harga OpenAI sebelum merancang bajet.</p><h2>Bina dengan ChatGPT API</h2><p>Mulakan dengan bukti konsep yang memfokus pada satu masalah khusus. Nilai hasil, kos dan kebolehpercayaan menggunakan input yang mewakili penggunaan sebenar, kemudian kembangkan mengikut keperluan.</p><p><strong>Sumber penting:</strong></p><ul><li><a href="https://developers.openai.com/api/docs">Dokumentasi API OpenAI</a></li><li><a href="https://developers.openai.com/api/docs/pricing">Harga API OpenAI</a></li><li><a href="https://platform.openai.com/api-keys">Kunci API OpenAI</a></li><li><a href="https://platform.openai.com/usage">Papan pemuka penggunaan OpenAI</a></li></ul><p>ChatGPT API: Cara Menyediakan, Harga dan Contoh Kod (2026)</p><p>Terokai <a href="https://ailoot.ai/">kunci API yang dikeluarkan oleh Ailoot</a>. Satu kunci API yang dikeluarkan oleh Ailoot menyediakan akses kepada 1,284 model dan varian dalam 15 kategori. Dari segi bilangan model, Ailoot ialah antara penghala AI terbesar di dunia. Gunakan Claude, DeepSeek atau Kimi untuk membina produk, FLUX untuk imej, Kling untuk video, Eleven v4 untuk pertuturan, Lyria untuk muzik dan Tripo3D untuk objek 3D. Ailoot turut menyokong carian semantik dan keputusan berstruktur.</p><p>Untuk projek yang memerlukan <a href="https://ailoot.ai/">kunci API Chat GPT</a>, cipta kunci yang dikeluarkan oleh Ailoot dan gunakan GPT-6.2 Astra atau GPT-6.2 Sol melalui API Ailoot. Baki yang sama turut boleh digunakan untuk Claude, Gemini dan model media.</p><p>Urus projek “kunci API ChatGPT” dan “beberapa kunci API ChatGPT” bersama aliran kerja model lain dalam Ailoot. Cipta kunci Ailoot yang berasingan bagi setiap projek dan tetapkan had penggunaannya. Urus akses pasukan dan perbelanjaan syarikat dalam ruang kerja Ailoot yang sama.</p><p>Gunakan model utama baharu sebaik sahaja dilancarkan dengan baki Ailoot yang sama. Satu langganan meliputi seluruh katalog. Langganan dan kod promosi boleh mengurangkan kos penggunaan model sehingga 50% berbanding kadar API rasmi penyedia model. Log masuk ke akaun anda di <a href="https://ailoot.ai/">https://ailoot.ai/</a> atau minta kod promosi daripada pasukan Ailoot.</p><p><a href="https://ailoot.ai/blog/ms/chatgpt-api-setup-pricing-code-examples-2026/">Ailoot</a></p></article></main></body></html>
